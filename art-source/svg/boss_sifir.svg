@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- AKIM / BOSS 04 (FINAL) : SIFIR  (mutlak karanlik; arenayi sondurur) -->
+<defs>
+  <radialGradient id="voidG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0"    stop-color="#000000"/>
+    <stop offset="0.7"  stop-color="#000000"/>
+    <stop offset="0.88" stop-color="#140428"/>
+    <stop offset="1"    stop-color="#2E0A58" stop-opacity="0.35"/>
+  </radialGradient>
+  <radialGradient id="auraG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.52" stop-color="#000000" stop-opacity="0.9"/>
+    <stop offset="0.76" stop-color="#1A0636" stop-opacity="0.55"/>
+    <stop offset="1"    stop-color="#2E0A58" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="haloG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0"    stop-color="#2EE6FF"/>
+    <stop offset="0.3"  stop-color="#FFFFFF"/>
+    <stop offset="0.6"  stop-color="#B55CFF"/>
+    <stop offset="1"    stop-color="#FF3B6B"/>
+  </linearGradient>
+  <linearGradient id="shardG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#8A6AD8"/>
+    <stop offset="0.5" stop-color="#2A1050"/>
+    <stop offset="1"   stop-color="#060110"/>
+  </linearGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="mid"  x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="tight" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.4"/></filter>
+
+  <!-- yuzen karanlik parcasi -->
+  <g id="shard">
+    <path d="M0,-54 L22,-10 L12,30 L-14,26 L-24,-14 Z" fill="url(#shardG)"/>
+    <path d="M0,-54 L-24,-14 L-14,26" fill="none" stroke="#A98CF0" stroke-opacity="0.7" stroke-width="3"/>
+    <path d="M0,-54 L22,-10" fill="none" stroke="#6B4BB0" stroke-opacity="0.4" stroke-width="2.6"/>
+    <ellipse cx="-2" cy="-6" rx="7" ry="9" fill="#FF3B6B" opacity="0.85" filter="url(#tight)"/>
+  </g>
+  <!-- bakan goz -->
+  <g id="eye">
+    <path d="M-30,0 C-18,-20 18,-20 30,0 C18,20 -18,20 -30,0 Z" fill="#0A0014"/>
+    <path d="M-30,0 C-18,-20 18,-20 30,0 C18,20 -18,20 -30,0 Z" fill="none" stroke="#C77CFF" stroke-opacity="0.75" stroke-width="2.6"/>
+    <ellipse cx="0" cy="0" rx="11" ry="12" fill="#FF3B6B" filter="url(#tight)"/>
+    <ellipse cx="0" cy="0" rx="5" ry="6" fill="#FFFFFF"/>
+    <ellipse cx="-2" cy="-3" rx="2" ry="2" fill="#FFD9E4"/>
+  </g>
+</defs>
+
+<!-- isigi yutan aura -->
+<circle cx="256" cy="256" r="252" fill="url(#auraG)"/>
+
+<!-- yutulan isik zerreleri -->
+<g fill="#9BD4FF">
+  <circle cx="60" cy="110" r="5" opacity="0.6"/><circle cx="452" cy="140" r="4.4" opacity="0.55"/>
+  <circle cx="92" cy="404" r="4" opacity="0.5"/><circle cx="430" cy="392" r="5" opacity="0.6"/>
+  <circle cx="256" cy="34" r="4" opacity="0.45"/><circle cx="256" cy="482" r="4" opacity="0.45"/>
+  <circle cx="30" cy="252" r="3.6" opacity="0.4"/><circle cx="484" cy="262" r="3.6" opacity="0.4"/>
+</g>
+
+<!-- yuzen karanlik parcalari (oyuncunun kopyalari olacak) -->
+<use href="#shard" transform="translate(256,74) scale(1.05)"/>
+<use href="#shard" transform="translate(420,348) rotate(128) scale(1.05)"/>
+<use href="#shard" transform="translate(92,348) rotate(232) scale(1.05)"/>
+<use href="#shard" transform="translate(410,146) rotate(62) scale(0.72)"/>
+<use href="#shard" transform="translate(102,146) rotate(298) scale(0.72)"/>
+
+<!-- kirik halo: tek isik kaynagi -->
+<g filter="url(#mid)" opacity="0.9">
+  <path d="M106,256 A150,150 0 0 1 198,117" fill="none" stroke="url(#haloG)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M248,106 A150,150 0 0 1 390,196" fill="none" stroke="url(#haloG)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M404,290 A150,150 0 0 1 300,398" fill="none" stroke="url(#haloG)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M212,402 A150,150 0 0 1 116,316" fill="none" stroke="url(#haloG)" stroke-width="15" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="4" stroke-linecap="round">
+  <path d="M106,256 A150,150 0 0 1 198,117"/>
+  <path d="M248,106 A150,150 0 0 1 390,196"/>
+  <path d="M404,290 A150,150 0 0 1 300,398"/>
+  <path d="M212,402 A150,150 0 0 1 116,316"/>
+</g>
+
+<!-- ic halka: ters donen -->
+<circle cx="256" cy="256" r="118" fill="none" stroke="#3A1070" stroke-opacity="0.8" stroke-width="8"/>
+<circle cx="256" cy="256" r="118" fill="none" stroke="#C77CFF" stroke-opacity="0.45" stroke-width="2.6" stroke-dasharray="12 18"/>
+
+<!-- MERKEZ: ekranda delik -->
+<circle cx="256" cy="256" r="106" fill="url(#voidG)"/>
+
+<!-- bosluktan bakan gozler -->
+<use href="#eye" transform="translate(256,208) scale(1.15)"/>
+<use href="#eye" transform="translate(202,282) scale(0.82) rotate(-14)"/>
+<use href="#eye" transform="translate(310,282) scale(0.82) rotate(14)"/>
+<use href="#eye" transform="translate(256,324) scale(0.6)"/>
+
+<!-- uzanan karanlik kollar -->
+<g stroke="#140428" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.95">
+  <path d="M168,324 C128,366 104,420 98,470"/>
+  <path d="M344,324 C384,366 408,420 414,470"/>
+</g>
+<g stroke="#3A1070" stroke-width="4.4" fill="none" stroke-linecap="round" opacity="0.8">
+  <path d="M98,470 L82,496"/><path d="M98,470 L98,500"/><path d="M98,470 L116,494"/>
+  <path d="M414,470 L430,496"/><path d="M414,470 L414,500"/><path d="M414,470 L396,494"/>
+</g>
+
+<!-- dis cember isigi -->
+<circle cx="256" cy="256" r="106" fill="none" stroke="#C77CFF" stroke-opacity="0.5" stroke-width="3"/>
+</svg>

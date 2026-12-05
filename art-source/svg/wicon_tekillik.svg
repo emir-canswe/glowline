@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 09 ikonu : TEKILLIK (kara delik) -->
+<defs>
+  <radialGradient id="holeG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0"    stop-color="#000000"/>
+    <stop offset="0.62" stop-color="#000000"/>
+    <stop offset="0.78" stop-color="#2A0A50"/>
+    <stop offset="1"    stop-color="#6B1AC4" stop-opacity="0.25"/>
+  </radialGradient>
+  <radialGradient id="haloG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.5"  stop-color="#B55CFF" stop-opacity="0"/>
+    <stop offset="0.72" stop-color="#C77CFF" stop-opacity="0.75"/>
+    <stop offset="0.82" stop-color="#FFFFFF" stop-opacity="0.9"/>
+    <stop offset="0.93" stop-color="#6B1AC4" stop-opacity="0.45"/>
+    <stop offset="1"    stop-color="#6B1AC4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="diskG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#2EE6FF" stop-opacity="0.1"/>
+    <stop offset="0.3" stop-color="#C77CFF"/>
+    <stop offset="0.6" stop-color="#FFFFFF"/>
+    <stop offset="1"   stop-color="#FF3B6B" stop-opacity="0.2"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="mid" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+
+<!-- cekilen madde spiralleri -->
+<g fill="none" stroke="url(#diskG)" stroke-linecap="round" opacity="0.8">
+  <path d="M236,128 C214,196 160,230 112,222" stroke-width="7"/>
+  <path d="M20,128 C42,60 96,26 144,34" stroke-width="7"/>
+  <path d="M190,42 C222,76 230,124 216,162" stroke-width="4" opacity="0.6"/>
+  <path d="M66,214 C34,180 26,132 40,94" stroke-width="4" opacity="0.6"/>
+</g>
+
+<!-- yutulan isik zerreleri -->
+<g fill="#CFF8FF">
+  <circle cx="214" cy="178" r="4" opacity="0.8"/><circle cx="54" cy="84" r="3.6" opacity="0.7"/>
+  <circle cx="182" cy="48" r="3" opacity="0.6"/><circle cx="76" cy="206" r="3" opacity="0.6"/>
+  <circle cx="232" cy="110" r="2.6" opacity="0.5"/><circle cx="30" cy="150" r="2.6" opacity="0.5"/>
+</g>
+
+<!-- akresyon diski -->
+<g filter="url(#mid)">
+  <ellipse cx="128" cy="128" rx="104" ry="34" fill="none" stroke="url(#diskG)" stroke-width="16" opacity="0.85"/>
+</g>
+<ellipse cx="128" cy="128" rx="104" ry="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3"/>
+
+<!-- olay ufku halosu -->
+<circle cx="128" cy="128" r="84" fill="url(#haloG)"/>
+
+<!-- merkez: mutlak karanlik -->
+<circle cx="128" cy="128" r="56" fill="url(#holeG)"/>
+<circle cx="128" cy="128" r="56" fill="none" stroke="#C77CFF" stroke-opacity="0.65" stroke-width="2.6"/>
+
+<!-- diskin on yarisi (merkezin uzerinden gecer) -->
+<path d="M24,128 C24,146 70,162 128,162 C186,162 232,146 232,128"
+      fill="none" stroke="url(#diskG)" stroke-width="13" opacity="0.95"/>
+<path d="M24,128 C24,146 70,162 128,162 C186,162 232,146 232,128"
+      fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3"/>
+</svg>

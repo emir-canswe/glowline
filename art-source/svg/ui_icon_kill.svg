@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / ikon : oldurme sayaci (nisangah). -->
+<g fill="none" stroke="#FF3B6B" stroke-linecap="round">
+  <circle cx="64" cy="64" r="36" stroke-width="8"/>
+  <path d="M64,10 V34 M64,94 V118 M10,64 H34 M94,64 H118" stroke-width="9"/>
+</g>
+<path d="M64,48 L80,64 L64,80 L48,64 Z" fill="#FFD3DE"/>
+</svg>

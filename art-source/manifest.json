@@ -1,0 +1,21 @@
+{
+  "default": 256,
+  "prefixes": {
+    "craft_": 256,
+    "enemy_": 192,
+    "elite_": 224,
+    "boss_": 512,
+    "wicon_": 128,
+    "proj_": 64,
+    "fx_": 128,
+    "pick_": 96,
+    "picon_": 128,
+    "ui_": 128,
+    "ricon_": 128
+  },
+  "sizes": {
+    "boss_sifir": 640,
+    "ui_logo": 640,
+    "ui_joy_base": 256
+  }
+}

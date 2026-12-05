@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 04 : TUKURUK  (cokmus govdeli asit topcusu) -->
+<defs>
+  <linearGradient id="chitin" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#8A6AD8"/>
+    <stop offset="0.4"  stop-color="#3E2578"/>
+    <stop offset="1"    stop-color="#140A28"/>
+  </linearGradient>
+  <linearGradient id="legG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#6E4FB8"/>
+    <stop offset="1"   stop-color="#180D30"/>
+  </linearGradient>
+  <radialGradient id="sacG" cx="0.38" cy="0.3" r="0.75">
+    <stop offset="0"    stop-color="#D2EC94"/>
+    <stop offset="0.28" stop-color="#7FB82A"/>
+    <stop offset="0.68" stop-color="#2E4F10"/>
+    <stop offset="1"    stop-color="#121D07"/>
+  </radialGradient>
+  <linearGradient id="barrelG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#8A6AD8"/>
+    <stop offset="0.35" stop-color="#2E1A5C"/>
+    <stop offset="1"   stop-color="#110820"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.4"/></filter>
+
+  <!-- kalin, eklemli bacak -->
+  <g id="leg">
+    <path d="M0,0 L34,-16 L62,16" fill="none" stroke="#120820" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0,0 L34,-16 L62,16" fill="none" stroke="url(#legG)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M2,-4 L33,-20" fill="none" stroke="#A98CF0" stroke-opacity="0.5" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M62,16 L72,38" fill="none" stroke="#120820" stroke-width="9" stroke-linecap="round"/>
+    <path d="M62,16 L72,38" fill="none" stroke="#5B3FA0" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="34" cy="-16" r="7.5" fill="#2E1A5C" stroke="#A98CF0" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.65">
+  <ellipse cx="128" cy="176" rx="52" ry="40" fill="#9FE234" opacity="0.45"/>
+  <circle cx="128" cy="22" r="14" fill="#B6F04A" opacity="0.6"/>
+</g>
+
+<!-- bacaklar (govdenin arkasinda) -->
+<use href="#leg" transform="translate(168,138)"/>
+<use href="#leg" transform="translate(88,138) scale(-1,1)"/>
+<use href="#leg" transform="translate(174,176) rotate(22)"/>
+<use href="#leg" transform="translate(82,176) rotate(-22) scale(-1,1)"/>
+<use href="#leg" transform="translate(162,206) rotate(46)"/>
+<use href="#leg" transform="translate(94,206) rotate(-46) scale(-1,1)"/>
+
+<!-- arka abdomen: asit kesesi (kose kose, kitin kapli) -->
+<path d="M128,124 L176,146 L188,194 L156,224 L100,224 L68,194 L80,146 Z" fill="url(#sacG)"/>
+<!-- keseyi ortuleyen kitin plakalari -->
+<path d="M128,126 L172,148 L164,172 L128,160 L92,172 L84,148 Z" fill="#2E1A5C" opacity="0.92"/>
+<path d="M128,166 L158,178 L150,196 L128,188 L106,196 L98,178 Z" fill="#241247" opacity="0.8"/>
+<g fill="none" stroke="#0E0620" stroke-opacity="0.8" stroke-width="2.4">
+  <path d="M84,148 L128,160 L172,148"/><path d="M98,178 L128,188 L158,178"/>
+</g>
+<!-- kese icindeki asit kabarciklari -->
+<g fill="#EAFFB0" opacity="0.55">
+  <circle cx="100" cy="206" r="8"/><circle cx="152" cy="210" r="6"/><circle cx="126" cy="214" r="5"/>
+</g>
+<path d="M78,192 C76,176 80,160 86,150" fill="none" stroke="#EAFFB0" stroke-opacity="0.55" stroke-width="3.4" stroke-linecap="round"/>
+
+<!-- on gogus / torax -->
+<path d="M128,56 L166,78 L172,118 L148,140 L108,140 L84,118 L90,78 Z" fill="url(#chitin)"/>
+<path d="M128,66 L156,84 L158,110 L128,100 L98,110 L100,84 Z" fill="#6E4FB8" opacity="0.42"/>
+<g fill="none" stroke="#0E0620" stroke-opacity="0.85" stroke-width="2.4">
+  <path d="M98,118 L128,128 L158,118"/><path d="M106,134 L150,134"/>
+</g>
+<!-- torax dikenleri -->
+<g fill="#1A0D34">
+  <path d="M172,96 L196,88 L178,112 Z"/>
+  <path d="M84,96 L60,88 L78,112 Z"/>
+</g>
+
+<!-- namlu: one egimli asit tabancasi -->
+<path d="M114,66 L142,66 L138,24 L118,24 Z" fill="url(#barrelG)"/>
+<path d="M114,66 L118,24" fill="none" stroke="#B59BF0" stroke-opacity="0.65" stroke-width="2.4"/>
+<rect x="108" y="56" width="40" height="13" rx="5" fill="#2A1756" stroke="#8A6AD8" stroke-opacity="0.5" stroke-width="2"/>
+<rect x="110" y="40" width="36" height="9" rx="4" fill="#241247" stroke="#8A6AD8" stroke-opacity="0.4" stroke-width="1.8"/>
+<!-- namlu agzi -->
+<path d="M116,26 L140,26 L136,14 L120,14 Z" fill="#0E0620"/>
+<ellipse cx="128" cy="18" rx="9" ry="6" fill="#B6F04A" filter="url(#tight)"/>
+<ellipse cx="128" cy="18" rx="4" ry="2.6" fill="#FFFFFF"/>
+
+<!-- yarik gozler -->
+<g>
+  <path d="M100,92 L118,98 L116,106 L99,100 Z" fill="#0B0418"/>
+  <path d="M156,92 L138,98 L140,106 L157,100 Z" fill="#0B0418"/>
+  <path d="M102,95 L116,100 L115,103 L101,98 Z" fill="#B6F04A"/>
+  <path d="M154,95 L140,100 L141,103 L155,98 Z" fill="#B6F04A"/>
+</g>
+
+<!-- rim light -->
+<path d="M128,56 L90,78 L84,118" fill="none" stroke="#D4C2FF" stroke-opacity="0.8" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M128,124 L80,146 L68,194" fill="none" stroke="#C8F070" stroke-opacity="0.45" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M128,56 L166,78" fill="none" stroke="#A98CF0" stroke-opacity="0.4" stroke-width="2.4"/>
+</svg>

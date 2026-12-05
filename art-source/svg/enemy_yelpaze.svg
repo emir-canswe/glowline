@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 11 : YELPAZE  (uc namlulu, yelpaze gibi sacan agir taret-yengec) -->
+<defs>
+  <linearGradient id="shell" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#9A72E0"/>
+    <stop offset="0.45" stop-color="#432A86"/>
+    <stop offset="1"    stop-color="#160C30"/>
+  </linearGradient>
+  <linearGradient id="legG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6A4CB4"/>
+    <stop offset="1" stop-color="#1A0E36"/>
+  </linearGradient>
+  <linearGradient id="barrelG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#A688F0"/>
+    <stop offset="0.4" stop-color="#36206E"/>
+    <stop offset="1"   stop-color="#120A26"/>
+  </linearGradient>
+  <radialGradient id="core" cx="0.42" cy="0.38" r="0.7">
+    <stop offset="0"    stop-color="#FFF0D6"/>
+    <stop offset="0.3"  stop-color="#FF8A3C"/>
+    <stop offset="0.75" stop-color="#7A2A08"/>
+    <stop offset="1"    stop-color="#2A0E04"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.4"/></filter>
+
+  <g id="leg">
+    <path d="M0,0 L30,10 L48,40" fill="none" stroke="#120822" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0,0 L30,10 L48,40" fill="none" stroke="url(#legG)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M48,40 L52,58" fill="none" stroke="#120822" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="30" cy="10" r="6.5" fill="#2E1A5C" stroke="#A688F0" stroke-opacity="0.5" stroke-width="2"/>
+  </g>
+
+  <g id="gun">
+    <path d="M-8,0 L8,0 L6,-46 L-6,-46 Z" fill="url(#barrelG)"/>
+    <rect x="-11" y="-14" width="22" height="9" rx="3" fill="#2A1756" stroke="#A688F0" stroke-opacity="0.5" stroke-width="1.6"/>
+    <path d="M-7,-44 L7,-44 L5,-54 L-5,-54 Z" fill="#0E0620"/>
+    <ellipse cx="0" cy="-50" rx="5.5" ry="4" fill="#FF8A3C" filter="url(#tight)"/>
+    <ellipse cx="0" cy="-50" rx="2.4" ry="1.8" fill="#FFFFFF"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.6">
+  <ellipse cx="128" cy="150" rx="70" ry="52" fill="#FF8A3C" opacity="0.35"/>
+  <circle cx="80" cy="44" r="10" fill="#FF8A3C" opacity="0.6"/>
+  <circle cx="128" cy="30" r="10" fill="#FF8A3C" opacity="0.6"/>
+  <circle cx="176" cy="44" r="10" fill="#FF8A3C" opacity="0.6"/>
+</g>
+
+<!-- bacaklar -->
+<use href="#leg" transform="translate(176,150)"/>
+<use href="#leg" transform="translate(80,150) scale(-1,1)"/>
+<use href="#leg" transform="translate(168,182) rotate(28)"/>
+<use href="#leg" transform="translate(88,182) rotate(-28) scale(-1,1)"/>
+
+<!-- uc namlu: yelpaze -->
+<use href="#gun" transform="translate(104,96) rotate(-24)"/>
+<use href="#gun" transform="translate(152,96) rotate(24)"/>
+<use href="#gun" transform="translate(128,90)"/>
+
+<!-- genis kabuk -->
+<path d="M128,84 L184,104 L200,150 L172,196 L84,196 L56,150 L72,104 Z" fill="url(#shell)"/>
+<path d="M128,84 L184,104 L160,128 L128,116 Z" fill="#9A72E0" opacity="0.35"/>
+<path d="M128,84 L72,104 L96,128 L128,116 Z" fill="#24124C" opacity="0.85"/>
+<path d="M84,196 L104,166 L152,166 L172,196 Z" fill="#170A34" opacity="0.9"/>
+<g fill="none" stroke="#0E0620" stroke-opacity="0.85" stroke-width="2.4">
+  <path d="M96,128 L128,116 L160,128"/><path d="M104,166 L152,166"/><path d="M72,104 L56,150 L84,196"/>
+</g>
+<!-- kabuk dikenleri -->
+<g fill="#1A0D34">
+  <path d="M200,150 L226,140 L206,168 Z"/>
+  <path d="M56,150 L30,140 L50,168 Z"/>
+</g>
+
+<!-- isiyan cekirdek (atesin kaynagi) -->
+<circle cx="128" cy="144" r="24" fill="#0B0418"/>
+<circle cx="128" cy="144" r="19" fill="url(#core)"/>
+<circle cx="128" cy="144" r="24" fill="none" stroke="#A688F0" stroke-opacity="0.55" stroke-width="2.2"/>
+<circle cx="121" cy="137" r="4.5" fill="#FFFFFF" opacity="0.85"/>
+<!-- cekirdek havalandirma yariklari -->
+<g stroke="#FF8A3C" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round">
+  <path d="M92,176 L104,176"/><path d="M152,176 L164,176"/>
+</g>
+
+<!-- rim light -->
+<path d="M128,84 L72,104 L56,150" fill="none" stroke="#D8C6FF" stroke-opacity="0.8" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M128,84 L184,104" fill="none" stroke="#A688F0" stroke-opacity="0.4" stroke-width="2.4"/>
+</svg>

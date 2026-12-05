@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Joystick topuzu: isiyan cekirdek. -->
+<defs>
+  <radialGradient id="k" cx="0.42" cy="0.38" r="0.62">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.35" stop-color="#B9FFD6"/>
+    <stop offset="1" stop-color="#34C987"/>
+  </radialGradient>
+  <filter id="g" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<circle cx="64" cy="64" r="40" fill="#7CFFB2" filter="url(#g)" opacity="0.75"/>
+<circle cx="64" cy="64" r="34" fill="url(#k)"/>
+<circle cx="64" cy="64" r="34" fill="none" stroke="#0E3A26" stroke-opacity="0.5" stroke-width="2.5"/>
+<path d="M44,50 A24,24 0 0 1 64,38" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="4" stroke-linecap="round"/>
+</svg>

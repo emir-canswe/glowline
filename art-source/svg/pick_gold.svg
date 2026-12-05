@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Altin para -->
+<defs>
+  <linearGradient id="a" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFF4C2"/><stop offset="0.3" stop-color="#FFC447"/>
+    <stop offset="0.75" stop-color="#B8740A"/><stop offset="1" stop-color="#5E3A04"/>
+  </linearGradient>
+  <filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="t" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<g filter="url(#g)" opacity="0.8"><ellipse cx="64" cy="64" rx="38" ry="42" fill="#FFC447" opacity="0.75"/></g>
+<ellipse cx="64" cy="64" rx="34" ry="40" fill="url(#a)"/>
+<ellipse cx="64" cy="64" rx="34" ry="40" fill="none" stroke="#4A2E04" stroke-opacity="0.7" stroke-width="2.6"/>
+<ellipse cx="64" cy="64" rx="24" ry="29" fill="none" stroke="#8A5806" stroke-opacity="0.75" stroke-width="3"/>
+<path d="M64,42 L70,58 L86,58 L73,68 L78,84 L64,74 L50,84 L55,68 L42,58 L58,58 Z" fill="#FFF4C2" opacity="0.9"/>
+<path d="M40,46 A34,40 0 0 1 64,26" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3.4" filter="url(#t)"/>
+</svg>

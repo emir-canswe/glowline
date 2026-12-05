@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Elit 01 : YANSIMA  (duz mermileri geri yansitan prizma) -->
+<defs>
+  <linearGradient id="fA" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.45" stop-color="#CFF4FF"/>
+    <stop offset="1"   stop-color="#5E93B8"/>
+  </linearGradient>
+  <linearGradient id="fB" x1="1" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#9BD4FF"/>
+    <stop offset="0.5" stop-color="#3C6E94"/>
+    <stop offset="1"   stop-color="#101E2E"/>
+  </linearGradient>
+  <linearGradient id="fC" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0"   stop-color="#6FAFD8"/>
+    <stop offset="1"   stop-color="#0C1824"/>
+  </linearGradient>
+  <linearGradient id="fD" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0"   stop-color="#1A3148"/>
+    <stop offset="0.6" stop-color="#4E88AE"/>
+    <stop offset="1"   stop-color="#E8FAFF"/>
+  </linearGradient>
+  <linearGradient id="prism" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0"    stop-color="#FF3B6B" stop-opacity="0.65"/>
+    <stop offset="0.33" stop-color="#FFC447" stop-opacity="0.55"/>
+    <stop offset="0.66" stop-color="#7CFFB2" stop-opacity="0.55"/>
+    <stop offset="1"    stop-color="#2EE6FF" stop-opacity="0.65"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <path d="M128,24 L212,76 L212,180 L128,232 L44,180 L44,76 Z" fill="#9BD4FF" opacity="0.5"/>
+</g>
+
+<!-- donen dis cerceve -->
+<g fill="none" stroke="#2A4A64" stroke-width="7">
+  <path d="M128,14 L222,70 L222,186 L128,242 L34,186 L34,70 Z"/>
+</g>
+<g fill="none" stroke="#CFF4FF" stroke-opacity="0.75" stroke-width="2.4">
+  <path d="M128,14 L222,70 L222,186"/>
+</g>
+<g fill="#1A3148" stroke="#9BD4FF" stroke-opacity="0.7" stroke-width="2">
+  <circle cx="128" cy="14" r="8"/><circle cx="222" cy="70" r="8"/><circle cx="222" cy="186" r="8"/>
+  <circle cx="128" cy="242" r="8"/><circle cx="34" cy="186" r="8"/><circle cx="34" cy="70" r="8"/>
+</g>
+
+<!-- ana prizma govdesi: altigen, faset faset -->
+<path d="M128,28 L208,76 L208,180 L128,228 L48,180 L48,76 Z" fill="#132434"/>
+
+<!-- fasetler (her biri farkli deger = ayna hissi) -->
+<path d="M128,28 L208,76 L128,118 Z" fill="url(#fA)"/>
+<path d="M128,28 L48,76 L128,118 Z"  fill="url(#fB)"/>
+<path d="M208,76 L208,180 L128,118 Z" fill="url(#fC)"/>
+<path d="M48,76 L48,180 L128,118 Z"   fill="url(#fD)"/>
+<path d="M208,180 L128,228 L128,118 Z" fill="#20394E"/>
+<path d="M48,180 L128,228 L128,118 Z"  fill="#0E1A26"/>
+
+<!-- faset kenarlari -->
+<g fill="none" stroke="#E8FAFF" stroke-opacity="0.55" stroke-width="2.2">
+  <path d="M128,28 L128,118"/><path d="M208,76 L128,118"/><path d="M48,76 L128,118"/>
+  <path d="M208,180 L128,118"/><path d="M48,180 L128,118"/><path d="M128,228 L128,118"/>
+</g>
+
+<!-- prizma kirilmasi: gokkusagi serit -->
+<path d="M128,28 L208,76 L128,118 Z" fill="url(#prism)" opacity="0.45"/>
+<path d="M48,180 L128,228 L128,118 Z" fill="url(#prism)" opacity="0.35"/>
+
+<!-- parlama cizgileri (ayna isigi) -->
+<g stroke="#FFFFFF" stroke-linecap="round" opacity="0.8">
+  <path d="M76,66 L108,88" stroke-width="5"/>
+  <path d="M88,56 L96,62" stroke-width="3"/>
+  <path d="M166,190 L188,174" stroke-width="4" opacity="0.5"/>
+</g>
+
+<!-- merkez cekirdek: yansitan goz -->
+<circle cx="128" cy="118" r="26" fill="#0A1420"/>
+<circle cx="128" cy="118" r="26" fill="none" stroke="#CFF4FF" stroke-opacity="0.8" stroke-width="2.4"/>
+<circle cx="128" cy="118" r="15" fill="url(#prism)" opacity="0.9"/>
+<circle cx="128" cy="118" r="7" fill="#FFFFFF" filter="url(#tight)"/>
+<path d="M116,106 C120,100 136,100 140,106" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.6" stroke-linecap="round"/>
+
+<!-- dis hat -->
+<path d="M128,28 L208,76 L208,180 L128,228 L48,180 L48,76 Z" fill="none" stroke="#7FB8DC" stroke-opacity="0.5" stroke-width="2.4"/>
+<path d="M128,28 L48,76 L48,180" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3"/>
+</svg>

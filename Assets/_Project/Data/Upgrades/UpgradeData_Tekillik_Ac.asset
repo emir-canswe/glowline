@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Tekillik_Ac
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: tekillik_unlock
+  title: Tekillik
+  description: "D\xFC\u015Fmanlar\u0131 \xE7eken, sonra patlayan k\xFCre."
+  icon: {fileID: 21300000, guid: b13265101bc38454aad405edddf18779, type: 3}
+  accent: {r: 1, g: 0.8784314, b: 0.4, a: 1}
+  resonance: 4
+  kind: 0
+  weapon: {fileID: 11400000, guid: a0748dfb495b67b47b95df3c86efa2b4, type: 2}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 0
+  isEvolution: 0
+  requiresWeapon: {fileID: 0}
+  requiresUpgrade: {fileID: 0}
+  requiresUpgradeStacks: 3
+  maxStacks: 5
+  weight: 1.4
+  minPlayerLevel: 8

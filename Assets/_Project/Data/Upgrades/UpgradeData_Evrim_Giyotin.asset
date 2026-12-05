@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Evrim_Giyotin
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: evo_giyotin
+  title: "G\u0130YOT\u0130N"
+  description: "Dev k\u0131r\u0131k arenay\u0131 sonsuz turlar.\n(Prizma K\u0131r\u0131\u011F\u0131
+    MAKS + Vah\u015Fet)"
+  icon: {fileID: 21300000, guid: 1678e36fa7c74704d87e3b370faa0395, type: 3}
+  accent: {r: 1, g: 0.76862746, b: 0.2784314, a: 1}
+  resonance: 3
+  kind: 0
+  weapon: {fileID: 11400000, guid: b48c92efe1f127444936fad19b48f1e5, type: 2}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 0
+  isEvolution: 1
+  requiresWeapon: {fileID: 11400000, guid: 3e48eea083818cf479802098ffeb23ce, type: 2}
+  requiresUpgrade: {fileID: 11400000, guid: 26de08b7681e7eb4fbb5a37dad46d327, type: 2}
+  requiresUpgradeStacks: 3
+  maxStacks: 1
+  weight: 100
+  minPlayerLevel: 1

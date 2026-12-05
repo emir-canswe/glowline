@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb89d9e38d2f3d40932bc8c2817ddef, type: 3}
+  m_Name: RelicData_yuk
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.RelicData
+  id: yuk
+  displayName: "A\u015F\u0131r\u0131 Y\xFCk"
+  icon: {fileID: 21300000, guid: 2d251725497a0f7459d76a9d252ce971, type: 3}
+  tint: {r: 1, g: 0.8784314, b: 0.4, a: 1}
+  boonText: "At\u0131\u015F h\u0131z\u0131n +%45"
+  costText: "Ald\u0131\u011F\u0131n hasar +%30"
+  mods:
+  - stat: 1
+    flat: 0
+    mult: 0.45
+  lightRadiusMultiplier: 1
+  healEveryKills: 0
+  healAmount: 0
+  healthDrainPerSecond: 0
+  damageTakenMultiplier: 1.3
+  blockCharges: 0
+  disableRegen: 0

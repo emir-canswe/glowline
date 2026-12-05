@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Tetik
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: tetik
+  title: Tetik
+  description: "At\u0131\u015F h\u0131z\u0131 +%12"
+  icon: {fileID: 21300000, guid: fecb89901654b68428c82eb047e4ed78, type: 3}
+  accent: {r: 1, g: 0.8784314, b: 0.4, a: 1}
+  resonance: 1
+  kind: 2
+  weapon: {fileID: 0}
+  stat: 1
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 0
+  isEvolution: 0
+  requiresWeapon: {fileID: 0}
+  requiresUpgrade: {fileID: 0}
+  requiresUpgradeStacks: 3
+  maxStacks: 5
+  weight: 1.2
+  minPlayerLevel: 1

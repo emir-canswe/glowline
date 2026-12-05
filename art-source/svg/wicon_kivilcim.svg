@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 01 ikonu : KIVILCIM TABANCASI -->
+<defs>
+  <linearGradient id="met" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#8FB4C4"/>
+    <stop offset="0.35" stop-color="#3B5A6B"/>
+    <stop offset="1"   stop-color="#14222C"/>
+  </linearGradient>
+  <linearGradient id="met2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5E8294"/>
+    <stop offset="1" stop-color="#101C24"/>
+  </linearGradient>
+  <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.4" stop-color="#FFE066"/>
+    <stop offset="1"   stop-color="#FF8A3C" stop-opacity="0.2"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.85">
+  <circle cx="196" cy="86" r="26" fill="#FFE066" opacity="0.7"/>
+  <rect x="72" y="104" width="90" height="18" fill="#7CFFB2" opacity="0.4"/>
+</g>
+
+<!-- kabza -->
+<path d="M66,128 L104,128 L96,208 L54,206 Z" fill="url(#met2)"/>
+<path d="M66,128 L104,128 L100,146 L64,146 Z" fill="#4A6E80"/>
+<g fill="none" stroke="#0A141A" stroke-opacity="0.8" stroke-width="3">
+  <path d="M62,162 L98,162"/><path d="M60,180 L95,180"/>
+</g>
+<path d="M66,128 L54,206" fill="none" stroke="#A8CDDC" stroke-opacity="0.6" stroke-width="2.6"/>
+
+<!-- govde -->
+<path d="M42,74 L150,66 L178,86 L176,118 L142,130 L46,126 Z" fill="url(#met)"/>
+<path d="M54,84 L146,78 L166,92 L164,112 L140,120 L56,116 Z" fill="#24404E" opacity="0.85"/>
+<!-- enerji hucresi -->
+<rect x="70" y="90" width="52" height="22" rx="7" fill="#0C1820"/>
+<rect x="74" y="94" width="44" height="14" rx="5" fill="url(#energy)"/>
+<g fill="#0C1820" opacity="0.6">
+  <rect x="84" y="94" width="4" height="14"/><rect x="98" y="94" width="4" height="14"/>
+</g>
+
+<!-- namlu -->
+<rect x="152" y="80" width="56" height="30" rx="8" fill="url(#met)"/>
+<rect x="152" y="80" width="56" height="30" rx="8" fill="none" stroke="#A8CDDC" stroke-opacity="0.5" stroke-width="2.4"/>
+<rect x="160" y="74" width="34" height="10" rx="4" fill="#4A6E80"/>
+<!-- namlu agzi + kivilcim -->
+<circle cx="206" cy="95" r="13" fill="#0C1820"/>
+<circle cx="206" cy="95" r="8" fill="#FFE066" filter="url(#tight)"/>
+<circle cx="206" cy="95" r="3.5" fill="#FFFFFF"/>
+<g stroke="#FFE066" stroke-width="3.4" stroke-linecap="round" opacity="0.9">
+  <path d="M224,95 L242,95"/><path d="M220,78 L234,66"/><path d="M220,112 L234,124"/>
+</g>
+
+<!-- tetik korugu -->
+<path d="M100,128 C122,128 130,148 118,164" fill="none" stroke="#2A4654" stroke-width="8" stroke-linecap="round"/>
+<path d="M106,136 L110,152" stroke="#8FB4C4" stroke-width="5" stroke-linecap="round"/>
+
+<!-- rim light -->
+<path d="M42,74 L150,66 L178,86" fill="none" stroke="#CFE8F4" stroke-opacity="0.85" stroke-width="3" stroke-linejoin="round"/>
+<path d="M152,80 L208,80" fill="none" stroke="#CFE8F4" stroke-opacity="0.6" stroke-width="2.6"/>
+</svg>

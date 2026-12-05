@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: "UpgradeData_\xD6fke"
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: ofke
+  title: "\xD6fke"
+  description: "T\xFCm hasar +%14"
+  icon: {fileID: 21300000, guid: 3841dcf008074224385d62dcfd06e983, type: 3}
+  accent: {r: 1, g: 0.23137255, b: 0.41960785, a: 1}
+  resonance: 3
+  kind: 2
+  weapon: {fileID: 0}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.14
+  instantHeal: 0
+  isEvolution: 0
+  requiresWeapon: {fileID: 0}
+  requiresUpgrade: {fileID: 0}
+  requiresUpgradeStacks: 3
+  maxStacks: 5
+  weight: 1.3
+  minPlayerLevel: 1

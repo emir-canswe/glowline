@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 03 ikonu : ZINCIR YILDIRIM -->
+<defs>
+  <linearGradient id="boltG" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.35" stop-color="#CFF8FF"/>
+    <stop offset="0.7" stop-color="#2EE6FF"/>
+    <stop offset="1"   stop-color="#1A6FA8"/>
+  </linearGradient>
+  <radialGradient id="nodeG" cx="0.5" cy="0.4" r="0.6">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.4" stop-color="#9BF3FF"/>
+    <stop offset="1"   stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="mid" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2"/></filter>
+  <path id="boltPath" d="M150,16 L96,106 L138,106 L74,240 L112,142 L72,142 Z"/>
+</defs>
+
+<!-- arka parlama -->
+<g filter="url(#soft)" opacity="0.8">
+  <use href="#boltPath" fill="#2EE6FF"/>
+</g>
+
+<!-- zincirleme hedef dugumleri -->
+<g>
+  <circle cx="196" cy="70" r="20" fill="url(#nodeG)" opacity="0.9"/>
+  <circle cx="196" cy="70" r="9" fill="#0E2838" stroke="#9BF3FF" stroke-opacity="0.9" stroke-width="2.4"/>
+  <circle cx="196" cy="70" r="3.4" fill="#FFFFFF"/>
+  <circle cx="212" cy="168" r="17" fill="url(#nodeG)" opacity="0.75"/>
+  <circle cx="212" cy="168" r="8" fill="#0E2838" stroke="#9BF3FF" stroke-opacity="0.75" stroke-width="2.2"/>
+  <circle cx="40" cy="92" r="15" fill="url(#nodeG)" opacity="0.65"/>
+  <circle cx="40" cy="92" r="7" fill="#0E2838" stroke="#9BF3FF" stroke-opacity="0.65" stroke-width="2"/>
+</g>
+
+<!-- zincir arklari (hedeften hedefe) -->
+<g fill="none" stroke="#9BF3FF" stroke-opacity="0.75" stroke-width="3.2" stroke-linecap="round" filter="url(#mid)">
+  <path d="M150,30 L172,52 L182,44 L196,66"/>
+  <path d="M196,76 L188,110 L204,122 L212,160"/>
+  <path d="M96,100 L76,96 L64,104 L44,94"/>
+</g>
+<g fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.6" stroke-linecap="round">
+  <path d="M150,30 L172,52 L182,44 L196,66"/>
+  <path d="M196,76 L188,110 L204,122 L212,160"/>
+  <path d="M96,100 L76,96 L64,104 L44,94"/>
+</g>
+
+<!-- ana yildirim -->
+<use href="#boltPath" fill="url(#boltG)"/>
+<use href="#boltPath" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M146,26 L102,100" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.85" filter="url(#tight)"/>
+<path d="M110,150 L82,228" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7" filter="url(#tight)"/>
+
+<!-- kivilcim zerreleri -->
+<g fill="#CFF8FF">
+  <circle cx="166" cy="78" r="3.4"/><circle cx="88" cy="132" r="3"/>
+  <circle cx="126" cy="188" r="2.6"/><circle cx="118" cy="62" r="2.6"/>
+  <circle cx="60" cy="196" r="2.4"/><circle cx="178" cy="124" r="2.4"/>
+</g>
+</svg>

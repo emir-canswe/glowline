@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 10 : NISANCI  (uzaktan nisan alan ince keskin nisanci dronu) -->
+<defs>
+  <linearGradient id="hull" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#8E7BE0"/>
+    <stop offset="0.45" stop-color="#3A2A80"/>
+    <stop offset="1"    stop-color="#120B2C"/>
+  </linearGradient>
+  <linearGradient id="fin" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5A47B0"/>
+    <stop offset="1" stop-color="#140C30"/>
+  </linearGradient>
+  <linearGradient id="barrel" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#B9A8FF"/>
+    <stop offset="0.4" stop-color="#3B2C82"/>
+    <stop offset="1"   stop-color="#100A26"/>
+  </linearGradient>
+  <radialGradient id="lens" cx="0.4" cy="0.35" r="0.7">
+    <stop offset="0"    stop-color="#FFE3EA"/>
+    <stop offset="0.3"  stop-color="#FF3B6B"/>
+    <stop offset="1"    stop-color="#4A0616"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.4"/></filter>
+</defs>
+
+<!-- arka parilti + nisan cizgisi -->
+<g filter="url(#soft)" opacity="0.6">
+  <ellipse cx="128" cy="150" rx="46" ry="54" fill="#6A4CFF" opacity="0.45"/>
+  <circle cx="128" cy="20" r="12" fill="#FF3B6B" opacity="0.7"/>
+</g>
+
+<!-- yan kanatciklar (keskin, geriye yatik) -->
+<path d="M100,128 L30,176 L44,190 L104,160 Z" fill="url(#fin)"/>
+<path d="M156,128 L226,176 L212,190 L152,160 Z" fill="url(#fin)"/>
+<path d="M100,128 L30,176" fill="none" stroke="#B9A8FF" stroke-opacity="0.55" stroke-width="2.4"/>
+<path d="M156,128 L226,176" fill="none" stroke="#8E7BE0" stroke-opacity="0.35" stroke-width="2.2"/>
+<!-- kanat uclarinda sabitleyici isiklar -->
+<circle cx="38" cy="182" r="5" fill="#FF3B6B" filter="url(#tight)"/>
+<circle cx="218" cy="182" r="5" fill="#FF3B6B" filter="url(#tight)"/>
+
+<!-- arka itici -->
+<path d="M110,196 L146,196 L140,226 L116,226 Z" fill="#1A1040"/>
+<ellipse cx="128" cy="224" rx="12" ry="5" fill="#9B86FF" filter="url(#tight)" opacity="0.9"/>
+
+<!-- ana govde: uzun elmas -->
+<path d="M128,56 L160,110 L156,176 L128,206 L100,176 L96,110 Z" fill="url(#hull)"/>
+<path d="M128,56 L160,110 L136,128 L128,94 Z" fill="#8E7BE0" opacity="0.35"/>
+<path d="M128,56 L96,110 L120,128 L128,94 Z" fill="#20154C" opacity="0.8"/>
+<path d="M100,176 L128,150 L156,176 L128,206 Z" fill="#150D34" opacity="0.85"/>
+<g fill="none" stroke="#0C0620" stroke-opacity="0.85" stroke-width="2.2">
+  <path d="M128,94 L128,150"/><path d="M120,128 L136,128"/><path d="M100,176 L128,150 L156,176"/>
+</g>
+
+<!-- uzun namlu -->
+<path d="M121,62 L135,62 L132,10 L124,10 Z" fill="url(#barrel)"/>
+<rect x="116" y="50" width="24" height="10" rx="3" fill="#2A1D66" stroke="#9B86FF" stroke-opacity="0.5" stroke-width="1.8"/>
+<rect x="119" y="30" width="18" height="7" rx="2.5" fill="#24185A" stroke="#9B86FF" stroke-opacity="0.4" stroke-width="1.6"/>
+<path d="M124,12 L132,12 L131,4 L125,4 Z" fill="#0C0620"/>
+<circle cx="128" cy="8" r="4" fill="#FF3B6B" filter="url(#tight)"/>
+
+<!-- durbun gozu -->
+<circle cx="128" cy="122" r="17" fill="#0B0618"/>
+<circle cx="128" cy="122" r="13" fill="url(#lens)"/>
+<circle cx="128" cy="122" r="17" fill="none" stroke="#B9A8FF" stroke-opacity="0.55" stroke-width="2"/>
+<path d="M128,103 L128,111 M128,133 L128,141 M109,122 L117,122 M139,122 L147,122" stroke="#FF8FAA" stroke-opacity="0.7" stroke-width="1.6"/>
+<circle cx="123" cy="117" r="3.2" fill="#FFFFFF" opacity="0.9"/>
+
+<!-- rim light -->
+<path d="M128,56 L96,110 L100,176" fill="none" stroke="#D6CCFF" stroke-opacity="0.8" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M128,56 L160,110" fill="none" stroke="#B9A8FF" stroke-opacity="0.4" stroke-width="2.2"/>
+</svg>

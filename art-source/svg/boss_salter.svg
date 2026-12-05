@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- AKIM / BOSS 01 : SALTER  (Bolge I - dev devre kesici) -->
+<defs>
+  <linearGradient id="drum" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop offset="0"    stop-color="#A8B4C4"/>
+    <stop offset="0.28" stop-color="#5A6A80"/>
+    <stop offset="0.68" stop-color="#28323F"/>
+    <stop offset="1"    stop-color="#10161E"/>
+  </linearGradient>
+  <linearGradient id="armG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#8A98AC"/>
+    <stop offset="0.45" stop-color="#3A4656"/>
+    <stop offset="1"   stop-color="#141A24"/>
+  </linearGradient>
+  <linearGradient id="hotG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#FFE9B8"/>
+    <stop offset="0.35" stop-color="#FF9A2E"/>
+    <stop offset="1"   stop-color="#C2300A"/>
+  </linearGradient>
+  <radialGradient id="eyeG" cx="0.5" cy="0.4" r="0.62">
+    <stop offset="0"    stop-color="#FFFFFF"/>
+    <stop offset="0.22" stop-color="#FFE9B8"/>
+    <stop offset="0.55" stop-color="#FF6A00"/>
+    <stop offset="1"    stop-color="#FF6A00" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="beamG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#FF6A00" stop-opacity="0.9"/>
+    <stop offset="1"   stop-color="#FF6A00" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="mid"  x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="tight" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.2"/></filter>
+
+  <!-- lazer kolu -->
+  <g id="arm">
+    <rect x="-20" y="-220" width="40" height="168" rx="10" fill="url(#armG)"/>
+    <rect x="-20" y="-220" width="40" height="168" rx="10" fill="none" stroke="#0A0E14" stroke-opacity="0.8" stroke-width="3"/>
+    <path d="M-18,-212 L-18,-60" stroke="#C4D0E0" stroke-opacity="0.65" stroke-width="3.4" stroke-linecap="round"/>
+    <g fill="none" stroke="#0A0E14" stroke-opacity="0.7" stroke-width="3">
+      <path d="M-20,-180 L20,-180"/><path d="M-20,-140 L20,-140"/><path d="M-20,-100 L20,-100"/>
+    </g>
+    <!-- eklem -->
+    <circle cx="0" cy="-52" r="26" fill="#3A4656" stroke="#8A98AC" stroke-opacity="0.7" stroke-width="3.4"/>
+    <circle cx="0" cy="-52" r="11" fill="#141A24"/>
+    <!-- lazer emitörü -->
+    <path d="M-22,-246 L22,-246 L14,-216 L-14,-216 Z" fill="#1C242E" stroke="#FF9A2E" stroke-opacity="0.75" stroke-width="3"/>
+    <circle cx="0" cy="-242" r="11" fill="url(#eyeG)"/>
+    <circle cx="0" cy="-242" r="4.5" fill="#FFFFFF"/>
+    <!-- isin -->
+    <rect x="-7" y="-330" width="14" height="86" fill="url(#hotG)" opacity="0.85" filter="url(#mid)"/>
+    <rect x="-2.6" y="-330" width="5.2" height="86" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.75">
+  <circle cx="256" cy="256" r="120" fill="#FF6A00" opacity="0.55"/>
+</g>
+
+<!-- donen kollar -->
+<use href="#arm" transform="translate(256,256) rotate(32)"/>
+<use href="#arm" transform="translate(256,256) rotate(122)"/>
+<use href="#arm" transform="translate(256,256) rotate(212)"/>
+<use href="#arm" transform="translate(256,256) rotate(302)"/>
+
+<!-- dis bilezik -->
+<circle cx="256" cy="256" r="150" fill="none" stroke="#28323F" stroke-width="22"/>
+<circle cx="256" cy="256" r="150" fill="none" stroke="#0A0E14" stroke-opacity="0.8" stroke-width="3"/>
+<circle cx="256" cy="256" r="162" fill="none" stroke="#7E8CA0" stroke-opacity="0.55" stroke-width="3"/>
+<!-- bilezik uzerindeki kor yarıklar -->
+<g fill="url(#hotG)">
+  <path d="M256,96 L272,100 L268,122 L244,122 L240,100 Z"/>
+  <path d="M416,256 L412,272 L390,268 L390,244 L412,240 Z"/>
+  <path d="M256,416 L240,412 L244,390 L268,390 L272,412 Z"/>
+  <path d="M96,256 L100,240 L122,244 L122,268 L100,272 Z"/>
+</g>
+<!-- civatalar -->
+<g fill="#8A98AC" opacity="0.7">
+  <circle cx="368" cy="144" r="8"/><circle cx="144" cy="144" r="8"/>
+  <circle cx="368" cy="368" r="8"/><circle cx="144" cy="368" r="8"/>
+</g>
+
+<!-- ana govde: silindir tambur -->
+<circle cx="256" cy="256" r="118" fill="url(#drum)"/>
+<circle cx="256" cy="256" r="118" fill="none" stroke="#0A0E14" stroke-opacity="0.85" stroke-width="4"/>
+<path d="M256,138 A118,118 0 0 0 138,256" fill="none" stroke="#DCE6F0" stroke-opacity="0.8" stroke-width="5"/>
+
+<!-- tambur plakalari -->
+<circle cx="256" cy="256" r="96" fill="#1C242E"/>
+<circle cx="256" cy="256" r="96" fill="none" stroke="#5A6A80" stroke-opacity="0.7" stroke-width="3.4"/>
+<g fill="#28323F">
+  <path d="M256,166 L322,196 L322,256 L256,256 Z"/>
+  <path d="M322,256 L322,316 L256,346 L256,256 Z"/>
+  <path d="M190,316 L190,256 L256,256 L256,346 Z"/>
+  <path d="M190,196 L256,166 L256,256 L190,256 Z"/>
+</g>
+<g fill="none" stroke="#0A0E14" stroke-opacity="0.8" stroke-width="3.4">
+  <path d="M190,196 L322,316"/><path d="M322,196 L190,316"/>
+  <path d="M256,166 L256,346"/><path d="M166,256 L346,256"/>
+</g>
+
+<!-- SALTER KOLU: dev anahtar -->
+<g transform="translate(256,256) rotate(-24)">
+  <rect x="-22" y="-116" width="44" height="118" rx="14" fill="url(#armG)"/>
+  <rect x="-22" y="-116" width="44" height="118" rx="14" fill="none" stroke="#0A0E14" stroke-opacity="0.85" stroke-width="3.4"/>
+  <path d="M-19,-108 L-19,-10" stroke="#DCE6F0" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+  <rect x="-34" y="-144" width="68" height="36" rx="12" fill="#C2300A"/>
+  <rect x="-34" y="-144" width="68" height="36" rx="12" fill="none" stroke="#FFE9B8" stroke-opacity="0.75" stroke-width="3"/>
+  <rect x="-22" y="-136" width="44" height="12" rx="5" fill="#FF9A2E"/>
+</g>
+
+<!-- merkez goz / cekirdek -->
+<circle cx="256" cy="256" r="52" fill="#120A08"/>
+<circle cx="256" cy="256" r="46" fill="url(#eyeG)"/>
+<circle cx="256" cy="256" r="20" fill="#FFFFFF" filter="url(#tight)"/>
+<circle cx="256" cy="256" r="52" fill="none" stroke="#FF9A2E" stroke-opacity="0.85" stroke-width="4"/>
+<!-- goz kapagi / kirpik plakalari -->
+<g fill="#28323F">
+  <path d="M212,222 L300,222 L292,206 L220,206 Z"/>
+  <path d="M212,290 L300,290 L292,306 L220,306 Z"/>
+</g>
+<path d="M226,236 C238,224 274,224 286,236" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="5" stroke-linecap="round"/>
+
+<!-- yayilan enerji seridi -->
+<g opacity="0.5">
+  <rect x="256" y="250" width="200" height="12" fill="url(#beamG)"/>
+  <rect x="56" y="250" width="200" height="12" fill="url(#beamG)" transform="rotate(180 256 256)"/>
+</g>
+</svg>

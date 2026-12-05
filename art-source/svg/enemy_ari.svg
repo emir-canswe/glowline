@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 12 : ARI  (kucuk, cok hizli, suru halinde gelen ignecik) -->
+<defs>
+  <linearGradient id="body" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#B58CFF"/>
+    <stop offset="0.45" stop-color="#4B2A92"/>
+    <stop offset="1"    stop-color="#170A34"/>
+  </linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFB8F2" stop-opacity="0.75"/>
+    <stop offset="1" stop-color="#FF4FD8" stop-opacity="0.12"/>
+  </linearGradient>
+  <radialGradient id="eye" cx="0.4" cy="0.35" r="0.7">
+    <stop offset="0"   stop-color="#FFE6FA"/>
+    <stop offset="0.35" stop-color="#FF4FD8"/>
+    <stop offset="1"   stop-color="#4A0640"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.65">
+  <ellipse cx="128" cy="136" rx="56" ry="64" fill="#FF4FD8" opacity="0.35"/>
+</g>
+
+<!-- kanatlar: yari saydam, ince damarli -->
+<path d="M112,104 C70,60 30,70 32,104 C34,132 78,136 112,120 Z" fill="url(#wing)"/>
+<path d="M144,104 C186,60 226,70 224,104 C222,132 178,136 144,120 Z" fill="url(#wing)"/>
+<path d="M112,124 C82,138 54,160 64,180 C76,196 104,170 116,140 Z" fill="url(#wing)" opacity="0.8"/>
+<path d="M144,124 C174,138 202,160 192,180 C180,196 152,170 140,140 Z" fill="url(#wing)" opacity="0.8"/>
+<g fill="none" stroke="#FFD2F6" stroke-opacity="0.55" stroke-width="1.6">
+  <path d="M110,108 C84,88 56,86 40,100"/><path d="M146,108 C172,88 200,86 216,100"/>
+  <path d="M112,130 C94,146 78,162 70,176"/><path d="M144,130 C162,146 178,162 186,176"/>
+</g>
+
+<!-- igne (arkada) -->
+<path d="M120,214 L136,214 L128,246 Z" fill="#1A0D34"/>
+<path d="M124,218 L132,218 L128,240 Z" fill="#FF4FD8" filter="url(#tight)"/>
+
+<!-- karin: cizgili, bolumlu -->
+<path d="M128,132 L156,150 L160,190 L140,218 L116,218 L96,190 L100,150 Z" fill="url(#body)"/>
+<g fill="#FF4FD8" opacity="0.75">
+  <path d="M100,160 L156,160 L157,170 L99,170 Z"/>
+  <path d="M98,186 L158,186 L156,196 L100,196 Z"/>
+</g>
+<g fill="none" stroke="#0E0620" stroke-opacity="0.85" stroke-width="2.2">
+  <path d="M100,150 L156,150"/><path d="M99,176 L157,176"/><path d="M104,204 L152,204"/>
+</g>
+
+<!-- gogus -->
+<path d="M128,76 L152,92 L154,124 L128,138 L102,124 L104,92 Z" fill="url(#body)"/>
+<path d="M128,76 L152,92 L136,104 L128,90 Z" fill="#B58CFF" opacity="0.35"/>
+
+<!-- bas + antenler -->
+<path d="M116,74 C100,50 96,34 88,26" fill="none" stroke="#2A1556" stroke-width="4" stroke-linecap="round"/>
+<path d="M140,74 C156,50 160,34 168,26" fill="none" stroke="#2A1556" stroke-width="4" stroke-linecap="round"/>
+<circle cx="88" cy="26" r="4.5" fill="#FF4FD8" filter="url(#tight)"/>
+<circle cx="168" cy="26" r="4.5" fill="#FF4FD8" filter="url(#tight)"/>
+<path d="M128,46 L150,62 L146,84 L128,92 L110,84 L106,62 Z" fill="#2E1760"/>
+<!-- bilesik gozler -->
+<ellipse cx="116" cy="68" rx="9" ry="11" fill="url(#eye)"/>
+<ellipse cx="140" cy="68" rx="9" ry="11" fill="url(#eye)"/>
+<circle cx="113" cy="64" r="2.6" fill="#FFFFFF"/>
+<circle cx="137" cy="64" r="2.6" fill="#FFFFFF"/>
+<!-- cene -->
+<path d="M120,90 L128,104 L136,90" fill="none" stroke="#FF4FD8" stroke-opacity="0.8" stroke-width="3" stroke-linejoin="round"/>
+
+<!-- rim light -->
+<path d="M128,76 L104,92 L102,124" fill="none" stroke="#E2CCFF" stroke-opacity="0.8" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M128,132 L100,150 L96,190" fill="none" stroke="#E2CCFF" stroke-opacity="0.6" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

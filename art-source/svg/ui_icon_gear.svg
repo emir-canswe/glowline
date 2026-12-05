@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / ikon : ayarlar (dislisi kirpik koseli, oyunun sekil diliyle). -->
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<g transform="translate(64 64)">
+  <g id="teeth" fill="#5CC8FF">
+    <path d="M-9,-50 H9 L12,-36 H-12 Z"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(45)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(90)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(135)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(180)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(225)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(270)"/>
+    <path d="M-9,-50 H9 L12,-36 H-12 Z" transform="rotate(315)"/>
+  </g>
+  <circle r="38" fill="#5CC8FF" filter="url(#g)" opacity="0.55"/>
+  <circle r="36" fill="#5CC8FF"/>
+  <circle r="30" fill="#0B1A2C"/>
+  <circle r="16" fill="none" stroke="#E6F7FF" stroke-width="7"/>
+  <path d="M-22,-14 A26,26 0 0 1 -4,-25" fill="none" stroke="#E6F7FF" stroke-opacity="0.8" stroke-width="4" stroke-linecap="round"/>
+</g>
+</svg>

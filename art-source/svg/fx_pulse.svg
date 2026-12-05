@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / FX : PULSE  (seviye/kombo halkasi; INCE ve yumusak — fx_ring buyutulunce
+     kalinlasip ekrani kapatiyordu). Beyaz cizilir, Unity'de renklendirilir. -->
+<defs>
+  <filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3.5"/></filter>
+</defs>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-opacity="0.45" filter="url(#g)"/>
+<circle cx="128" cy="128" r="118" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="128" cy="128" r="110" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="3 9"/>
+</svg>

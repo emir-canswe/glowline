@@ -1,0 +1,222 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6b08fe26e2aa8a41ba1a5d8fabf0a6f, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.GameConfig
+  playerPrefab: {fileID: 3935361295068113857, guid: 20291116ceb56014b93227ed78bfa448, type: 3}
+  enemyPrefab: {fileID: 9117403071438679261, guid: 5207094572422894593c2c98383b9587, type: 3}
+  projectilePrefab: {fileID: 844144725084142324, guid: b55e17718a065d3418cb33bb6dedf9bd, type: 3}
+  orbitBladePrefab: {fileID: 4038342812680198038, guid: 34122c53df9743f4e8a5f18923ecb3ea, type: 3}
+  xpGemPrefab: {fileID: 6364240681001624113, guid: 3c189ebb701b2a64d90dbed6a1a08d5b, type: 3}
+  goldCoinPrefab: {fileID: 4463621036811699296, guid: f4904c4b7cc886e4882f1e0d00734a54, type: 3}
+  damageTextPrefab: {fileID: 4878983430021472502, guid: e5fe05e1410f0ec4d981ba9fdf291702, type: 3}
+  hitSparkPrefab: {fileID: 2212749254100892868, guid: c1faefb15fca47e47bb3b07c4ca7873c, type: 3}
+  deathBurstPrefab: {fileID: 6750349860646636903, guid: c085eca0591bfe2469bc1599bb48c479, type: 3}
+  chestPrefab: {fileID: 3158311524086768942, guid: 20ba27c9f94d2034cb92ad128542e574, type: 3}
+  chainArcPrefab: {fileID: 8288439885016738661, guid: 56ae3e1f73c623e45b10f3ea3d363e28, type: 3}
+  beamPrefab: {fileID: 2618421935391940386, guid: 02e1976d1cf16db46be51abc6747269f, type: 3}
+  minePrefab: {fileID: 2399974170318620193, guid: f0bccc488e4871a44acd2f7a3c5c944f, type: 3}
+  singularityPrefab: {fileID: 1030931648538801214, guid: 791dd6c59877d6148a62d0eca6a4a8df, type: 3}
+  dronePrefab: {fileID: 8089114043460393891, guid: e89a496a6c3807c4382563e080401b6e, type: 3}
+  hazardPrefab: {fileID: 263405583374749424, guid: af3c5dbf0342b79468d675a9e303a8ed, type: 3}
+  enemyProjectilePrefab: {fileID: 6381269568005435902, guid: 86ca28ceb15cb4747a0e46549337594e, type: 3}
+  breakerBossPrefab: {fileID: 8965117774936678523, guid: 7c31c3e46727e194ba5ab47a262a3a40, type: 3}
+  choirBossPrefab: {fileID: 7825172276171024650, guid: d42140550ea4f8544ad98f149298a784, type: 3}
+  queenBossPrefab: {fileID: 8326766438826277077, guid: bec5c31a6686d2349ac334ac5ab29697, type: 3}
+  zeroBossPrefab: {fileID: 1209804950054507291, guid: cfa7f4e0089a38649b18d857a811a642, type: 3}
+  shockRingPrefab: {fileID: 6088006796931804307, guid: 08a0112ab81cbfb4290c36b3de5da603, type: 3}
+  bossArmPrefab: {fileID: 7092418925468955823, guid: 0f17e755b4d2ad542a2995f57bcac6ba, type: 3}
+  audioBank: {fileID: 11400000, guid: bb9dd868e41c59d42be824aefbab8ebe, type: 2}
+  musicGame: {fileID: 8300000, guid: 9375c6fa10fb126499e80db15098a5e5, type: 3}
+  musicMenu: {fileID: 8300000, guid: 4fe819e57e7f9394098ccd66b133a3fe, type: 3}
+  musicBoss: {fileID: 8300000, guid: 0ac9affeca6d75248a86cc35d6c79d5a, type: 3}
+  levelPulsePrefab: {fileID: 6575226846652986241, guid: 0a280cf95136efd40b65b6b4e37d08cf, type: 3}
+  deathFlashPrefab: {fileID: 7141047894825461065, guid: 3cbe0fd1bce0ce44ba0dff87855fac33, type: 3}
+  characters:
+  - {fileID: 11400000, guid: 60fe4e86359d73f42b21a0d64ca462bf, type: 2}
+  - {fileID: 11400000, guid: 5cea977b16f84e94d801fa41d3b773c1, type: 2}
+  - {fileID: 11400000, guid: 1fc13c5ae8893974185695e8adc9cf15, type: 2}
+  - {fileID: 11400000, guid: b9c17650cebd760499e5d89942148b7e, type: 2}
+  metaUpgrades:
+  - {fileID: 11400000, guid: 142901df463ed234690622ee6a0e7f0b, type: 2}
+  - {fileID: 11400000, guid: 2826209728c68a942812a437006e1f7f, type: 2}
+  - {fileID: 11400000, guid: ce4689e6a567827478d3b573a62dbd0c, type: 2}
+  - {fileID: 11400000, guid: 154b5466bac2f8f4cabb5eb1909a552e, type: 2}
+  - {fileID: 11400000, guid: d725c15275cf569488c1f1791497e6f8, type: 2}
+  - {fileID: 11400000, guid: bdce656db72e53945b885973b183895c, type: 2}
+  - {fileID: 11400000, guid: 1c420cba7800ef0429c577517ee55a87, type: 2}
+  - {fileID: 11400000, guid: 302e07a1398f93b4081537b7f76feb93, type: 2}
+  levels:
+  - {fileID: 11400000, guid: 531133dffc8a9634eb622cf6428e44b0, type: 2}
+  - {fileID: 11400000, guid: 00ea28e90cb3e8a4aa23fc7e2c756f96, type: 2}
+  - {fileID: 11400000, guid: 64b987a3561ba084bb24f111503b4a6b, type: 2}
+  - {fileID: 11400000, guid: 2464f2f8f2c2a3d49a556a44563a6d87, type: 2}
+  - {fileID: 11400000, guid: 96f44ac104dd1de408083b99f8333bce, type: 2}
+  - {fileID: 11400000, guid: 2d528172e6a874844af787eaedda4587, type: 2}
+  - {fileID: 11400000, guid: c0f8c1da7376a3a4cae5b1eeb1f386fc, type: 2}
+  - {fileID: 11400000, guid: 7eb0ce2000a3a68478f041639444c789, type: 2}
+  - {fileID: 11400000, guid: 2fe6130fd16feb14385120adbc5c20b5, type: 2}
+  - {fileID: 11400000, guid: d9b9f956ca62e964fac53d3b3770066d, type: 2}
+  - {fileID: 11400000, guid: 1b1a0a65fa4214c4a889716ad37cca30, type: 2}
+  - {fileID: 11400000, guid: 4aa9f1f8159bd664db72c6c6aea7674a, type: 2}
+  - {fileID: 11400000, guid: 53d7843cfe8fbf24d955c89e9e3f909e, type: 2}
+  - {fileID: 11400000, guid: b797032dddcbabf40ad3cea8ce18ea50, type: 2}
+  - {fileID: 11400000, guid: 0f07106cbfb772749aab2c5b578a3b64, type: 2}
+  - {fileID: 11400000, guid: 62e8331ed287f624e99d58d79019b6bf, type: 2}
+  - {fileID: 11400000, guid: 81113324e89892f488fb4d5c0b165459, type: 2}
+  - {fileID: 11400000, guid: ba12825811310bb4a9b434c1ed3e30c9, type: 2}
+  - {fileID: 11400000, guid: bf4cc5610776a5c4cb673e60c439dc8c, type: 2}
+  - {fileID: 11400000, guid: 4916dd0d7819d04468421f6e79c57e28, type: 2}
+  - {fileID: 11400000, guid: 7234e7915f252f442802337f0bb5b7fb, type: 2}
+  - {fileID: 11400000, guid: d040b455c0208f84eb884bdeacd29596, type: 2}
+  - {fileID: 11400000, guid: f095faddc0eb3674498fc35c824562ab, type: 2}
+  - {fileID: 11400000, guid: 76ccca22aa4e33a408f1281c74fb43b2, type: 2}
+  bosses:
+  - {fileID: 11400000, guid: 759450c16a856eb489b983f6e47d538b, type: 2}
+  - {fileID: 11400000, guid: 451985a27b0be254cb19905a6cd17bab, type: 2}
+  - {fileID: 11400000, guid: e6507b5eddfd3a749ad9794d9fb4649c, type: 2}
+  - {fileID: 11400000, guid: c24b586a0e9ab804785ffbebb7224dc9, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 8280e564ff039fc4ca8a2a08c46b8e15, type: 2}
+  - {fileID: 11400000, guid: 4b43a0a3be98e324cbc538af09e490ce, type: 2}
+  - {fileID: 11400000, guid: 0ac0d2ed3adb67a4eb56238fd0369e7a, type: 2}
+  - {fileID: 11400000, guid: 2ae832a77ae0c424daa877eb53fe8f4c, type: 2}
+  - {fileID: 11400000, guid: f1dfc111525ab6246b9298795206c7a0, type: 2}
+  - {fileID: 11400000, guid: 87d29f246a9383f4e951eb965af6f4a3, type: 2}
+  - {fileID: 11400000, guid: c9722a1c81452964dae9f5e913bf1eb1, type: 2}
+  - {fileID: 11400000, guid: 26de08b7681e7eb4fbb5a37dad46d327, type: 2}
+  - {fileID: 11400000, guid: 337d813983ccdc54faba651b7709fdbf, type: 2}
+  - {fileID: 11400000, guid: c18f8d4619740f649b4e0b6dede08856, type: 2}
+  - {fileID: 11400000, guid: 6ad3b969cd3dd7e4f8947d70b2074efa, type: 2}
+  - {fileID: 11400000, guid: e4ea0cba258d59647b418637f0869e14, type: 2}
+  - {fileID: 11400000, guid: ad1fc173aa5c29846ae9f2b6f9d61cb5, type: 2}
+  - {fileID: 11400000, guid: 07efc1eaa58c7cf4fbc22f92e3e7cc58, type: 2}
+  - {fileID: 11400000, guid: 70d940335d5821d429147a85ff43a55e, type: 2}
+  - {fileID: 11400000, guid: f154aa3000b887645991a557d00d4ec0, type: 2}
+  - {fileID: 11400000, guid: f494247c95bcb5444a25b2b5ef6e8a40, type: 2}
+  - {fileID: 11400000, guid: 21957ee398ae323489dff5967e4dfaa9, type: 2}
+  - {fileID: 11400000, guid: 970a5aa5d3060a8408f3484a2dc10325, type: 2}
+  - {fileID: 11400000, guid: d8c210572bfa46c4a8626c327f42b3f5, type: 2}
+  - {fileID: 11400000, guid: db78a6d5125bbda43bbb9a20dbe4caa0, type: 2}
+  - {fileID: 11400000, guid: 0f5547ec1a84c05419d603e0ac6ec766, type: 2}
+  - {fileID: 11400000, guid: 23880b9b8c9abde4b868d08635c94e77, type: 2}
+  - {fileID: 11400000, guid: b0ed8fcbcfd11bf4a9407894ec923235, type: 2}
+  - {fileID: 11400000, guid: 15d60783f1f826244804e35c2512c091, type: 2}
+  - {fileID: 11400000, guid: 248aa9f9d937d11478727bb127ae6169, type: 2}
+  - {fileID: 11400000, guid: 5ed8703822d64c14b850c2169513c1e9, type: 2}
+  - {fileID: 11400000, guid: 2c405e43778153d4da2faaa88e746e8c, type: 2}
+  - {fileID: 11400000, guid: b5e02e7619bd02b49a471bc3a4d1f2c5, type: 2}
+  - {fileID: 11400000, guid: 5b22a0a78c7320444a03eb243aacc869, type: 2}
+  - {fileID: 11400000, guid: 183f6410174de1843b1cb0818087f6c9, type: 2}
+  - {fileID: 11400000, guid: 839a4251c926712449c3fb2e48167c9f, type: 2}
+  - {fileID: 11400000, guid: 7154d3b91c21d20438b13cc43acbf815, type: 2}
+  - {fileID: 11400000, guid: 30333b46303ad4046adde3483370e655, type: 2}
+  - {fileID: 11400000, guid: 4bb576aec68e7994e864e4f7d09815a5, type: 2}
+  - {fileID: 11400000, guid: 372c4776ec522a54f9187974cfa9c530, type: 2}
+  - {fileID: 11400000, guid: ab004f797e663cf40ad56e76795b193b, type: 2}
+  - {fileID: 11400000, guid: 3e8724eada7826b4eb5cba3a7e8d1bbd, type: 2}
+  - {fileID: 11400000, guid: f7f07aa4d265a5748aa881f6cd6a3cdb, type: 2}
+  - {fileID: 11400000, guid: 711422d5040ff174fb778349dd985698, type: 2}
+  - {fileID: 11400000, guid: c40535f888741ac42973143e7101f72e, type: 2}
+  - {fileID: 11400000, guid: 4f4ba8ef98e0265449a4e0437f20a87f, type: 2}
+  - {fileID: 11400000, guid: 8f9313d3d4d4c344683d7530602ca338, type: 2}
+  - {fileID: 11400000, guid: 7db42de0f95189741b555825340cb43e, type: 2}
+  relics:
+  - {fileID: 11400000, guid: 5af30771439a1144db314f2cfb2b0405, type: 2}
+  - {fileID: 11400000, guid: 5026586b86bc0d241bfb2660ae2b12ef, type: 2}
+  - {fileID: 11400000, guid: f4b4ead5270d66d4fbd79b17369649fe, type: 2}
+  - {fileID: 11400000, guid: d6aaffe28a2f01e41a47e15aed6ef54e, type: 2}
+  - {fileID: 11400000, guid: eb52156d3858baa4e91438ba701d5b20, type: 2}
+  - {fileID: 11400000, guid: c4d5dcb7f59b28f47b08a6524630b5eb, type: 2}
+  - {fileID: 11400000, guid: 758efb2e9923a3640a66a2c74d4dedaf, type: 2}
+  - {fileID: 11400000, guid: 642ac25bdb2270d4592ddee67b51faaa, type: 2}
+  relicOfferMinutes:
+  - 4
+  - 9
+  - 14
+  - 19
+  cardsPerLevelUp: 3
+  weaponSlots: 6
+  passiveSlots: 6
+  xpCurveA: 4
+  xpCurveB: 3.6
+  xpCurveC: 0.38
+  spawnTable:
+  - enemy: {fileID: 11400000, guid: 41db89b9b81b8ef4aad99b68f2bd25b4, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 10
+  - enemy: {fileID: 11400000, guid: 0b50274462a044845a317138ef89a7ba, type: 2}
+    fromMinute: 0.5
+    untilMinute: 0
+    weight: 3.5
+  - enemy: {fileID: 11400000, guid: 69403d7e1e1ae9e49b79aaf47bff779d, type: 2}
+    fromMinute: 1
+    untilMinute: 0
+    weight: 1.6
+  - enemy: {fileID: 11400000, guid: a96133dd7cbb82946a1cd270496a4657, type: 2}
+    fromMinute: 1.5
+    untilMinute: 0
+    weight: 3
+  - enemy: {fileID: 11400000, guid: f7aa430ef588cc8468724f1d0b3d1227, type: 2}
+    fromMinute: 2
+    untilMinute: 0
+    weight: 2.5
+  - enemy: {fileID: 11400000, guid: 159c15a3f2f6a834d9816a4f69a5c4b7, type: 2}
+    fromMinute: 2.5
+    untilMinute: 0
+    weight: 1.2
+  - enemy: {fileID: 11400000, guid: 80fdb49c3d501104c8eb68f1f4b2015b, type: 2}
+    fromMinute: 3
+    untilMinute: 0
+    weight: 2
+  - enemy: {fileID: 11400000, guid: f103bb9efb8902b44b6f9e92d7298b43, type: 2}
+    fromMinute: 3.5
+    untilMinute: 0
+    weight: 1.8
+  - enemy: {fileID: 11400000, guid: 037940c22ab4300418658ec5bf315207, type: 2}
+    fromMinute: 4
+    untilMinute: 0
+    weight: 1
+  - enemy: {fileID: 11400000, guid: f54e6e1465e6ee149a850c6abf1eb59c, type: 2}
+    fromMinute: 4.5
+    untilMinute: 0
+    weight: 0.5
+  - enemy: {fileID: 11400000, guid: edef10be3b55ac84abcda53b965c9622, type: 2}
+    fromMinute: 5.5
+    untilMinute: 0
+    weight: 1.2
+  - enemy: {fileID: 11400000, guid: cddf121391258794b890df92031fcaa0, type: 2}
+    fromMinute: 6.5
+    untilMinute: 0
+    weight: 0.25
+  - enemy: {fileID: 11400000, guid: 722e6f6d9dcef2f44aa317221391dad8, type: 2}
+    fromMinute: 7.5
+    untilMinute: 0
+    weight: 0.25
+  baseSpawnRate: 3.4
+  spawnRatePerMinute: 3.4
+  maxSpawnRate: 42
+  maxAliveEnemies: 300
+  enemyHealthPerMinute: 0.2
+  enemyDamagePerMinute: 0.07
+  spawnRingPadding: 1.35
+  despawnDistanceMultiplier: 2.6
+  cameraSize: 7
+  cameraWidth: 10
+  cameraFollowSmoothing: 0.001
+  magnetSpeed: 15
+  collectDistance: 0.45
+  prewarmEnemies: 160
+  prewarmProjectiles: 120
+  prewarmGems: 200
+  prewarmDamageText: 48

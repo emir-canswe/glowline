@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 03 : MITOZ  (bolunmeye hazir, catlamis kitin kuresi) -->
+<defs>
+  <linearGradient id="plateA" x1="0.1" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#9E78E8"/>
+    <stop offset="0.4"  stop-color="#4C2A8E"/>
+    <stop offset="1"    stop-color="#160A2E"/>
+  </linearGradient>
+  <linearGradient id="plateB" x1="0.9" y1="0" x2="0.2" y2="1">
+    <stop offset="0"    stop-color="#8259D4"/>
+    <stop offset="0.45" stop-color="#3C1F74"/>
+    <stop offset="1"    stop-color="#110720"/>
+  </linearGradient>
+  <linearGradient id="fissure" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0"   stop-color="#FF7AE0" stop-opacity="0.2"/>
+    <stop offset="0.25" stop-color="#FFC2F2"/>
+    <stop offset="0.5" stop-color="#FFFFFF"/>
+    <stop offset="0.78" stop-color="#FF7AE0"/>
+    <stop offset="1"   stop-color="#B53CFF" stop-opacity="0.25"/>
+  </linearGradient>
+  <radialGradient id="nucG" cx="0.4" cy="0.35" r="0.7">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.35" stop-color="#FFC2F2"/>
+    <stop offset="1"   stop-color="#B53CFF" stop-opacity="0.1"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.6">
+  <ellipse cx="128" cy="130" rx="70" ry="68" fill="#8B5CF6" opacity="0.45"/>
+  <rect x="120" y="36" width="16" height="188" fill="#FF7AE0" opacity="0.5"/>
+</g>
+
+<!-- disa cikan kitin dikenleri (asimetrik) -->
+<g fill="#1E0F3C">
+  <path d="M104,32 L118,54 L92,52 Z"/>
+  <path d="M152,26 L160,52 L136,48 Z"/>
+  <path d="M206,96 L182,106 L188,80 Z"/>
+  <path d="M212,150 L186,148 L198,170 Z"/>
+  <path d="M46,112 L70,106 L58,86 Z"/>
+  <path d="M50,168 L74,156 L70,182 Z"/>
+  <path d="M110,232 L120,208 L96,212 Z"/>
+  <path d="M158,228 L144,206 L170,204 Z"/>
+</g>
+
+<!-- SOL YARIM: ust uste binen plakalar -->
+<path d="M124,28 L124,228 L96,220 L62,186 L44,136 L52,86 L82,46 Z" fill="url(#plateA)"/>
+<path d="M124,44 L124,112 L86,104 L72,76 L98,54 Z" fill="#6B45B8" opacity="0.55"/>
+<path d="M124,120 L124,186 L92,194 L66,166 L72,128 Z" fill="#2E1860" opacity="0.8"/>
+<g fill="none" stroke="#0D0520" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M124,112 L86,104 L72,76"/>
+  <path d="M124,120 L72,128"/>
+  <path d="M124,186 L92,194"/>
+  <path d="M96,60 L104,108"/>
+</g>
+
+<!-- SAG YARIM -->
+<path d="M132,28 L132,228 L162,218 L194,184 L212,134 L202,84 L172,46 Z" fill="url(#plateB)"/>
+<path d="M132,44 L132,112 L172,102 L186,74 L158,52 Z" fill="#5A39A0" opacity="0.5"/>
+<path d="M132,120 L132,186 L166,192 L190,162 L184,126 Z" fill="#26144F" opacity="0.85"/>
+<g fill="none" stroke="#0D0520" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M132,112 L172,102 L186,74"/>
+  <path d="M132,120 L184,126"/>
+  <path d="M132,186 L166,192"/>
+  <path d="M160,60 L152,108"/>
+</g>
+
+<!-- catlak agzi: ortadaki parlayan yarik -->
+<path d="M128,26 L138,70 L126,106 L140,150 L124,192 L130,230 L122,192 L136,150 L122,106 L134,70 Z"
+      fill="url(#fissure)" opacity="0.95"/>
+<rect x="124.5" y="30" width="7" height="196" fill="url(#fissure)"/>
+
+<!-- yarigin icinden gorunen iki cekirdek -->
+<ellipse cx="128" cy="96"  rx="15" ry="20" fill="url(#nucG)"/>
+<ellipse cx="128" cy="166" rx="13" ry="18" fill="url(#nucG)"/>
+<ellipse cx="128" cy="96"  rx="5" ry="8" fill="#FFFFFF" filter="url(#tight)"/>
+<ellipse cx="128" cy="166" rx="4" ry="7" fill="#FFFFFF" filter="url(#tight)"/>
+
+<!-- yarigi ceviren disler -->
+<g fill="#E8D4FF" opacity="0.8">
+  <path d="M122,58 L114,50 L122,48 Z"/><path d="M134,58 L142,50 L134,48 Z"/>
+  <path d="M122,130 L112,124 L122,120 Z"/><path d="M134,130 L144,124 L134,120 Z"/>
+  <path d="M122,206 L113,200 L122,196 Z"/><path d="M134,206 L143,200 L134,196 Z"/>
+</g>
+
+<!-- rim light -->
+<path d="M124,28 L82,46 L52,86 L44,136" fill="none" stroke="#D8C2FF" stroke-opacity="0.85" stroke-width="3" stroke-linejoin="round"/>
+<path d="M132,28 L172,46 L202,84" fill="none" stroke="#A47CF0" stroke-opacity="0.45" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

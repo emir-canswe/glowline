@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a36c3bb8b936a7542a740632d21e0bed, type: 3}
+  m_Name: BossData_Sifir
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.BossData
+  id: sifir
+  displayName: SIFIR
+  subtitle: "I\u015F\u0131\u011F\u0131n bitti\u011Fi yer"
+  kind: 3
+  sprite: {fileID: 21300000, guid: a5ffd017fdadab54db31c3e29d4aa949, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualSize: 4.2
+  radius: 1.8
+  maxHealth: 6000
+  contactDamage: 34
+  moveSpeed: 0.5
+  xpValue: 600
+  goldValue: 400
+  spawnMinute: 20
+  pauseWaves: 1
+  enrageAt: 0.35
+  enrageSpeedMultiplier: 1.5
+  armSweepSpeed: 42
+  armSweepDuration: 6.5
+  armDamage: 18
+  armLength: 7.5
+  armWidth: 0.42
+  ringPhaseDuration: 5
+  ringInterval: 1.3
+  ringSpeed: 6
+  ringDamage: 20
+  ringGapAngle: 55
+  summonPhaseDuration: 3.5
+  summonEnemy: {fileID: 11400000, guid: edef10be3b55ac84abcda53b965c9622, type: 2}
+  summonCount: 12
+  prefab: {fileID: 1209804950054507291, guid: cfa7f4e0089a38649b18d857a811a642, type: 3}
+  shockRingPrefab: {fileID: 6088006796931804307, guid: 08a0112ab81cbfb4290c36b3de5da603, type: 3}
+  armPrefab: {fileID: 7092418925468955823, guid: 0f17e755b4d2ad542a2995f57bcac6ba, type: 3}
+  deathParticleColor: {r: 0.78039217, g: 0.4862745, b: 1, a: 1}

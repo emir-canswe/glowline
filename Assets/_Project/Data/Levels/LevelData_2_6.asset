@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16dbe8e9edc722749b88ac1769360533, type: 3}
+  m_Name: LevelData_2_6
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.LevelData
+  id: 2-6
+  displayName: KORO
+  region: 2
+  indexInRegion: 6
+  order: 12
+  duration: 140
+  boss: {fileID: 11400000, guid: 451985a27b0be254cb19905a6cd17bab, type: 2}
+  modifiers: 0
+  healthMultiplier: 1.4
+  damageMultiplier: 1.2
+  spawnRateMultiplier: 1.05
+  spawnTable:
+  - enemy: {fileID: 11400000, guid: 41db89b9b81b8ef4aad99b68f2bd25b4, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 6
+  - enemy: {fileID: 11400000, guid: f7aa430ef588cc8468724f1d0b3d1227, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 4
+  - enemy: {fileID: 11400000, guid: 69403d7e1e1ae9e49b79aaf47bff779d, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 3
+  starDamageLimit: 150
+  starKillTarget: 130
+  goldReward: 100
+  goldPerStar: 50

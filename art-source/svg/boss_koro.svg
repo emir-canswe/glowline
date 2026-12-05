@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- AKIM / BOSS 02 : KORO  (Bolge II - uc bagli kure, aralarinda lazer ucgen) -->
+<defs>
+  <radialGradient id="orbG" cx="0.38" cy="0.32" r="0.72">
+    <stop offset="0"    stop-color="#FFFFFF"/>
+    <stop offset="0.18" stop-color="#D8FFF0"/>
+    <stop offset="0.45" stop-color="#4FE0C8"/>
+    <stop offset="0.78" stop-color="#145E72"/>
+    <stop offset="1"    stop-color="#061C28"/>
+  </radialGradient>
+  <linearGradient id="ringG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#CFF4FF"/>
+    <stop offset="0.45" stop-color="#4A8098"/>
+    <stop offset="1"   stop-color="#0E1E28"/>
+  </linearGradient>
+  <linearGradient id="linkG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.5" stop-color="#2EE6FF"/>
+    <stop offset="1"   stop-color="#FFFFFF"/>
+  </linearGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="mid"  x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="tight" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+
+  <!-- tek kure -->
+  <g id="orb">
+    <!-- dis muhafaza halkasi -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#132430" stroke-width="16"/>
+    <circle cx="0" cy="0" r="78" fill="none" stroke="url(#ringG)" stroke-width="9"/>
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#6FD8F0" stroke-opacity="0.4" stroke-width="2.6" stroke-dasharray="8 12"/>
+    <!-- muhafaza pabuclari -->
+    <g fill="#1A3040" stroke="#7FD4E8" stroke-opacity="0.6" stroke-width="2.6">
+      <path d="M-14,-92 L14,-92 L10,-66 L-10,-66 Z"/>
+      <path d="M68,46 L82,70 L60,84 L50,60 Z"/>
+      <path d="M-68,46 L-82,70 L-60,84 L-50,60 Z"/>
+    </g>
+    <!-- kure -->
+    <circle cx="0" cy="0" r="60" fill="url(#orbG)"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#D8FFF0" stroke-opacity="0.55" stroke-width="3"/>
+    <!-- kure ustu meridyen -->
+    <g fill="none" stroke="#06202C" stroke-opacity="0.5" stroke-width="3">
+      <ellipse cx="0" cy="0" rx="28" ry="60"/>
+      <ellipse cx="0" cy="0" rx="60" ry="24"/>
+    </g>
+    <!-- parlama -->
+    <ellipse cx="-20" cy="-24" rx="18" ry="13" fill="#FFFFFF" opacity="0.55" filter="url(#tight)"/>
+    <!-- goz -->
+    <ellipse cx="0" cy="6" rx="22" ry="26" fill="#03161E"/>
+    <ellipse cx="0" cy="6" rx="22" ry="26" fill="none" stroke="#7CFFE4" stroke-opacity="0.75" stroke-width="3"/>
+    <ellipse cx="0" cy="4" rx="9" ry="12" fill="#FF3B6B" filter="url(#tight)"/>
+    <ellipse cx="0" cy="2" rx="4" ry="5" fill="#FFD9E4"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <path d="M256,112 L390,344 L122,344 Z" fill="#2EE6FF" opacity="0.4"/>
+</g>
+
+<!-- UCGEN BAG: temas edene hasar -->
+<g filter="url(#mid)" opacity="0.9">
+  <path d="M256,112 L390,344 L122,344 Z" fill="none" stroke="#2EE6FF" stroke-width="16" stroke-linejoin="round"/>
+</g>
+<path d="M256,112 L390,344 L122,344 Z" fill="none" stroke="url(#linkG)" stroke-width="6" stroke-linejoin="round"/>
+<path d="M256,112 L390,344 L122,344 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.4" stroke-linejoin="round"/>
+<!-- bag uzerinde akan enerji dugumleri -->
+<g fill="#FFFFFF">
+  <circle cx="323" cy="228" r="7"/><circle cx="189" cy="228" r="7"/><circle cx="256" cy="344" r="7"/>
+  <circle cx="290" cy="286" r="4.5" opacity="0.7"/><circle cx="222" cy="286" r="4.5" opacity="0.7"/>
+  <circle cx="190" cy="344" r="4.5" opacity="0.7"/><circle cx="322" cy="344" r="4.5" opacity="0.7"/>
+</g>
+
+<!-- ic rezonans ucgeni -->
+<path d="M256,196 L322,312 L190,312 Z" fill="none" stroke="#2EE6FF" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="7 11"/>
+<circle cx="256" cy="274" r="20" fill="none" stroke="#7CFFE4" stroke-opacity="0.45" stroke-width="3"/>
+<circle cx="256" cy="274" r="7" fill="#CFF8FF" opacity="0.8"/>
+
+<!-- uc kure -->
+<use href="#orb" transform="translate(256,112)"/>
+<use href="#orb" transform="translate(390,344) rotate(120)"/>
+<use href="#orb" transform="translate(122,344) rotate(240)"/>
+</svg>

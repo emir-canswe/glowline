@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Elit 02 : PAS DEVI  (yavas, cok canli; olunce asit birakir) -->
+<defs>
+  <linearGradient id="slab" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop offset="0"    stop-color="#8A6E5A"/>
+    <stop offset="0.3"  stop-color="#4E3A30"/>
+    <stop offset="0.7"  stop-color="#2A1E1C"/>
+    <stop offset="1"    stop-color="#120C0E"/>
+  </linearGradient>
+  <linearGradient id="slabHot" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#B08458"/>
+    <stop offset="0.5" stop-color="#5E402C"/>
+    <stop offset="1"   stop-color="#241814"/>
+  </linearGradient>
+  <linearGradient id="seamG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#FFD98A"/>
+    <stop offset="0.4" stop-color="#FF8A3C"/>
+    <stop offset="1"   stop-color="#C23A10"/>
+  </linearGradient>
+  <radialGradient id="eyeG" cx="0.5" cy="0.4" r="0.6">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.35" stop-color="#FFD98A"/>
+    <stop offset="1"   stop-color="#FF6A00" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.8"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <path d="M60,110 L196,110 L196,180 L60,180 Z" fill="#FF6A00" opacity="0.4"/>
+</g>
+
+<!-- arka kollar / yumruklar -->
+<path d="M44,118 L20,150 L30,196 L66,206 L80,166 L70,126 Z" fill="url(#slab)"/>
+<path d="M212,118 L236,150 L226,196 L190,206 L176,166 L186,126 Z" fill="url(#slab)"/>
+<g fill="none" stroke="#0D0809" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M30,196 L66,206"/><path d="M226,196 L190,206"/>
+  <path d="M28,160 L70,160"/><path d="M228,160 L186,160"/>
+</g>
+<g fill="url(#seamG)" opacity="0.9">
+  <path d="M34,172 L64,168 L62,176 L36,180 Z"/>
+  <path d="M222,172 L192,168 L194,176 L220,180 Z"/>
+</g>
+
+<!-- GOVDE: devasa slab zirh -->
+<path d="M128,56 L180,74 L204,120 L196,186 L162,222 L94,222 L60,186 L52,120 L76,74 Z" fill="url(#slab)"/>
+
+<!-- omuz slablari (siluetin agirligi) -->
+<path d="M76,74 L36,96 L44,140 L84,128 L92,92 Z" fill="url(#slabHot)"/>
+<path d="M180,74 L220,96 L212,140 L172,128 L164,92 Z" fill="url(#slabHot)"/>
+<g fill="none" stroke="#0D0809" stroke-opacity="0.85" stroke-width="2.8">
+  <path d="M44,140 L84,128 L92,92"/><path d="M212,140 L172,128 L164,92"/>
+</g>
+<!-- omuz dikenleri -->
+<g fill="#241814">
+  <path d="M40,96 L18,76 L48,80 Z"/>
+  <path d="M216,96 L238,76 L208,80 Z"/>
+  <path d="M56,120 L28,118 L52,134 Z"/>
+  <path d="M200,120 L228,118 L204,134 Z"/>
+</g>
+
+<!-- gogus plakalari -->
+<path d="M128,72 L168,90 L172,134 L128,148 L84,134 L88,90 Z" fill="#5E402C"/>
+<path d="M128,86 L156,100 L158,128 L128,138 L98,128 L100,100 Z" fill="#3A2820"/>
+<g fill="none" stroke="#0D0809" stroke-opacity="0.9" stroke-width="2.8">
+  <path d="M84,134 L128,148 L172,134"/>
+  <path d="M90,166 L128,180 L166,166"/>
+  <path d="M100,196 L128,208 L156,196"/>
+</g>
+<!-- karın plakalari -->
+<path d="M90,150 L166,150 L162,186 L128,198 L94,186 Z" fill="#3A2820"/>
+<path d="M98,190 L158,190 L152,216 L104,216 Z" fill="#2A1E1C"/>
+
+<!-- KOR PAS CATLAKLARI (olunce burasi patlar) -->
+<g fill="url(#seamG)">
+  <path d="M110,100 L122,118 L112,124 L104,106 Z"/>
+  <path d="M146,96 L152,118 L142,120 L138,100 Z"/>
+  <path d="M96,156 L124,160 L122,170 L94,166 Z"/>
+  <path d="M160,156 L132,160 L134,170 L162,166 Z"/>
+  <path d="M108,196 L148,196 L146,206 L110,206 Z"/>
+</g>
+<g filter="url(#tight)" fill="#FFB85C" opacity="0.8">
+  <path d="M110,100 L122,118 L112,124 L104,106 Z"/>
+  <path d="M96,156 L124,160 L122,170 L94,166 Z"/>
+  <path d="M108,196 L148,196 L146,206 L110,206 Z"/>
+</g>
+
+<!-- KAFA: zirhin icine gommus, kucuk -->
+<path d="M128,40 L156,52 L158,78 L128,90 L98,78 L100,52 Z" fill="#241814"/>
+<path d="M128,40 L156,52 L158,78" fill="none" stroke="#C09A6E" stroke-opacity="0.7" stroke-width="2.4"/>
+<!-- tek kor goz -->
+<ellipse cx="128" cy="66" rx="19" ry="11" fill="#140A08"/>
+<ellipse cx="128" cy="66" rx="14" ry="7" fill="url(#eyeG)"/>
+<ellipse cx="128" cy="66" rx="6" ry="3.4" fill="#FFFFFF"/>
+
+<!-- rim light -->
+<path d="M128,56 L76,74 L52,120 L60,186" fill="none" stroke="#D8BA96" stroke-opacity="0.8" stroke-width="3" stroke-linejoin="round"/>
+<path d="M128,56 L180,74 L204,120" fill="none" stroke="#A88460" stroke-opacity="0.45" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M76,74 L36,96" fill="none" stroke="#D8BA96" stroke-opacity="0.6" stroke-width="2.6"/>
+</svg>

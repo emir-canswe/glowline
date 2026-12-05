@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb89d9e38d2f3d40932bc8c2817ddef, type: 3}
+  m_Name: RelicData_lens
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.RelicData
+  id: lens
+  displayName: "K\u0131r\u0131k Lens"
+  icon: {fileID: 21300000, guid: 55ab07ff149b676498f9c4ca514ca092, type: 3}
+  tint: {r: 1, g: 0.76862746, b: 0.2784314, a: 1}
+  boonText: "Hasar\u0131n +%35"
+  costText: "I\u015F\u0131\u011F\u0131n %40 k\u0131sal\u0131r \u2014 d\xFC\u015Fman\u0131
+    ge\xE7 g\xF6r\xFCrs\xFCn"
+  mods:
+  - stat: 0
+    flat: 0
+    mult: 0.35
+  lightRadiusMultiplier: 0.6
+  healEveryKills: 0
+  healAmount: 0
+  healthDrainPerSecond: 0
+  damageTakenMultiplier: 1
+  blockCharges: 0
+  disableRegen: 0

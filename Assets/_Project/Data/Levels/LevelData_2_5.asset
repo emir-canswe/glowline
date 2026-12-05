@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16dbe8e9edc722749b88ac1769360533, type: 3}
+  m_Name: LevelData_2_5
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.LevelData
+  id: 2-5
+  displayName: "F\u0131rt\u0131na"
+  region: 2
+  indexInRegion: 5
+  order: 11
+  duration: 190
+  boss: {fileID: 0}
+  modifiers: 16
+  healthMultiplier: 1.35
+  damageMultiplier: 1.2
+  spawnRateMultiplier: 1.25
+  spawnTable:
+  - enemy: {fileID: 11400000, guid: 41db89b9b81b8ef4aad99b68f2bd25b4, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 7
+  - enemy: {fileID: 11400000, guid: a96133dd7cbb82946a1cd270496a4657, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 5
+  - enemy: {fileID: 11400000, guid: 0b50274462a044845a317138ef89a7ba, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 5
+  - enemy: {fileID: 11400000, guid: 80fdb49c3d501104c8eb68f1f4b2015b, type: 2}
+    fromMinute: 0
+    untilMinute: 0
+    weight: 4
+  starDamageLimit: 125
+  starKillTarget: 240
+  goldReward: 100
+  goldPerStar: 50

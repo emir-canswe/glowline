@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Kalinti : Sonuk Yildiz
+     Altin x2 ama isigin yarisi olmus. Yildizin SAG yarisi kul rengine duser,
+     sol yarisi hala yanar; ortadaki altin damlasi ne kazandigini soyler.
+     ui_yildiz ile karismamasi icin bilerek daha koyu ve mat. -->
+<defs>
+  <radialGradient id="halo" cx="0.34" cy="0.45" r="0.45">
+    <stop offset="0" stop-color="#FFC447" stop-opacity="0.42"/>
+    <stop offset="1" stop-color="#FFC447" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lit" x1="0.1" y1="0.1" x2="0.6" y2="0.9">
+    <stop offset="0" stop-color="#FFE389"/>
+    <stop offset="0.5" stop-color="#D79A17"/>
+    <stop offset="1" stop-color="#7A5306"/>
+  </linearGradient>
+  <linearGradient id="dead" x1="0.4" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4A4336"/>
+    <stop offset="0.55" stop-color="#2B2823"/>
+    <stop offset="1" stop-color="#15140F"/>
+  </linearGradient>
+  <clipPath id="starclip">
+    <path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"/>
+  </clipPath>
+</defs>
+
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<!-- taban: yanan yari -->
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="url(#lit)"/>
+
+<!-- sag yari olmus -->
+<g clip-path="url(#starclip)">
+  <rect x="64" y="0" width="64" height="128" fill="url(#dead)"/>
+  <!-- sinirda kul dokusu -->
+  <g fill="#0E0D09" opacity="0.55">
+    <path d="M64,18 L70,34 L64,46 L60,30 Z"/>
+    <path d="M64,54 L72,64 L64,76 L58,64 Z"/>
+    <path d="M64,84 L69,94 L64,104 L59,94 Z"/>
+  </g>
+  <!-- sonmus tarafta sogumus catlaklar -->
+  <g stroke="#0A0906" stroke-opacity="0.8" stroke-width="2" fill="none">
+    <path d="M78,46 L92,52"/><path d="M80,74 L88,92"/><path d="M70,60 L84,66"/>
+  </g>
+</g>
+
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="none" stroke="#17120A" stroke-opacity="0.9" stroke-width="3" stroke-linejoin="round"/>
+
+<!-- yanan tarafta kalan vurgu -->
+<path d="M57,34 L64,21" fill="none" stroke="#FFF6D4" stroke-opacity="0.8" stroke-width="3"
+      stroke-linecap="round"/>
+
+<!-- altin damlasi: kazanc -->
+<circle cx="64" cy="62" r="14" fill="#FFC447"/>
+<circle cx="64" cy="62" r="14" fill="none" stroke="#4A2E04" stroke-opacity="0.85" stroke-width="2.8"/>
+<circle cx="64" cy="62" r="8.5" fill="none" stroke="#8A5806" stroke-opacity="0.7" stroke-width="2"/>
+<path d="M57,56 A14,14 0 0 1 68,50" fill="none" stroke="#FFFBE8" stroke-opacity="0.9"
+      stroke-width="3" stroke-linecap="round"/>
+</svg>

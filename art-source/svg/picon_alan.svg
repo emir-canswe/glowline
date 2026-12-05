@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Pasif ikon : Alan -->
+<defs>
+  <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FF6A00"/>
+    <stop offset="1" stop-color="#5A2200"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FF6A00" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#FF6A00" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="s" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<circle cx="64" cy="64" r="54" fill="none" stroke="url(#g)" stroke-width="5" opacity="0.5"/>
+<circle cx="64" cy="64" r="38" fill="none" stroke="url(#g)" stroke-width="7" opacity="0.8"/>
+<circle cx="64" cy="64" r="20" fill="url(#g)"/>
+<circle cx="64" cy="64" r="9" fill="#FFFFFF" filter="url(#s)"/>
+<path d="M26,26 A54,54 0 0 1 64,10" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="4" fill="none"/>
+<g fill="#FFD9A8" opacity="0.9">
+  <path d="M64,2 L71,16 L57,16 Z"/><path d="M126,64 L112,71 L112,57 Z"/>
+  <path d="M64,126 L57,112 L71,112 Z"/><path d="M2,64 L16,57 L16,71 Z"/>
+</g>
+</svg>

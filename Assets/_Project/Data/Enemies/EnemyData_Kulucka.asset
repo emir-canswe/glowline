@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b31d5b70a9f784892280d426d735e9, type: 3}
+  m_Name: EnemyData_Kulucka
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.EnemyData
+  id: kulucka
+  displayName: "Kulu\xE7ka"
+  sprite: {fileID: 21300000, guid: 68585925a24a207418c654dd7e54f323, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualSize: 1.35
+  radius: 0.6
+  maxHealth: 90
+  moveSpeed: 0
+  contactDamage: 10
+  contactInterval: 0.6
+  xpValue: 12
+  goldValue: 3
+  goldChance: 0.45
+  behaviour: 4
+  separation: 0
+  knockbackResist: 1
+  dashTriggerRange: 4.5
+  dashTelegraph: 0.75
+  dashSpeed: 13
+  dashDuration: 0.35
+  dashRest: 0.8
+  splitInto: {fileID: 0}
+  splitCount: 2
+  splitGenerations: 2
+  splitScale: 0.65
+  projectilePrefab: {fileID: 0}
+  attackRange: 6.5
+  attackInterval: 2.2
+  keepDistance: 4.6
+  projectileSpeed: 5.5
+  projectileDamage: 9
+  projectileSize: 0.4
+  projectileCount: 1
+  projectileSpread: 0
+  attackTelegraph: 0.35
+  drainPerSecond: 6
+  detachDistance: 2.4
+  spawnEnemy: {fileID: 11400000, guid: 41db89b9b81b8ef4aad99b68f2bd25b4, type: 2}
+  spawnInterval: 4
+  spawnCount: 3
+  maxSpawned: 18
+  frontalDamageReduction: 0
+  shieldArc: 120
+  auraRadius: 0
+  auraRangePenalty: 0.3
+  isElite: 0
+  dropsChest: 0
+  reflectsProjectiles: 0
+  deathParticleColor: {r: 0.8784314, g: 0.27058825, b: 0.78431374, a: 1}
+  deathHazardPrefab: {fileID: 0}

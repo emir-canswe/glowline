@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a36c3bb8b936a7542a740632d21e0bed, type: 3}
+  m_Name: BossData_Kralice
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.BossData
+  id: kralice
+  displayName: "S\xDCL\xDCK KRAL\u0130\xC7E"
+  subtitle: "Yuva'n\u0131n annesi"
+  kind: 2
+  sprite: {fileID: 21300000, guid: 53df8337cb1b185438e5a8b93a037e0b, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualSize: 3.6
+  radius: 1.6
+  maxHealth: 3800
+  contactDamage: 30
+  moveSpeed: 1.5
+  xpValue: 360
+  goldValue: 200
+  spawnMinute: 15
+  pauseWaves: 1
+  enrageAt: 0.4
+  enrageSpeedMultiplier: 1.6
+  armSweepSpeed: 42
+  armSweepDuration: 6.5
+  armDamage: 18
+  armLength: 7.5
+  armWidth: 0.42
+  ringPhaseDuration: 5
+  ringInterval: 1.3
+  ringSpeed: 6
+  ringDamage: 20
+  ringGapAngle: 55
+  summonPhaseDuration: 3.5
+  summonEnemy: {fileID: 11400000, guid: 80fdb49c3d501104c8eb68f1f4b2015b, type: 2}
+  summonCount: 12
+  prefab: {fileID: 8326766438826277077, guid: bec5c31a6686d2349ac334ac5ab29697, type: 3}
+  shockRingPrefab: {fileID: 6088006796931804307, guid: 08a0112ab81cbfb4290c36b3de5da603, type: 3}
+  armPrefab: {fileID: 7092418925468955823, guid: 0f17e755b4d2ad542a2995f57bcac6ba, type: 3}
+  deathParticleColor: {r: 1, g: 0.23137255, b: 0.41960785, a: 1}

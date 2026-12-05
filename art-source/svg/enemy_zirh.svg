@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 05 : ZIRH  (kalkani one tasiyan agir muhafiz) -->
+<defs>
+  <linearGradient id="shieldG" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop offset="0"    stop-color="#EAF8FF"/>
+    <stop offset="0.22" stop-color="#9BD4FF"/>
+    <stop offset="0.6"  stop-color="#36708F"/>
+    <stop offset="1"    stop-color="#0F2231"/>
+  </linearGradient>
+  <linearGradient id="shieldIn" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0"   stop-color="#1A3A50"/>
+    <stop offset="1"   stop-color="#0B1724"/>
+  </linearGradient>
+  <linearGradient id="bodyG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#7A64B8"/>
+    <stop offset="0.45" stop-color="#33205E"/>
+    <stop offset="1"   stop-color="#120A26"/>
+  </linearGradient>
+  <linearGradient id="armG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5E4A96"/>
+    <stop offset="1" stop-color="#1A0F36"/>
+  </linearGradient>
+  <radialGradient id="coreG" cx="0.4" cy="0.35" r="0.7">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FFC2D2"/>
+    <stop offset="0.7" stop-color="#FF3B6B"/>
+    <stop offset="1"   stop-color="#FF3B6B" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <path d="M38,118 C62,48 194,48 218,118" fill="none" stroke="#9BD4FF" stroke-width="14" opacity="0.55"/>
+  <circle cx="128" cy="196" r="20" fill="#FF3B6B" opacity="0.55"/>
+</g>
+
+<!-- GOVDE: comelmis, agir, kose kose -->
+<path d="M128,104 L174,122 L192,170 L178,216 L142,236 L114,236 L78,216 L64,170 L82,122 Z" fill="url(#bodyG)"/>
+<!-- sirt plakalari -->
+<path d="M128,118 L164,134 L172,170 L128,158 L84,170 L92,134 Z" fill="#412C72" opacity="0.9"/>
+<path d="M128,164 L164,176 L156,212 L128,222 L100,212 L92,176 Z" fill="#241544" opacity="0.9"/>
+<g fill="none" stroke="#0B0518" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M84,170 L128,158 L172,170"/>
+  <path d="M92,176 L128,188 L164,176"/>
+  <path d="M128,222 L128,236"/>
+</g>
+<!-- perçinler -->
+<g fill="#8A74C8" opacity="0.6">
+  <circle cx="100" cy="142" r="3.6"/><circle cx="156" cy="142" r="3.6"/>
+  <circle cx="92" cy="204" r="3.6"/><circle cx="164" cy="204" r="3.6"/>
+</g>
+
+<!-- ZAYIF NOKTA: arkadaki acik cekirdek -->
+<path d="M110,180 L146,180 L152,208 L128,222 L104,208 Z" fill="#180512"/>
+<circle cx="128" cy="196" r="17" fill="url(#coreG)"/>
+<circle cx="128" cy="196" r="7" fill="#FFFFFF" filter="url(#tight)"/>
+<path d="M110,180 L146,180 L152,208 L128,222 L104,208 Z" fill="none" stroke="#FF8FAC" stroke-opacity="0.7" stroke-width="2.2"/>
+
+<!-- KOLLAR: kalkani tutar (govdeyi kalkana baglar) -->
+<path d="M86,124 L58,110 L42,126 L62,148 L92,146 Z" fill="url(#armG)"/>
+<path d="M170,124 L198,110 L214,126 L194,148 L164,146 Z" fill="url(#armG)"/>
+<path d="M58,110 L42,126" fill="none" stroke="#A48CE0" stroke-opacity="0.6" stroke-width="2.4"/>
+<path d="M198,110 L214,126" fill="none" stroke="#A48CE0" stroke-opacity="0.45" stroke-width="2.4"/>
+<!-- omuz dikenleri -->
+<g fill="#1A0F36">
+  <path d="M174,122 L204,96 L188,132 Z"/>
+  <path d="M82,122 L52,96 L68,132 Z"/>
+</g>
+
+<!-- KALKAN: agir, segmentli bulvark -->
+<path d="M30,126 C52,42 204,42 226,126 L210,142 C190,70 66,70 46,142 Z" fill="url(#shieldG)"/>
+<path d="M46,142 C66,70 190,70 210,142 L198,150 C180,88 76,88 58,150 Z" fill="url(#shieldIn)" opacity="0.75"/>
+<!-- kalkan segmentleri -->
+<g fill="none" stroke="#0C1E2E" stroke-opacity="0.85" stroke-width="2.8">
+  <path d="M74,86 L84,146"/><path d="M101,68 L104,150"/>
+  <path d="M128,62 L128,152"/>
+  <path d="M155,68 L152,150"/><path d="M182,86 L172,146"/>
+</g>
+<!-- kalkan ust kenarindaki enerji seridi -->
+<path d="M30,126 C52,42 204,42 226,126" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.4"/>
+<path d="M44,116 C66,52 190,52 212,116" fill="none" stroke="#CFF4FF" stroke-opacity="0.55" stroke-width="2.4"/>
+<!-- kalkan percinleri -->
+<g fill="#CFF4FF" opacity="0.7">
+  <circle cx="60" cy="110" r="4"/><circle cx="94" cy="86" r="4"/>
+  <circle cx="128" cy="78" r="4"/><circle cx="162" cy="86" r="4"/><circle cx="196" cy="110" r="4"/>
+</g>
+<!-- kalkan tutamaklari -->
+<rect x="52" y="128" width="26" height="16" rx="6" fill="#16293C" stroke="#9BD4FF" stroke-opacity="0.5" stroke-width="2"/>
+<rect x="178" y="128" width="26" height="16" rx="6" fill="#16293C" stroke="#9BD4FF" stroke-opacity="0.5" stroke-width="2"/>
+
+<!-- kalkanin ustunden bakan yarik gozler -->
+<g>
+  <path d="M104,154 L124,158 L122,166 L103,162 Z" fill="#0B0418"/>
+  <path d="M152,154 L132,158 L134,166 L153,162 Z" fill="#0B0418"/>
+  <path d="M106,157 L122,160.5 L121,163 L105,160 Z" fill="#FF3B6B"/>
+  <path d="M150,157 L134,160.5 L135,163 L151,160 Z" fill="#FF3B6B"/>
+</g>
+
+<!-- rim light -->
+<path d="M30,126 C52,42 128,42 128,42" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="3.6"/>
+<path d="M78,216 L64,170 L82,122" fill="none" stroke="#B49CE8" stroke-opacity="0.5" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

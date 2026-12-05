@@ -1,0 +1,9 @@
+{
+  "name": "akim-art-pipeline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SVG -> PNG sprite renderer for AKIM",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

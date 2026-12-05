@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Kalinti : Kan Devresi -->
+<defs>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FF3B6B" stop-opacity="0.5"/><stop offset="1" stop-color="#FF3B6B" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="hg" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#FF3B6B"/><stop offset="1" stop-color="#4A0A1E"/>
+  </linearGradient>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+<g stroke="#6B1228" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9">
+  <path d="M14,46 L34,46 L34,30"/><path d="M114,46 L94,46 L94,30"/>
+  <path d="M14,86 L34,86 L34,102"/><path d="M114,86 L94,86 L94,102"/>
+</g>
+<g fill="#FF8FAC"><circle cx="34" cy="28" r="4.5"/><circle cx="94" cy="28" r="4.5"/>
+  <circle cx="34" cy="104" r="4.5"/><circle cx="94" cy="104" r="4.5"/></g>
+<path d="M64,104 C34,82 20,68 20,50 A22,22 0 0 1 64,38 A22,22 0 0 1 108,50 C108,68 94,82 64,104 Z" fill="url(#hg)"/>
+<path d="M64,104 C34,82 20,68 20,50 A22,22 0 0 1 64,38 A22,22 0 0 1 108,50 C108,68 94,82 64,104 Z"
+      fill="none" stroke="#3A0714" stroke-opacity="0.8" stroke-width="3"/>
+<path d="M28,58 L46,58 L54,42 L64,76 L74,56 L84,56 L92,64 L104,64" fill="none"
+      stroke="#FFE9EF" stroke-opacity="0.95" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

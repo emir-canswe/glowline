@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 06 ikonu : FENER (surekli delici isin) -->
+<defs>
+  <linearGradient id="shell" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#9FC4D4"/>
+    <stop offset="0.35" stop-color="#36586A"/>
+    <stop offset="1"   stop-color="#0E1A22"/>
+  </linearGradient>
+  <linearGradient id="beamG" x1="0.5" y1="1" x2="0.5" y2="0">
+    <stop offset="0"    stop-color="#FFFFFF"/>
+    <stop offset="0.25" stop-color="#FFF4C2"/>
+    <stop offset="0.6"  stop-color="#FFC447" stop-opacity="0.75"/>
+    <stop offset="1"    stop-color="#FF8A3C" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="lensG" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.4" stop-color="#FFE066"/>
+    <stop offset="1"   stop-color="#C2600A"/>
+  </linearGradient>
+  <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+
+<!-- isin konisi -->
+<g filter="url(#soft)" opacity="0.75">
+  <path d="M112,96 L144,96 L186,-10 L70,-10 Z" fill="#FFC447"/>
+</g>
+<path d="M114,98 L142,98 L176,0 L80,0 Z" fill="url(#beamG)" opacity="0.85"/>
+<path d="M121,98 L135,98 L148,0 L108,0 Z" fill="#FFFFFF" opacity="0.8"/>
+<g stroke="#FFF4C2" stroke-opacity="0.45" stroke-width="2.2">
+  <path d="M102,60 L158,60"/><path d="M94,28 L166,28"/>
+</g>
+
+<!-- lens -->
+<ellipse cx="128" cy="104" rx="36" ry="16" fill="url(#lensG)"/>
+<ellipse cx="128" cy="104" rx="36" ry="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2.6"/>
+<ellipse cx="128" cy="102" rx="16" ry="7" fill="#FFFFFF" filter="url(#tight)"/>
+
+<!-- fener govdesi: konik reflektor -->
+<path d="M90,110 L166,110 L186,166 L70,166 Z" fill="url(#shell)"/>
+<path d="M100,118 L156,118 L170,158 L86,158 Z" fill="#22404E" opacity="0.8"/>
+<g fill="none" stroke="#08121A" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M110,118 L104,158"/><path d="M146,118 L152,158"/><path d="M128,114 L128,160"/>
+</g>
+
+<!-- sogutma kanatlari -->
+<g fill="#1A3040">
+  <path d="M70,166 L46,180 L62,188 L78,176 Z"/>
+  <path d="M186,166 L210,180 L194,188 L178,176 Z"/>
+</g>
+
+<!-- guc hucresi -->
+<rect x="84" y="170" width="88" height="40" rx="12" fill="url(#shell)"/>
+<rect x="84" y="170" width="88" height="40" rx="12" fill="none" stroke="#B4D8E6" stroke-opacity="0.55" stroke-width="2.4"/>
+<rect x="96" y="180" width="64" height="20" rx="7" fill="#0C1820"/>
+<rect x="100" y="184" width="36" height="12" rx="5" fill="#FFC447"/>
+<rect x="140" y="184" width="16" height="12" rx="5" fill="#2A4654"/>
+<g fill="#FFE066" opacity="0.85">
+  <circle cx="96" cy="216" r="4"/><circle cx="128" cy="218" r="4"/><circle cx="160" cy="216" r="4"/>
+</g>
+
+<!-- rim light -->
+<path d="M90,110 L70,166 L84,170" fill="none" stroke="#DCF0F8" stroke-opacity="0.8" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M166,110 L186,166" fill="none" stroke="#9FC4D4" stroke-opacity="0.45" stroke-width="2.6"/>
+</svg>

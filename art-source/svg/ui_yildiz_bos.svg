@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Kazanilmamis yildiz: yeri belli, isigi yok -->
+<defs>
+  <linearGradient id="hollow" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#1A2338"/>
+    <stop offset="1" stop-color="#0A0F1C"/>
+  </linearGradient>
+</defs>
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="url(#hollow)"/>
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="none" stroke="#5A6B8C" stroke-opacity="0.55" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M64,30 L71.8,50.5 L93.6,51.6 L76.6,65.2 L82.3,86.3 L64,74.3 L45.7,86.3 L51.4,65.2 L34.4,51.6 L56.2,50.5 Z"
+      fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2" stroke-linejoin="round"/>
+</svg>

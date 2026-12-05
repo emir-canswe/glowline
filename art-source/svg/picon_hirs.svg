@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Pasif ikon : Hirs -->
+<defs>
+  <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FFC447"/>
+    <stop offset="1" stop-color="#5E3A04"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFC447" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#FFC447" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="s" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<g>
+  <ellipse cx="64" cy="94" rx="40" ry="14" fill="#8A5806"/>
+  <ellipse cx="64" cy="88" rx="40" ry="14" fill="url(#g)"/>
+  <ellipse cx="64" cy="70" rx="34" ry="12" fill="#8A5806"/>
+  <ellipse cx="64" cy="64" rx="34" ry="12" fill="url(#g)"/>
+  <ellipse cx="64" cy="46" rx="26" ry="10" fill="#8A5806"/>
+  <ellipse cx="64" cy="40" rx="26" ry="10" fill="url(#g)"/>
+</g>
+<path d="M38,36 A26,10 0 0 1 64,30" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3" fill="none"/>
+<path d="M64,16 L69,28 L82,28 L71,35 L75,48 L64,40 L53,48 L57,35 L46,28 L59,28 Z" fill="#FFF4C2" opacity="0.95"/>
+</svg>

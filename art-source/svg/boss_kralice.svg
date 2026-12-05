@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- AKIM / BOSS 03 : SULUK KRALICE  (Bolge III - gomulen, hat hucumu yapan, yavrulayan) -->
+<defs>
+  <linearGradient id="headG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#FF9BB4"/>
+    <stop offset="0.25" stop-color="#C8214E"/>
+    <stop offset="0.68" stop-color="#6A0E28"/>
+    <stop offset="1"    stop-color="#220610"/>
+  </linearGradient>
+  <linearGradient id="segG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#D8577C"/>
+    <stop offset="0.5" stop-color="#8A1434"/>
+    <stop offset="1"   stop-color="#2A0812"/>
+  </linearGradient>
+  <linearGradient id="mandG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FFD2DE"/>
+    <stop offset="0.75" stop-color="#B05070"/>
+    <stop offset="1"   stop-color="#3A0A1C"/>
+  </linearGradient>
+  <radialGradient id="maw" cx="0.5" cy="0.45" r="0.55">
+    <stop offset="0"   stop-color="#FFE066"/>
+    <stop offset="0.3" stop-color="#FF3B6B"/>
+    <stop offset="0.75" stop-color="#5A0A20"/>
+    <stop offset="1"   stop-color="#1A0208"/>
+  </radialGradient>
+  <radialGradient id="sacG" cx="0.4" cy="0.35" r="0.7">
+    <stop offset="0"   stop-color="#FFC2D2"/>
+    <stop offset="0.4" stop-color="#E045C8"/>
+    <stop offset="1"   stop-color="#4A0A40"/>
+  </radialGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="tight" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.4"/></filter>
+
+  <!-- govde segmenti (yanlarda bacak dikenleri ile) -->
+  <g id="seg">
+    <path d="M-72,0 L-58,-34 L58,-34 L72,0 L58,34 L-58,34 Z" fill="url(#segG)"/>
+    <path d="M-58,-34 L58,-34" stroke="#FF9BB4" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-44,-16 L44,-16" stroke="#1C0409" stroke-opacity="0.8" stroke-width="3.4"/>
+    <path d="M-40,12 L40,12" stroke="#1C0409" stroke-opacity="0.6" stroke-width="3"/>
+    <!-- yan dikenler -->
+    <path d="M72,0 L116,-22 L104,16 Z" fill="#3A0A1C"/>
+    <path d="M-72,0 L-116,-22 L-104,16 Z" fill="#2A0612"/>
+    <!-- sirt yumurtasi -->
+    <ellipse cx="0" cy="0" rx="26" ry="20" fill="url(#sacG)" opacity="0.9"/>
+    <ellipse cx="-7" cy="-6" rx="8" ry="6" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <circle cx="256" cy="168" r="110" fill="#FF3B6B" opacity="0.5"/>
+  <circle cx="256" cy="400" r="70" fill="#E045C8" opacity="0.4"/>
+</g>
+
+<!-- GOVDE: geriye dogru incelen segmentler -->
+<use href="#seg" transform="translate(256,452) scale(0.58)"/>
+<use href="#seg" transform="translate(256,398) scale(0.74)"/>
+<use href="#seg" transform="translate(256,336) scale(0.9)"/>
+<use href="#seg" transform="translate(256,272) scale(1.02)"/>
+
+<!-- BOYUN -->
+<path d="M180,250 L332,250 L318,196 L194,196 Z" fill="url(#segG)"/>
+<path d="M194,196 L318,196" stroke="#FF9BB4" stroke-opacity="0.55" stroke-width="4"/>
+
+<!-- KAFA ZIRHI -->
+<path d="M256,34 L352,86 L378,170 L340,232 L172,232 L134,170 L160,86 Z" fill="url(#headG)"/>
+<!-- kafa plaka katmanlari -->
+<path d="M256,56 L332,98 L350,164 L318,210 L194,210 L162,164 L180,98 Z" fill="#8A1434" opacity="0.65"/>
+<path d="M256,76 L312,108 L324,160 L300,194 L212,194 L188,160 L200,108 Z" fill="#5A0C22" opacity="0.7"/>
+<g fill="none" stroke="#1C0409" stroke-opacity="0.85" stroke-width="4">
+  <path d="M162,164 L350,164"/><path d="M194,210 L318,210"/><path d="M256,34 L256,76"/>
+</g>
+<!-- kafa boynuzlari -->
+<g fill="#2A0612">
+  <path d="M352,86 L420,40 L376,112 Z"/>
+  <path d="M160,86 L92,40 L136,112 Z"/>
+  <path d="M378,170 L440,180 L374,200 Z"/>
+  <path d="M134,170 L72,180 L138,200 Z"/>
+</g>
+<path d="M352,86 L420,40" stroke="#FFB8C8" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+
+<!-- GOZLER: dort yarik -->
+<g>
+  <path d="M196,126 L232,138 L226,156 L192,142 Z" fill="#1A0208"/>
+  <path d="M316,126 L280,138 L286,156 L320,142 Z" fill="#1A0208"/>
+  <path d="M200,130 L228,140 L225,150 L198,139 Z" fill="#FFE066"/>
+  <path d="M312,130 L284,140 L287,150 L314,139 Z" fill="#FFE066"/>
+  <path d="M222,100 L248,110 L244,122 L220,112 Z" fill="#1A0208"/>
+  <path d="M290,100 L264,110 L268,122 L292,112 Z" fill="#1A0208"/>
+  <path d="M225,104 L245,112 L243,118 L223,110 Z" fill="#FF8A3C"/>
+  <path d="M287,104 L267,112 L269,118 L289,110 Z" fill="#FF8A3C"/>
+</g>
+
+<!-- AGIZ: dairesel suluk cenesi -->
+<ellipse cx="256" cy="194" rx="56" ry="40" fill="url(#maw)"/>
+<ellipse cx="256" cy="194" rx="56" ry="40" fill="none" stroke="#FFD2DE" stroke-opacity="0.7" stroke-width="3.4"/>
+<ellipse cx="256" cy="194" rx="22" ry="16" fill="#120106"/>
+<!-- halka halinde disler -->
+<g fill="#FFE2EA">
+  <path d="M256,158 L246,174 L266,174 Z"/>
+  <path d="M300,176 L278,182 L288,196 Z"/>
+  <path d="M212,176 L234,182 L224,196 Z"/>
+  <path d="M296,214 L276,206 L282,222 Z"/>
+  <path d="M216,214 L236,206 L230,222 Z"/>
+  <path d="M256,230 L246,214 L266,214 Z"/>
+</g>
+
+<!-- CENE KISKACLARI -->
+<g>
+  <path d="M164,214 C128,244 120,296 142,336 C138,290 152,254 182,236 Z" fill="url(#mandG)"/>
+  <path d="M348,214 C384,244 392,296 370,336 C374,290 360,254 330,236 Z" fill="url(#mandG)"/>
+  <path d="M164,214 C128,244 120,296 142,336" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="3.4"/>
+  <path d="M348,214 C384,244 392,296 370,336" fill="none" stroke="#FFD2DE" stroke-opacity="0.5" stroke-width="3.4"/>
+</g>
+
+<!-- rim light -->
+<path d="M256,34 L160,86 L134,170" fill="none" stroke="#FFE2EA" stroke-opacity="0.85" stroke-width="4" stroke-linejoin="round"/>
+<path d="M256,34 L352,86 L378,170" fill="none" stroke="#FF9BB4" stroke-opacity="0.45" stroke-width="3.6" stroke-linejoin="round"/>
+</svg>

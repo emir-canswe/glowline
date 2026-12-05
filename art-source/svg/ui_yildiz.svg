@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Kazanilmis yildiz: icten isiyan altin -->
+<defs>
+  <linearGradient id="body" x1="0.15" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFBE8"/>
+    <stop offset="0.22" stop-color="#FFE389"/>
+    <stop offset="0.55" stop-color="#FFC447"/>
+    <stop offset="0.85" stop-color="#C87C10"/>
+    <stop offset="1" stop-color="#7A4805"/>
+  </linearGradient>
+  <radialGradient id="core" cx="0.5" cy="0.44" r="0.42">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    <stop offset="0.45" stop-color="#FFF2BC" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#FFC447" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+  <clipPath id="starclip">
+    <path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"/>
+  </clipPath>
+</defs>
+
+<!-- dis parilti -->
+<g filter="url(#glow)" opacity="0.85">
+  <path d="M64,22 L74.8,50 L104,51.5 L81,70 L88.6,98 L64,82 L39.4,98 L47,70 L24,51.5 L53.2,50 Z" fill="#FFC447"/>
+</g>
+
+<!-- govde -->
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="url(#body)"/>
+
+<!-- sol yarida aydinlik faset: hacim hissi -->
+<g clip-path="url(#starclip)">
+  <path d="M64,18 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z" fill="#FFFFFF" opacity="0.17"/>
+  <path d="M64,18 L52.5,48.2 L20.3,49.8 L64,64 Z" fill="#FFFFFF" opacity="0.13"/>
+  <ellipse cx="64" cy="58" rx="40" ry="34" fill="url(#core)"/>
+</g>
+
+<!-- kenar -->
+<path d="M64,18 L75.5,48.2 L107.8,49.8 L82.6,70 L91,101.2 L64,83.5 L37,101.2 L45.5,70 L20.3,49.8 L52.5,48.2 Z"
+      fill="none" stroke="#5E3604" stroke-opacity="0.55" stroke-width="2.4" stroke-linejoin="round"/>
+
+<!-- ustte beyaz vurgu -->
+<path d="M57,33 L64,22 L71,33" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3"
+      stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)"/>
+<circle cx="51" cy="56" r="3.4" fill="#FFFFFF" opacity="0.75" filter="url(#soft)"/>
+</svg>

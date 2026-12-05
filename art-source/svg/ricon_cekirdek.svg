@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Kalinti : Ac Cekirdek -->
+<defs>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2EE6FF" stop-opacity="0.5"/><stop offset="1" stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="mouth" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#000000"/><stop offset="0.7" stop-color="#06121F"/>
+    <stop offset="1" stop-color="#0E3550"/>
+  </radialGradient>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+<g stroke="#2EE6FF" stroke-width="4" stroke-linecap="round" opacity="0.85" fill="none">
+  <path d="M64,10 L64,26"/><path d="M118,64 L102,64"/><path d="M64,118 L64,102"/><path d="M10,64 L26,64"/>
+  <path d="M26,26 L37,37"/><path d="M102,26 L91,37"/><path d="M102,102 L91,91"/><path d="M26,102 L37,91"/>
+</g>
+<circle cx="64" cy="64" r="38" fill="#0B1A2A"/>
+<circle cx="64" cy="64" r="38" fill="none" stroke="#2EE6FF" stroke-opacity="0.75" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="24" fill="url(#mouth)"/>
+<circle cx="64" cy="64" r="24" fill="none" stroke="#7BF4FF" stroke-opacity="0.55" stroke-width="2"/>
+<g fill="#9FF6FF" opacity="0.9">
+  <path d="M48,36 L54,48 L42,46 Z"/><path d="M88,52 L76,56 L82,44 Z"/><path d="M58,96 L64,84 L70,96 Z"/>
+</g>
+</svg>

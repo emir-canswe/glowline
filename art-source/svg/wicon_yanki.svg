@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 10 ikonu : YANKI (rezonans; combo ile guclenir) -->
+<defs>
+  <linearGradient id="forkG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#E4EEFF"/>
+    <stop offset="0.35" stop-color="#8CA4CC"/>
+    <stop offset="1"   stop-color="#1A2436"/>
+  </linearGradient>
+  <radialGradient id="coreG" cx="0.5" cy="0.4" r="0.62">
+    <stop offset="0"    stop-color="#FFFFFF"/>
+    <stop offset="0.3"  stop-color="#E0FBFF"/>
+    <stop offset="0.68" stop-color="#2EE6FF"/>
+    <stop offset="1"    stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ringG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.78" stop-color="#2EE6FF" stop-opacity="0"/>
+    <stop offset="0.92" stop-color="#9BF3FF" stop-opacity="0.85"/>
+    <stop offset="1"    stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+
+<!-- rezonans halkalari -->
+<circle cx="128" cy="112" r="122" fill="url(#ringG)" opacity="0.4"/>
+<circle cx="128" cy="112" r="94"  fill="url(#ringG)" opacity="0.6"/>
+<circle cx="128" cy="112" r="66"  fill="url(#ringG)" opacity="0.85"/>
+<g fill="none" stroke="#9BF3FF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 11">
+  <circle cx="128" cy="112" r="120"/><circle cx="128" cy="112" r="92"/>
+</g>
+
+<g filter="url(#soft)" opacity="0.85"><circle cx="128" cy="112" r="34" fill="#2EE6FF" opacity="0.8"/></g>
+
+<!-- akort catali -->
+<path d="M104,132 C86,98 84,58 96,24 L116,30 C106,60 108,96 122,126 Z" fill="url(#forkG)"/>
+<path d="M152,132 C170,98 172,58 160,24 L140,30 C150,60 148,96 134,126 Z" fill="url(#forkG)"/>
+<path d="M96,24 L116,30" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M160,24 L140,30" stroke="#C4D4F0" stroke-opacity="0.6" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M100,40 C94,74 98,104 110,126" fill="none" stroke="#0E1624" stroke-opacity="0.55" stroke-width="2.2"/>
+<path d="M156,40 C162,74 158,104 146,126" fill="none" stroke="#0E1624" stroke-opacity="0.55" stroke-width="2.2"/>
+
+<!-- catal sapi -->
+<path d="M114,130 L142,130 L148,200 L108,200 Z" fill="url(#forkG)"/>
+<path d="M114,130 L108,200" fill="none" stroke="#E4EEFF" stroke-opacity="0.7" stroke-width="2.6"/>
+<g fill="none" stroke="#0E1624" stroke-opacity="0.65" stroke-width="2.4">
+  <path d="M112,150 L144,150"/><path d="M110,172 L146,172"/>
+</g>
+<path d="M104,200 L152,200 L158,226 L98,226 Z" fill="#1A2436" stroke="#8CA4CC" stroke-opacity="0.6" stroke-width="2.2"/>
+<rect x="116" y="208" width="24" height="10" rx="4" fill="#2EE6FF" opacity="0.9"/>
+
+<!-- catal uclarindaki akort agirliklari -->
+<circle cx="106" cy="24" r="10" fill="#1A2436" stroke="#9BD4FF" stroke-opacity="0.85" stroke-width="2.2"/>
+<circle cx="106" cy="24" r="4.5" fill="#CFF8FF"/>
+<circle cx="150" cy="24" r="10" fill="#1A2436" stroke="#9BD4FF" stroke-opacity="0.85" stroke-width="2.2"/>
+<circle cx="150" cy="24" r="4.5" fill="#CFF8FF"/>
+
+<!-- titresim cekirdegi -->
+<circle cx="128" cy="112" r="30" fill="url(#coreG)"/>
+<circle cx="128" cy="112" r="13" fill="#FFFFFF" filter="url(#tight)"/>
+<circle cx="128" cy="112" r="30" fill="none" stroke="#E0FBFF" stroke-opacity="0.6" stroke-width="2.2"/>
+
+<!-- combo sayaci cizgileri -->
+<g stroke="#FFE066" stroke-width="4" stroke-linecap="round" opacity="0.9">
+  <path d="M30,228 L30,242"/><path d="M48,222 L48,242"/><path d="M66,214 L66,242"/>
+  <path d="M190,214 L190,242"/><path d="M208,222 L208,242"/><path d="M226,228 L226,242"/>
+</g>
+</svg>

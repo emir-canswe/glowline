@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb89d9e38d2f3d40932bc8c2817ddef, type: 3}
+  m_Name: RelicData_cam
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.RelicData
+  id: cam
+  displayName: "Cam Z\u0131rh"
+  icon: {fileID: 21300000, guid: 34584d014d2e41147b074ea2822c70c7, type: 3}
+  tint: {r: 0.60784316, g: 0.83137256, b: 1, a: 1}
+  boonText: "\u0130lk 3 vuru\u015Fu tamamen yutar"
+  costText: "K\u0131r\u0131ld\u0131ktan sonra ald\u0131\u011F\u0131n hasar +%25"
+  mods: []
+  lightRadiusMultiplier: 1
+  healEveryKills: 0
+  healAmount: 0
+  healthDrainPerSecond: 0
+  damageTakenMultiplier: 1.25
+  blockCharges: 3
+  disableRegen: 0

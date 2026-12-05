@@ -1,0 +1,22 @@
+# metin dosyalari: depoda LF, Windows'ta otomatik
+* text=auto
+
+# Unity YAML (sahne/prefab/asset) satir sonlari degistirilmesin
+*.unity     text eol=lf
+*.prefab    text eol=lf
+*.asset     text eol=lf
+*.meta      text eol=lf
+*.mat       text eol=lf
+*.anim      text eol=lf
+*.controller text eol=lf
+
+# ikili dosyalar
+*.png  binary
+*.jpg  binary
+*.wav  binary
+*.ogg  binary
+*.mp3  binary
+*.ttf  binary
+*.otf  binary
+*.dll  binary
+*.so   binary

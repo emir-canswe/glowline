@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Oyuncu araci 04 : YANKI  (rezonator; catal cercevede asili cekirdek) -->
+<defs>
+  <linearGradient id="frame" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#5E6E8C"/>
+    <stop offset="0.5" stop-color="#2A3650"/>
+    <stop offset="1"   stop-color="#101827"/>
+  </linearGradient>
+  <linearGradient id="prong" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#DDE9FF"/>
+    <stop offset="0.4" stop-color="#8FA8D8"/>
+    <stop offset="1"   stop-color="#27334C"/>
+  </linearGradient>
+  <radialGradient id="coreG" cx="0.5" cy="0.4" r="0.62">
+    <stop offset="0"    stop-color="#FFFFFF"/>
+    <stop offset="0.28" stop-color="#E0FBFF"/>
+    <stop offset="0.62" stop-color="#2EE6FF"/>
+    <stop offset="1"    stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="waveG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.6" stop-color="#2EE6FF" stop-opacity="0"/>
+    <stop offset="0.85" stop-color="#2EE6FF" stop-opacity="0.55"/>
+    <stop offset="1"   stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+
+  <!-- uydu yayici -->
+  <g id="sat">
+    <path d="M0,-17 L15,-6 L10,13 L-10,13 L-15,-6 Z" fill="#1A2436" stroke="#9BD4FF" stroke-opacity="0.8" stroke-width="2.2"/>
+    <circle cx="0" cy="-1" r="6" fill="#CFF8FF"/>
+    <circle cx="0" cy="-1" r="2.6" fill="#FFFFFF"/>
+  </g>
+</defs>
+
+<!-- rezonans dalgalari -->
+<g filter="url(#soft)" opacity="0.85">
+  <circle cx="128" cy="124" r="34" fill="#2EE6FF" opacity="0.45"/>
+</g>
+<circle cx="128" cy="124" r="74" fill="url(#waveG)" opacity="0.5"/>
+<circle cx="128" cy="124" r="98" fill="url(#waveG)" opacity="0.25"/>
+
+<!-- catal cerceve: alt govde -->
+<path d="M100,154 L156,154 L168,196 L148,222 L108,222 L88,196 Z" fill="url(#frame)"/>
+<path d="M100,154 L156,154 L168,196" fill="none" stroke="#B9CDF0" stroke-opacity="0.75" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M106,164 L150,164 L158,194 L142,212 L114,212 L98,194 Z" fill="none" stroke="#0A1018" stroke-opacity="0.7" stroke-width="2.2"/>
+<rect x="116" y="196" width="24" height="10" rx="4" fill="#2EE6FF" opacity="0.8"/>
+
+<!-- catal kollari -->
+<path d="M106,156 C86,128 82,88 96,46 L116,52 C106,88 110,124 124,150 Z" fill="url(#prong)"/>
+<path d="M150,156 C170,128 174,88 160,46 L140,52 C150,88 146,124 132,150 Z" fill="url(#prong)"/>
+<path d="M96,46 L116,52" stroke="#EAF2FF" stroke-opacity="0.85" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M160,46 L140,52" stroke="#EAF2FF" stroke-opacity="0.6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M100,60 C94,96 98,126 110,148" fill="none" stroke="#0A1018" stroke-opacity="0.55" stroke-width="2"/>
+<path d="M156,60 C162,96 158,126 146,148" fill="none" stroke="#0A1018" stroke-opacity="0.55" stroke-width="2"/>
+
+<!-- catal uclarindaki akortlar -->
+<circle cx="106" cy="46" r="9" fill="#17202E" stroke="#9BD4FF" stroke-opacity="0.8" stroke-width="2"/>
+<circle cx="106" cy="46" r="4" fill="#CFF8FF"/>
+<circle cx="150" cy="46" r="9" fill="#17202E" stroke="#9BD4FF" stroke-opacity="0.8" stroke-width="2"/>
+<circle cx="150" cy="46" r="4" fill="#CFF8FF"/>
+
+<!-- asili cekirdek -->
+<circle cx="128" cy="124" r="30" fill="url(#coreG)"/>
+<circle cx="128" cy="124" r="13" fill="#FFFFFF" filter="url(#tight)"/>
+<circle cx="128" cy="124" r="30" fill="none" stroke="#E0FBFF" stroke-opacity="0.6" stroke-width="2"/>
+<path d="M110,112 C116,104 140,104 146,112" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+
+<!-- uc uydu -->
+<use href="#sat" transform="translate(128,34)"/>
+<use href="#sat" transform="translate(62,180) rotate(-130)"/>
+<use href="#sat" transform="translate(194,180) rotate(130)"/>
+</svg>

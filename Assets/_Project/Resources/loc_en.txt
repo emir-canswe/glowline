@@ -1,0 +1,289 @@
+# GLOWLINE - Ingilizce ceviri tablosu.  Bicim:  turkce<TAB>english
+# Turkce metin ANAHTARDIR (birebir ayni olmali). Satir sonu icin \n yazilir.
+# Eksikleri bulmak icin: python tools/loc_extract.py
+# ---------------------------------------------------------------- menu
+OYNA	PLAY
+SONSUZ MOD	ENDLESS MODE
+SEFER	CAMPAIGN
+ARAÇLAR	CRAFTS
+ÇEKİRDEK	CORE
+AYARLAR	SETTINGS
+GERİ	BACK
+İLK KOŞU	FIRST RUN
+EN İYİ	BEST
+IŞIK SÖNMEDEN NE KADAR DAYANABİLİRSİN?	HOW LONG CAN YOU LAST BEFORE THE LIGHT FADES?
+ARAÇ SEÇ	CHOOSE CRAFT
+ÇEKİRDEK ODASI	CORE ROOM
+Buradaki yükseltmeler HER koşuda geçerlidir.	These upgrades apply to EVERY run.
+SESSİZ	MUTE
+TİTREŞİM	VIBRATION
+İLERLEMEYİ SIFIRLA	RESET PROGRESS
+EMİN MİSİN? TEKRAR BAS	ARE YOU SURE? TAP AGAIN
+Toplam koşu: {0}	Total runs: {0}
+Toplam öldürme: {0}	Total kills: {0}
+Toplam altın: {0}	Total gold: {0}
+ALTIN	GOLD
+MAKS	MAX
+BOSS	BOSS
+SIRADAKİ	NEXT
+Sefer tamamlandı. Her kare üç yıldız mı?	Campaign complete. Three stars on every tile?
+I  DEVRE MAHALLESİ	I  CIRCUIT QUARTER
+II  PAS KANALLARI	II  RUST CANALS
+III  YUVA	III  THE NEST
+IV  ÇEKİRDEK	IV  THE CORE
+# ---------------------------------------------------------------- oyun ici
+SEVİYE	LEVEL
+SEVİYE {0}	LEVEL {0}
+SEVİYE 2	LEVEL 2
+BİR YÜKSELTME SEÇ	CHOOSE AN UPGRADE
+KOMBO	COMBO
+x{0} KOMBO	x{0} COMBO
+Mıknatıs dalgası: bütün kristaller sana geliyor	Magnet wave: every crystal flies to you
++ YÜKSELTME	+ UPGRADE
+YENİ	NEW
+EVRİM	EVOLUTION
+Sv.	Lv.
+YENİ SİLAH	NEW WEAPON
+{0} öldürme	{0} kills
+YENİ TEHDİT	NEW THREAT
+REZONANS	RESONANCE
+KALKAN	SHIELD
+{0} yük kaldı	{0} charges left
+Cam kırıldı	Glass shattered
+GELİYOR	INCOMING
+KALINTI	RELIC
+Kalıntı	Relic
+Her gücün bir bedeli var.	Every power has a price.
+Her gücün bir bedeli var. İstersen dokunma.	Every power has a price. You can pass.
+DOKUNMA	PASS
+Temiz koşu da bir seçimdir	A clean run is a choice too
+DURAKLATILDI	PAUSED
+Işık seni bekliyor.	The light is waiting for you.
+DEVAM	RESUME
+YENİDEN BAŞLA	RESTART
+ANA MENÜ	MAIN MENU
+# dusman ipuclari
+uzaktan ateş eder, parlayınca kaç	shoots from afar, dodge when it glows
+yelpaze ateşi, parlayınca kaç	fires a spread, dodge when it glows
+atılır, yönünü değiştir	dashes, change direction
+ölünce bölünür	splits on death
+yapışır, hızlan	latches on, speed up
+yavru doğurur, önce onu vur	spawns young, kill it first
+çok hızlı sürü	very fast swarm
+elit	elite
+sürü	swarm
+# rezonanslar
+AKIM REZONANSI — atış hızı +%18, kritik +%5	CURRENT RESONANCE — fire rate +18%, crit +5%
+IŞIK REZONANSI — alan +%22, saniyede 0.4 can	LIGHT RESONANCE — area +22%, 0.4 HP per second
+KİNETİK REZONANS — hasar +%18, +1 delme	KINETIC RESONANCE — damage +18%, +1 pierce
+BOŞLUK REZONANSI — toplama +%50, altın +%30	VOID RESONANCE — pickup +50%, gold +30%
+# ---------------------------------------------------------------- sonuc
+IŞIK SÖNDÜ	THE LIGHT FADED
+SEVİYE TAMAM	LEVEL CLEAR
+SÜRE	TIME
+ÖLDÜRME	KILLS
+TEKRAR DENE	TRY AGAIN
+MENÜ	MENU
+SONRAKİ	NEXT
+Tam puan. Bu seviyede öğreneceğin kalmadı.	Perfect score. Nothing left to learn here.
+Hasarsız yıldız: en fazla {0} hasar	Untouched star: take at most {0} damage
+Avcı yıldızı: {0} öldürme	Hunter star: {0} kills
+Kaçan yıldız: en fazla {0} hasar almalıydın ({1} aldın).	Missed star: you could take at most {0} damage (you took {1}).
+Kaçan yıldız: {0} düşman gerekiyordu ({1} öldürdün).	Missed star: {0} kills needed (you got {1}).
+# bolum kurallari
+KARANLIK KUŞATMA	DARK SIEGE
+SEL	FLOOD
+TEK KURŞUN	ONE SHOT
+MIKNATIS YOK	NO MAGNET
+FIRTINA	STORM
+ELİT AKINI	ELITE RAID
+# ---------------------------------------------------------------- araclar
+KIVILCIM	SPARK
+HALKA	HALO
+İZ	TRAIL
+YANKI	ECHO
+Dengeli müdahale avcısı.	Balanced interceptor.
+Ağır jiro-tank. Düşmanın içine girer.	Heavy gyro-tank. Plows right into enemies.
+En hızlı. Asla durmaz.	The fastest. Never stops.
+Zincir avcısı. Yüksek risk.	Chain hunter. High risk.
+# ---------------------------------------------------------------- silahlar
+Kıvılcım Tabancası	Spark Pistol
+Kivilcim Tabancasi	Spark Pistol
+En yakın düşmana otomatik ateş eder.	Fires automatically at the nearest enemy.
+PRİZMA	PRISM
+Işın üçe kırılır, her biri delip geçer.	The beam splits in three, each one pierces.
+(Kıvılcım Tabancası MAKS + Çoklu Atış)	(Spark Pistol MAX + Multishot)
+Yörünge Bıçakları	Orbit Blades
+Etrafında dönen bıçaklar temas edene hasar verir.	Blades circle you and cut anything they touch.
+SATÜRN	SATURN
+İç ve dış halka ters döner, düşmanı içe çeker.	Inner and outer rings spin opposite ways, pulling enemies in.
+(Yörünge Bıçakları MAKS + Mıknatıs)	(Orbit Blades MAX + Magnet)
+Zincir Yıldırım	Chain Lightning
+Hedeften hedefe atlar; her atlamada daha çok yakar.	Jumps from target to target, burning hotter each jump.
+FIRTINA ÇEKİRDEĞİ	STORM CORE
+Kesintisiz ark: menzildeki herkes sürekli yanar.	Constant arc: everything in range keeps burning.
+(Zincir Yıldırım MAKS + Tetik)	(Chain Lightning MAX + Trigger)
+Nabız	Pulse
+Periyodik şok dalgası; düşmanı geriye iter.	Periodic shockwave that knocks enemies back.
+SÜPERNOVA	SUPERNOVA
+Dev patlama; arkasında yanan bir halka bırakır.	Huge blast that leaves a burning ring behind.
+(Nabız MAKS + Öz)	(Pulse MAX + Essence)
+Dron	Drone
+Kendi hedefini seçen refakatçi.	A companion that picks its own targets.
+SÜRÜ ZEKÂSI	HIVE MIND
+Üç dron aynı hedefe kilitlenir.	Three drones lock onto the same target.
+(Dron MAKS + Şans)	(Drone MAX + Luck)
+Fener	Lantern
+Sürekli delici ışın; hedefe yavaş döner.	A continuous piercing beam that slowly turns to its target.
+GÜN DOĞUMU	SUNRISE
+Arenayı tarayan geniş güneş ışını.	A wide solar beam that sweeps the arena.
+(Fener MAKS + Alan)	(Lantern MAX + Area)
+Işık Mayınları	Light Mines
+Yürüdükçe arkanda mayın bırakır. Durursan hiçbir şey bırakmazsın.	Drops mines as you move. Stand still and you drop nothing.
+OLAY UFKU	EVENT HORIZON
+Sürekli yanan ışık izi; üzerinden geçen erir.	A permanent trail of light that melts whatever crosses it.
+(Işık Mayınları MAKS + Koşu)	(Light Mines MAX + Sprint)
+Prizma Kırığı	Prism Shard
+Fırlatılır ve geri döner; dönüşte iki kat vurur.	Thrown out and returns, hitting twice as hard on the way back.
+GİYOTİN	GUILLOTINE
+Dev kırık arenayı sonsuz turlar.	A giant shard circles the arena forever.
+(Prizma Kırığı MAKS + Vahşet)	(Prism Shard MAX + Brutality)
+Tekillik	Singularity
+Düşmanları çeken, sonra patlayan küre.	An orb that pulls enemies in, then explodes.
+KODA	CODA
+Yerinde duran kara delik; içine gireni öğütür.	A stationary black hole that grinds up anything inside.
+(Tekillik MAKS + Hırs)	(Singularity MAX + Ambition)
+Yankı	Echo
+Son saniyelerde ne kadar çok öldürdüysen o kadar sert vurur.	Hits harder the more you killed in the last few seconds.
+Kombo 20'yi geçince bütün ekran beyazlar.	Past a 20 combo the whole screen flashes white.
+(Yankı MAKS + Öfke)	(Echo MAX + Fury)
+{0} seviye {1}	{0} level {1}
+# ---------------------------------------------------------------- yukseltmeler (pasif)
+Öfke	Fury
+Ofke	Fury
+Tüm hasar +%14	All damage +14%
+Tum hasar +%14	All damage +14%
+Tetik	Trigger
+Atış hızı +%12	Fire rate +12%
+Çoklu Atış	Multishot
+Coklu Atis	Multishot
++1 mermi	+1 projectile
+Alan	Area
+Alan etkileri +%16	Area effects +16%
+Mıknatıs	Magnet
+Miknatis	Magnet
+Toplama yarıçapı +%35	Pickup radius +35%
+Toplama yaricapi +%35	Pickup radius +35%
+Koşu	Sprint
+Kosu	Sprint
+Hareket hızı +%9	Move speed +9%
+Hareket hizi +%9	Move speed +9%
+Zırh	Armor
+Zirh	Armor
+Alınan hasar -2	Damage taken -2
+Alinan hasar -2	Damage taken -2
+Şans	Luck
+Sans	Luck
+Kritik şansı +%8	Crit chance +8%
+Kritik sansi +%8	Crit chance +8%
+Vahşet	Brutality
+Vahset	Brutality
+Kritik hasarı +%45	Crit damage +45%
+Kritik hasari +%45	Crit damage +45%
+Öz	Essence
+Oz	Essence
+Hırs	Ambition
+Hirs	Ambition
+Altın kazancı +%25	Gold gain +25%
+Altin kazanci +%25	Gold gain +25%
+Yenilenme	Regeneration
+Saniyede 0.6 can	0.6 HP per second
+Delme	Pierce
+Mermiler +1 düşman deler	Projectiles pierce +1 enemy
+Onarım	Repair
+Anında 35 can doldurur.	Instantly restores 35 HP.
+Maksimum can +22	Max HP +22
+# ---------------------------------------------------------------- cekirdek odasi (kalici)
+Gövde	Hull
+Her seviyede +12 maksimum can.	+12 max HP per level.
+Zırh Plakası	Armor Plating
+Her seviyede alınan hasar -1.	Damage taken -1 per level.
+Güç	Power
+Her seviyede tüm hasar +%6.	All damage +6% per level.
+Tempo	Tempo
+Her seviyede atış hızı +%5.	Fire rate +5% per level.
+İtki	Thrust
+Her seviyede hareket hızı +%4.	Move speed +4% per level.
+Çekim	Pull
+Her seviyede toplama yarıçapı +%15.	Pickup radius +15% per level.
+Talih	Fortune
+Her seviyede kritik şansı +%3.	Crit chance +3% per level.
+Açgözlülük	Greed
+Her seviyede altın kazancı +%12.	Gold gain +12% per level.
+# ---------------------------------------------------------------- kalintilar
+Aşırı Yük	Overload
+Atış hızın +%45	Fire rate +45%
+Aldığın hasar +%30	Damage taken +30%
+Yankı Taşı	Echo Stone
+Alan etkisi +%40, mermi sayısı +1	Area +40%, projectiles +1
+Atış hızın -%25	Fire rate -25%
+Cam Zırh	Glass Armor
+İlk 3 vuruşu tamamen yutar	Fully absorbs the first 3 hits
+Kırıldıktan sonra aldığın hasar +%25	After it breaks, damage taken +25%
+Kan Devresi	Blood Circuit
+Her 12 öldürmede 1 can	1 HP every 12 kills
+Saniyede yarım can sızar — durmak ölüm	Leaks half an HP per second — standing still is death
+Kırık Lens	Cracked Lens
+Hasarın +%35	Damage +35%
+Işığın %40 kısalır — düşmanı geç görürsün	Your light shrinks 40% — you see enemies late
+Sönük Yıldız	Dim Star
+Tecrübe +%60 — çok daha hızlı büyürsün	XP +60% — you grow much faster
+Azami canın -%30	Max HP -30%
+Ters Mıknatıs	Reverse Magnet
+Toplama yarıçapı ×3, altın +%25	Pickup radius ×3, gold +25%
+Hareket hızın -%20	Move speed -20%
+Aç Çekirdek	Hungry Core
+Altın ×2, tecrübe +%20	Gold ×2, XP +20%
+Zırhın 3 azalır ve can yenilenmesi durur	Armor -3 and HP regeneration stops
+# ---------------------------------------------------------------- dusmanlar
+Küf	Mold
+Tırmık	Raker
+Mitoz	Mitosis
+Tükürük	Spitter
+Sülük	Leech
+Zırh	Armor
+Kuluçka	Brood
+Karartı	Shade
+Yansıma	Mirror
+Pas Devi	Rust Giant
+Nişancı	Sniper
+Yelpaze	Fan
+Arı	Wasp
+# ---------------------------------------------------------------- bosslar
+ŞALTER	BREAKER
+Devre Mahallesi'nin bekçisi	Warden of the Circuit Quarter
+KORO	CHOIR
+Pas Kanalları'nın üç sesi	The three voices of the Rust Canals
+SÜLÜK KRALİÇE	LEECH QUEEN
+Yuva'nın annesi	Mother of the Nest
+SIFIR	ZERO
+Işığın bittiği yer	Where the light ends
+# ---------------------------------------------------------------- sefer bolumleri
+İlk Kıvılcım	First Spark
+Tırmıklar	Rakers
+Bölünme	Division
+Karanlık Kuşatma	Dark Siege
+Sel	Flood
+Pas Kanalları	Rust Canals
+Sülük Yatağı	Leech Bed
+Mıknatıs Yok	No Magnet
+Zırhlı Devriye	Armored Patrol
+Fırtına	Storm
+Yuva	The Nest
+Tek Kurşun	One Shot
+Elit Akını	Elite Raid
+Körlük	Blindness
+Taşma	Overflow
+Sönen Kanallar	Fading Canals
+Son Kapı	Final Gate
+Çekirdek	Core

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 05 ikonu : DRON (refakatci) -->
+<defs>
+  <linearGradient id="bodyG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#9FC4D4"/>
+    <stop offset="0.35" stop-color="#3A5E70"/>
+    <stop offset="1"    stop-color="#101E28"/>
+  </linearGradient>
+  <linearGradient id="armG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5E8294"/>
+    <stop offset="1" stop-color="#16262E"/>
+  </linearGradient>
+  <radialGradient id="eyeG" cx="0.4" cy="0.35" r="0.65">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#C9FFE2"/>
+    <stop offset="0.72" stop-color="#7CFFB2"/>
+    <stop offset="1"   stop-color="#7CFFB2" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="rotorG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0"   stop-color="#2EE6FF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#9BF3FF" stop-opacity="0.8"/>
+    <stop offset="1"   stop-color="#2EE6FF" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.6"/></filter>
+
+  <g id="rotor">
+    <path d="M-38,0 L38,0" stroke="url(#rotorG)" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="0" cy="0" rx="38" ry="7" fill="#2EE6FF" opacity="0.2"/>
+    <circle cx="0" cy="0" r="10" fill="#1A3240" stroke="#9BF3FF" stroke-opacity="0.7" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="3.6" fill="#CFF8FF"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.8">
+  <circle cx="128" cy="134" r="34" fill="#7CFFB2" opacity="0.7"/>
+</g>
+
+<!-- kollar -->
+<path d="M96,110 L46,74 L34,88 L84,128 Z" fill="url(#armG)"/>
+<path d="M160,110 L210,74 L222,88 L172,128 Z" fill="url(#armG)"/>
+<path d="M46,74 L34,88" fill="none" stroke="#B4D8E6" stroke-opacity="0.6" stroke-width="2.4"/>
+
+<!-- rotorlar -->
+<use href="#rotor" transform="translate(44,80)"/>
+<use href="#rotor" transform="translate(212,80)"/>
+
+<!-- govde -->
+<path d="M128,66 L170,92 L178,144 L148,186 L108,186 L78,144 L86,92 Z" fill="url(#bodyG)"/>
+<path d="M128,80 L158,100 L162,140 L128,128 L94,140 L98,100 Z" fill="#24404E" opacity="0.85"/>
+<g fill="none" stroke="#09141A" stroke-opacity="0.85" stroke-width="2.6">
+  <path d="M94,140 L128,152 L162,140"/><path d="M102,168 L154,168"/>
+</g>
+<g fill="#8FB4C4" opacity="0.55">
+  <circle cx="100" cy="106" r="3.6"/><circle cx="156" cy="106" r="3.6"/>
+</g>
+
+<!-- goz / sensor -->
+<ellipse cx="128" cy="116" rx="30" ry="26" fill="#0A1620"/>
+<ellipse cx="128" cy="116" rx="26" ry="22" fill="url(#eyeG)"/>
+<ellipse cx="128" cy="116" rx="11" ry="9" fill="#FFFFFF" filter="url(#tight)"/>
+<path d="M110,104 C116,98 140,98 146,104" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="128" cy="116" rx="30" ry="26" fill="none" stroke="#B4D8E6" stroke-opacity="0.6" stroke-width="2.4"/>
+
+<!-- alt namlu -->
+<rect x="116" y="182" width="24" height="34" rx="8" fill="#16262E" stroke="#7CFFB2" stroke-opacity="0.55" stroke-width="2.2"/>
+<circle cx="128" cy="214" r="8" fill="#FFE066" filter="url(#tight)"/>
+<circle cx="128" cy="214" r="3.4" fill="#FFFFFF"/>
+
+<!-- rim light -->
+<path d="M128,66 L86,92 L78,144" fill="none" stroke="#DCF0F8" stroke-opacity="0.85" stroke-width="3" stroke-linejoin="round"/>
+<path d="M128,66 L170,92" fill="none" stroke="#9FC4D4" stroke-opacity="0.5" stroke-width="2.6"/>
+</svg>

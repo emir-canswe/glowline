@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 07 : KARARTI  (cevresindeki isigi soguran hayalet) -->
+<defs>
+  <radialGradient id="auraG" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0"    stop-color="#000000" stop-opacity="0.85"/>
+    <stop offset="0.55" stop-color="#1A0630" stop-opacity="0.6"/>
+    <stop offset="0.85" stop-color="#3A1070" stop-opacity="0.22"/>
+    <stop offset="1"    stop-color="#3A1070" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="cloakG" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0"    stop-color="#2E1452"/>
+    <stop offset="0.35" stop-color="#140830"/>
+    <stop offset="1"    stop-color="#030108"/>
+  </linearGradient>
+  <radialGradient id="holeG" cx="0.5" cy="0.42" r="0.6">
+    <stop offset="0"    stop-color="#000000"/>
+    <stop offset="0.72" stop-color="#000000"/>
+    <stop offset="1"    stop-color="#1A0630" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="wisp" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.4"/></filter>
+</defs>
+
+<!-- isik soguran aura -->
+<circle cx="128" cy="128" r="124" fill="url(#auraG)"/>
+
+<!-- disa kacan karanlik dumanlar -->
+<g filter="url(#wisp)" fill="#1C0A38" opacity="0.8">
+  <path d="M74,78 C50,58 42,30 48,14 C54,40 70,58 86,66 Z"/>
+  <path d="M182,78 C206,58 214,30 208,14 C202,40 186,58 170,66 Z"/>
+  <path d="M60,150 C34,156 16,176 12,196 C30,176 50,168 68,166 Z"/>
+  <path d="M196,150 C222,156 240,176 244,196 C226,176 206,168 188,166 Z"/>
+</g>
+
+<!-- yirtik pelerin siluet -->
+<path d="M128,16
+         C168,24 192,58 192,102
+         C192,124 186,140 188,158
+         L196,178 L174,166 L178,194 L158,176 L156,208 L140,186 L132,222 L124,186 L108,208 L106,176 L86,194 L90,166 L68,178 L76,158
+         C78,140 72,124 72,102
+         C72,58 96,24 128,16 Z"
+      fill="url(#cloakG)"/>
+
+<!-- pelerin ic golgesi -->
+<path d="M128,34 C158,42 176,68 176,104 C176,128 170,146 172,164 L166,158 L160,180 L148,166 L144,192 L136,176 L128,202 L120,176 L112,192 L108,166 L96,180 L90,158 L84,164 C86,146 80,128 80,104 C80,68 98,42 128,34 Z"
+      fill="#0A0418" opacity="0.9"/>
+
+<!-- yuz bosluğu: ekranda delik gibi -->
+<ellipse cx="128" cy="104" rx="42" ry="50" fill="url(#holeG)"/>
+
+<!-- bosluktan bakan gozler -->
+<g>
+  <path d="M104,96 L122,102 L118,114 L101,106 Z" fill="#FF3B6B" filter="url(#tight)" opacity="0.9"/>
+  <path d="M152,96 L134,102 L138,114 L155,106 Z" fill="#FF3B6B" filter="url(#tight)" opacity="0.9"/>
+  <path d="M107,100 L119,104 L117,110 L105,105 Z" fill="#FFD9E4"/>
+  <path d="M149,100 L137,104 L139,110 L151,105 Z" fill="#FFD9E4"/>
+</g>
+
+<!-- pelerin kenarindaki sogurma parlamasi -->
+<path d="M128,16 C96,24 72,58 72,102 C72,124 78,140 76,158"
+      fill="none" stroke="#7A4BD8" stroke-opacity="0.55" stroke-width="3"/>
+<path d="M128,16 C168,24 192,58 192,102"
+      fill="none" stroke="#5A2EA8" stroke-opacity="0.3" stroke-width="2.6"/>
+
+<!-- uzanan kollar / parmaklar -->
+<g stroke="#140830" stroke-width="9" fill="none" stroke-linecap="round">
+  <path d="M84,132 C64,142 54,158 50,172"/>
+  <path d="M172,132 C192,142 202,158 206,172"/>
+</g>
+<g stroke="#2E1452" stroke-width="3.4" fill="none" stroke-linecap="round" opacity="0.8">
+  <path d="M50,172 L40,186"/><path d="M50,172 L46,190"/><path d="M50,172 L56,188"/>
+  <path d="M206,172 L216,186"/><path d="M206,172 L210,190"/><path d="M206,172 L200,188"/>
+</g>
+
+<!-- sogurulan isik zerreleri (ice dogru) -->
+<g fill="#9BD4FF" opacity="0.5">
+  <circle cx="46" cy="66" r="3"/><circle cx="212" cy="74" r="2.6"/>
+  <circle cx="30" cy="124" r="2.4"/><circle cx="226" cy="118" r="3"/>
+  <circle cx="62" cy="34" r="2.2"/><circle cx="198" cy="40" r="2.4"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Joystick yon oku: tabanin kenarinda gidilen yonu gosterir (yukari bakar). -->
+<defs><filter id="g" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<path d="M64,14 L100,62 L78,56 L64,72 L50,56 L28,62 Z" fill="#7CFFB2" filter="url(#g)" opacity="0.8"/>
+<path d="M64,14 L100,62 L78,56 L64,72 L50,56 L28,62 Z" fill="#E9FFF3" stroke="#7CFFB2" stroke-width="4" stroke-linejoin="round"/>
+</svg>

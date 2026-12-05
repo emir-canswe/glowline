@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 02 : TIRMIK  (telgrafli atilim yapan pencerli avci) -->
+<defs>
+  <linearGradient id="body" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"    stop-color="#FF8FAC"/>
+    <stop offset="0.3"  stop-color="#D62452"/>
+    <stop offset="0.7"  stop-color="#75102C"/>
+    <stop offset="1"    stop-color="#2A0612"/>
+  </linearGradient>
+  <linearGradient id="carapace" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0"   stop-color="#FFB8C8"/>
+    <stop offset="0.5" stop-color="#C41F4C"/>
+    <stop offset="1"   stop-color="#4A0A1E"/>
+  </linearGradient>
+  <linearGradient id="claw" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FFD2DE"/>
+    <stop offset="0.75" stop-color="#C85070"/>
+    <stop offset="1"   stop-color="#4A0A1E"/>
+  </linearGradient>
+  <linearGradient id="thrust" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.25" stop-color="#FFE066"/>
+    <stop offset="0.6" stop-color="#FF3B6B"/>
+    <stop offset="1" stop-color="#FF3B6B" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.2"/></filter>
+
+  <!-- eklemli, one uzanan pence kolu -->
+  <g id="armR">
+    <path d="M0,0 L30,-18 L50,-52" fill="none" stroke="#2A0612" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0,0 L30,-18 L50,-52" fill="none" stroke="#9E1839" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1,-5 L29,-22" fill="none" stroke="#FF8FAC" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="30" cy="-18" r="7.5" fill="#75102C" stroke="#FF8FAC" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- pence -->
+    <path d="M50,-52 C56,-74 50,-96 36,-110 C46,-92 46,-72 40,-56 Z" fill="url(#claw)"/>
+    <path d="M50,-52 C62,-66 68,-86 64,-104 C68,-84 64,-64 56,-50 Z" fill="url(#claw)"/>
+    <path d="M36,-110 C50,-96 56,-74 50,-52" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.9">
+  <ellipse cx="128" cy="228" rx="16" ry="30" fill="url(#thrust)"/>
+  <circle cx="128" cy="120" r="40" fill="#FF3B6B" opacity="0.4"/>
+</g>
+
+<!-- pence kollari (govdenin arkasinda baslar) -->
+<use href="#armR" transform="translate(152,140)"/>
+<use href="#armR" transform="translate(104,140) scale(-1,1)"/>
+
+<!-- ANA GOVDE: dar, keskin ok -->
+<path d="M128,16 L150,56 L162,96 L176,118 L158,134 L150,178 L136,214 L120,214 L106,178 L98,134 L80,118 L94,96 L106,56 Z"
+      fill="url(#body)"/>
+
+<!-- ust kabuk (kafa plakasi) -->
+<path d="M128,28 L146,62 L152,100 L128,112 L104,100 L110,62 Z" fill="url(#carapace)"/>
+<path d="M128,28 L146,62 L152,100" fill="none" stroke="#FFD2DE" stroke-opacity="0.75" stroke-width="2.2"/>
+<path d="M128,40 L138,66 L140,94 L128,100 L116,94 L118,66 Z" fill="#8E1636" opacity="0.5"/>
+
+<!-- yan keskin kanatciklar -->
+<path d="M162,96 L198,110 L186,132 L158,124 Z" fill="#8E1636"/>
+<path d="M94,96 L58,110 L70,132 L98,124 Z" fill="#6E0F28"/>
+<path d="M162,96 L198,110" fill="none" stroke="#FF8FAC" stroke-opacity="0.75" stroke-width="2.4"/>
+<path d="M94,96 L58,110" fill="none" stroke="#FF8FAC" stroke-opacity="0.4" stroke-width="2.4"/>
+
+<!-- abdomen segmentleri -->
+<g fill="none" stroke="#1E040D" stroke-opacity="0.9" stroke-width="2.6">
+  <path d="M100,142 L156,142"/><path d="M104,162 L152,162"/>
+  <path d="M110,182 L146,182"/><path d="M116,200 L140,200"/>
+</g>
+<g fill="#D62452" opacity="0.35">
+  <path d="M102,144 L154,144 L152,158 L104,158 Z"/>
+  <path d="M112,184 L144,184 L142,196 L114,196 Z"/>
+</g>
+
+<!-- TEK GOZ: telgraf aninda sariya doner -->
+<path d="M128,74 L150,86 L144,100 L128,106 L112,100 L106,86 Z" fill="#17020B"/>
+<path d="M128,74 L150,86 L144,100 L128,106 L112,100 L106,86 Z" fill="none" stroke="#FF8FAC" stroke-opacity="0.8" stroke-width="2.2"/>
+<ellipse cx="128" cy="90" rx="13" ry="9" fill="#FFE066" filter="url(#tight)"/>
+<ellipse cx="128" cy="90" rx="6" ry="4" fill="#FFFFFF"/>
+
+<!-- kuyruk dikenleri -->
+<g fill="#4A0A1E">
+  <path d="M150,178 L174,190 L148,196 Z"/>
+  <path d="M106,178 L82,190 L108,196 Z"/>
+</g>
+
+<!-- itici -->
+<path d="M116,202 L140,202 L134,224 L122,224 Z" fill="#1E040D" stroke="#FF8FAC" stroke-opacity="0.6" stroke-width="2"/>
+<rect x="120" y="216" width="16" height="8" rx="4" fill="#FFFFFF" opacity="0.95"/>
+
+<!-- rim light -->
+<path d="M128,16 L106,56 L94,96 L80,118" fill="none" stroke="#FFE2EA" stroke-opacity="0.9" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M128,16 L150,56 L162,96" fill="none" stroke="#FF9BB4" stroke-opacity="0.5" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>

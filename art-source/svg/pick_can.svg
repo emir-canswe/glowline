@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Can kuresi -->
+<defs>
+  <radialGradient id="a" cx="0.38" cy="0.32" r="0.72">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.22" stop-color="#D8FFE8"/>
+    <stop offset="0.6" stop-color="#7CFFB2"/><stop offset="1" stop-color="#0E5A3A"/>
+  </radialGradient>
+  <filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<g filter="url(#g)" opacity="0.85"><circle cx="64" cy="66" r="36" fill="#7CFFB2" opacity="0.8"/></g>
+<circle cx="64" cy="66" r="34" fill="url(#a)"/>
+<circle cx="64" cy="66" r="34" fill="none" stroke="#D8FFE8" stroke-opacity="0.6" stroke-width="2.4"/>
+<path d="M64,80 C50,70 44,62 48,55 C52,49 60,51 64,57 C68,51 76,49 80,55 C84,62 78,70 64,80 Z" fill="#FFFFFF" opacity="0.9"/>
+<ellipse cx="50" cy="50" rx="11" ry="8" fill="#FFFFFF" opacity="0.5"/>
+</svg>

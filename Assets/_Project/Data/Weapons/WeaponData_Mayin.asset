@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3bb16f6ee76cfb409670b015d18d286, type: 3}
+  m_Name: WeaponData_Mayin
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.WeaponData
+  id: mayin
+  displayName: "I\u015F\u0131k May\u0131nlar\u0131"
+  description: "Y\xFCr\xFCd\xFCk\xE7e arkanda may\u0131n b\u0131rak\u0131r. Durursan
+    hi\xE7bir \u015Fey b\u0131rakmazs\u0131n."
+  icon: {fileID: 21300000, guid: 1060e1d639f50a9418d66b4f97b5bd38, type: 3}
+  resonance: 3
+  kind: 6
+  maxLevel: 5
+  minLevelInPool: 1
+  damage: 14
+  damagePerLevel: 6
+  cooldown: 0.85
+  cooldownPerLevel: 0.07
+  minCooldown: 0.12
+  range: 7
+  rangePerLevel: 0.4
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 12
+  projectileLife: 2.2
+  projectileSize: 0.45
+  projectileCount: 1
+  extraProjectileEveryLevels: 3
+  spreadAngle: 14
+  pierce: 0
+  piercePerLevel: 0
+  orbitPrefab: {fileID: 0}
+  orbitCount: 1
+  extraOrbitEveryLevels: 2
+  orbitRadius: 1.8
+  orbitRadiusPerLevel: 0.12
+  orbitSpeed: 180
+  orbitSize: 0.5
+  orbitHitInterval: 0.45
+  areaRadius: 1.5
+  areaRadiusPerLevel: 0.18
+  knockback: 3
+  areaEffectPrefab: {fileID: 6750349860646636903, guid: c085eca0591bfe2469bc1599bb48c479, type: 3}
+  chainCount: 1
+  extraChainEveryLevels: 1
+  chainRange: 3.2
+  chainDamageFalloff: 1.1
+  chainEffectPrefab: {fileID: 0}
+  dronePrefab: {fileID: 0}
+  droneCount: 1
+  extraDroneEveryLevels: 3
+  droneOrbitRadius: 2.2
+  droneOrbitSpeed: 55
+  beamTurnSpeed: 95
+  beamWidth: 0.35
+  beamWidthPerLevel: 0.07
+  beamTickInterval: 0.22
+  beamPrefab: {fileID: 0}
+  minePrefab: {fileID: 2399974170318620193, guid: f0bccc488e4871a44acd2f7a3c5c944f, type: 3}
+  mineDropDistance: 1.4
+  mineLifetime: 7
+  mineTriggerRadius: 0.75
+  maxActiveMines: 4
+  extraMineEveryLevels: 2
+  boomerangOutTime: 0.55
+  boomerangReturnBonus: 2
+  singularitySpeed: 3.2
+  singularityDuration: 2.2
+  singularityPull: 4.5
+  singularityPrefab: {fileID: 0}
+  comboWindow: 3
+  comboDamageStep: 0.12
+  comboMaxMultiplier: 3

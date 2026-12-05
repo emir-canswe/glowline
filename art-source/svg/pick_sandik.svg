@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Sandik (elitlerden duser) -->
+<defs>
+  <linearGradient id="w" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#6E8CA8"/><stop offset="0.45" stop-color="#2C4154"/><stop offset="1" stop-color="#101A24"/>
+  </linearGradient>
+  <linearGradient id="m" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#9A6A08"/>
+  </linearGradient>
+  <filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<g filter="url(#g)" opacity="0.7"><rect x="24" y="44" width="80" height="48" fill="#FFC447" opacity="0.5"/></g>
+<path d="M22,54 C22,30 106,30 106,54 L106,64 L22,64 Z" fill="url(#w)"/>
+<rect x="22" y="64" width="84" height="44" rx="6" fill="url(#w)"/>
+<path d="M22,54 C22,30 64,30 64,30" fill="none" stroke="#B4CCE0" stroke-opacity="0.7" stroke-width="3"/>
+<rect x="18" y="60" width="92" height="10" rx="4" fill="url(#m)"/>
+<rect x="54" y="56" width="20" height="30" rx="4" fill="url(#m)"/>
+<circle cx="64" cy="72" r="5" fill="#2C2008"/>
+<g fill="none" stroke="#0A121A" stroke-opacity="0.8" stroke-width="2.4">
+  <path d="M22,88 L106,88"/><path d="M36,64 L36,108"/><path d="M92,64 L92,108"/>
+</g>
+<g fill="#FFE066" opacity="0.9">
+  <circle cx="30" cy="46" r="3"/><circle cx="98" cy="46" r="3"/>
+  <circle cx="30" cy="100" r="3"/><circle cx="98" cy="100" r="3"/>
+</g>
+</svg>

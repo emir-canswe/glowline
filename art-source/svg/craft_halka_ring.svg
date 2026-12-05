@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / HALKA'nin donen dis halkasi (oyun icinde Z ekseninde dondurulur) -->
+<defs>
+  <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0"   stop-color="#6FD8F0"/>
+    <stop offset="0.5" stop-color="#2A5C70"/>
+    <stop offset="1"   stop-color="#122A36"/>
+  </linearGradient>
+  <linearGradient id="bladeG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.35" stop-color="#9BF3FF"/>
+    <stop offset="1"   stop-color="#2E7A92"/>
+  </linearGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="blade">
+    <!-- montaj yuvasi + bicak -->
+    <path d="M-11,0 L11,0 L8,16 L-8,16 Z" fill="#17323E" stroke="#6FD8F0" stroke-opacity="0.7" stroke-width="1.8"/>
+    <path d="M0,-34 L9,-6 L0,2 L-9,-6 Z" fill="url(#bladeG)"/>
+    <path d="M0,-34 L9,-6" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.7">
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#2EE6FF" stroke-width="7" opacity="0.6"/>
+</g>
+
+<!-- ana halka -->
+<circle cx="128" cy="128" r="96" fill="none" stroke="url(#ringG)" stroke-width="15"/>
+<circle cx="128" cy="128" r="103" fill="none" stroke="#9BF3FF" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="128" cy="128" r="89"  fill="none" stroke="#0A1820" stroke-opacity="0.8" stroke-width="2.4"/>
+
+<!-- halka uzerinde enerji isaretleri -->
+<g stroke="#CFF8FF" stroke-opacity="0.5" stroke-width="2.6" stroke-linecap="round">
+  <path d="M128,25 L128,38"/><path d="M231,128 L218,128"/>
+  <path d="M128,231 L128,218"/><path d="M25,128 L38,128"/>
+</g>
+<g stroke="#2EE6FF" stroke-opacity="0.85" stroke-width="3.2" stroke-linecap="round">
+  <path d="M55,55 L64,64"/><path d="M201,55 L192,64"/>
+  <path d="M201,201 L192,192"/><path d="M55,201 L64,192"/>
+</g>
+
+<!-- dort bicak -->
+<use href="#blade" transform="translate(128,42)"/>
+<use href="#blade" transform="translate(214,128) rotate(90)"/>
+<use href="#blade" transform="translate(128,214) rotate(180)"/>
+<use href="#blade" transform="translate(42,128) rotate(270)"/>
+</svg>

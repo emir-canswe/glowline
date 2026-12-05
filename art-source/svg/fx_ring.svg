@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- Sok dalgasi halkasi (nova / yanki / seviye atlama) -->
+<defs>
+  <radialGradient id="r" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0.82" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    <stop offset="0.93" stop-color="#FFC447" stop-opacity="0.6"/>
+    <stop offset="1" stop-color="#FFC447" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<circle cx="128" cy="128" r="126" fill="url(#r)"/>
+<circle cx="128" cy="128" r="104" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="5"/>
+<circle cx="128" cy="128" r="116" fill="none" stroke="#FFE066" stroke-opacity="0.45" stroke-width="2.4" stroke-dasharray="7 13"/>
+</svg>

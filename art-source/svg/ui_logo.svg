@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -22 1010 296" width="1010" height="296">
+<!-- GLOWLINE logotipi.
+     Harfler tek kalinlikta, kirpik koseli hatlardan kurulu (oyunun arayuz dili).
+     Kelimenin altinda bastan sona akan bir ISIK HATTI var; W'nin altinda kalp
+     atisi gibi sicrar: ismin anlamini (parlayan hat) sekle tasiyan tek sus. -->
+<defs>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="20" y1="30" x2="950" y2="190">
+    <stop offset="0" stop-color="#D9FFE9"/>
+    <stop offset="0.45" stop-color="#7CFFB2"/>
+    <stop offset="1" stop-color="#2EE6FF"/>
+  </linearGradient>
+  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="950" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    <stop offset="0.4" stop-color="#FFFFFF"/>
+    <stop offset="0.6" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.15"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="soft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="2.6"/></filter>
+  <filter id="dotglow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+
+<!-- arka parilti -->
+<g fill="none" stroke="#7CFFB2" stroke-width="30" stroke-linejoin="miter" stroke-miterlimit="1.6" stroke-linecap="square"
+   filter="url(#glow)" opacity="0.55">
+  <path d="M116,64 L86,34 H50 L20,64 V156 L50,186 H86 L116,156 V112 H72"/>
+  <path d="M150,34 V186 H240"/>
+  <path d="M304,34 H340 L370,64 V156 L340,186 H304 L274,156 V64 Z"/>
+  <path d="M404,34 L426,186 L460,96 L494,186 L516,34"/>
+  <path d="M550,34 V186 H640"/>
+  <path d="M684,34 V186"/>
+  <path d="M728,186 V34 L818,186 V34"/>
+  <path d="M942,34 H852 V186 H942 M852,110 H918"/>
+</g>
+
+<!-- harfler -->
+<g fill="none" stroke="url(#ink)" stroke-width="24" stroke-linejoin="miter" stroke-miterlimit="1.6" stroke-linecap="square">
+  <path d="M116,64 L86,34 H50 L20,64 V156 L50,186 H86 L116,156 V112 H72"/>
+  <path d="M150,34 V186 H240"/>
+  <path d="M304,34 H340 L370,64 V156 L340,186 H304 L274,156 V64 Z"/>
+  <path d="M404,34 L426,186 L460,96 L494,186 L516,34"/>
+  <path d="M550,34 V186 H640"/>
+  <path d="M684,34 V186"/>
+  <path d="M728,186 V34 L818,186 V34"/>
+  <path d="M942,34 H852 V186 H942 M852,110 H918"/>
+</g>
+
+<!-- isik hatti -->
+<path d="M4,228 H372 L392,204 L414,256 L436,228 H452 L462,214 L472,228 H964" fill="none" stroke="#2EE6FF" stroke-width="16" stroke-linejoin="round"
+      stroke-linecap="round" filter="url(#glow)" opacity="0.7"/>
+<path d="M4,228 H372 L392,204 L414,256 L436,228 H452 L462,214 L472,228 H964" fill="none" stroke="url(#beam)" stroke-width="7" stroke-linejoin="round"
+      stroke-linecap="round" filter="url(#soft)"/>
+<path d="M4,228 H372 L392,204 L414,256 L436,228 H452 L462,214 L472,228 H964" fill="none" stroke="url(#beam)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="964" cy="228" r="7" fill="#FFFFFF"/>
+<circle cx="964" cy="228" r="16" fill="#2EE6FF" filter="url(#dotglow)" opacity="0.8"/>
+
+<!-- I harfinin uclarinda lehim noktalari -->
+<g fill="#FFFFFF" opacity="0.9">
+  <rect x="678" y="14" width="12" height="12"/>
+  <rect x="678" y="194" width="12" height="12"/>
+</g>
+</svg>

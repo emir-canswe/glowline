@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Onarim
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: onarim
+  title: "Onar\u0131m"
+  description: "An\u0131nda 35 can doldurur."
+  icon: {fileID: 21300000, guid: b238ba733d7fe6b48bead5b4c871097d, type: 3}
+  accent: {r: 0.4862745, g: 1, b: 0.69803923, a: 1}
+  resonance: 0
+  kind: 3
+  weapon: {fileID: 0}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 35
+  isEvolution: 0
+  requiresWeapon: {fileID: 0}
+  requiresUpgrade: {fileID: 0}
+  requiresUpgradeStacks: 3
+  maxStacks: 99
+  weight: 0.35
+  minPlayerLevel: 1

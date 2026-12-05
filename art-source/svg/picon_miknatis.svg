@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Pasif ikon : Miknatis -->
+<defs>
+  <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#2EE6FF"/>
+    <stop offset="1" stop-color="#0E4A66"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2EE6FF" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#2EE6FF" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="s" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<path d="M26,96 L26,56 C26,34 46,18 64,18 C82,18 102,34 102,56 L102,96 L78,96 L78,56 C78,46 72,40 64,40 C56,40 50,46 50,56 L50,96 Z" fill="url(#g)"/>
+<path d="M26,96 L26,56 C26,34 46,18 64,18" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3.4" fill="none"/>
+<rect x="24" y="92" width="28" height="18" rx="4" fill="#FF3B6B"/>
+<rect x="76" y="92" width="28" height="18" rx="4" fill="#E6F2FF"/>
+<g fill="#CFF8FF" opacity="0.85">
+  <circle cx="110" cy="30" r="4"/><circle cx="18" cy="34" r="3.4"/><circle cx="64" cy="8" r="3.4"/>
+</g>
+</svg>

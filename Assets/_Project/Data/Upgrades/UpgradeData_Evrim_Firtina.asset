@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Evrim_Firtina
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: evo_firtina
+  title: "FIRTINA \xC7EK\u0130RDE\u011E\u0130"
+  description: "Kesintisiz ark: menzildeki herkes s\xFCrekli yanar.\n(Zincir Y\u0131ld\u0131r\u0131m
+    MAKS + Tetik)"
+  icon: {fileID: 21300000, guid: 492d297daeaa00847adb70049e545088, type: 3}
+  accent: {r: 1, g: 0.76862746, b: 0.2784314, a: 1}
+  resonance: 1
+  kind: 0
+  weapon: {fileID: 11400000, guid: c61b8fe958c2c00428a1e873274d266c, type: 2}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 0
+  isEvolution: 1
+  requiresWeapon: {fileID: 11400000, guid: 3d07368abfde24f4a9bcca065d56adbe, type: 2}
+  requiresUpgrade: {fileID: 11400000, guid: 4b43a0a3be98e324cbc538af09e490ce, type: 2}
+  requiresUpgradeStacks: 3
+  maxStacks: 1
+  weight: 100
+  minPlayerLevel: 1

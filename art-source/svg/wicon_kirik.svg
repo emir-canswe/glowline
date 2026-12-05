@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Silah 08 ikonu : PRIZMA KIRIGI (bumerang) -->
+<defs>
+  <linearGradient id="gA" x1="0.1" y1="0" x2="0.9" y2="1">
+    <stop offset="0"   stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#CFF8FF"/>
+    <stop offset="0.75" stop-color="#4C94B4"/>
+    <stop offset="1"   stop-color="#10242E"/>
+  </linearGradient>
+  <linearGradient id="gB" x1="0.9" y1="0" x2="0.1" y2="1">
+    <stop offset="0"   stop-color="#9BF3FF"/>
+    <stop offset="0.5" stop-color="#2E6E8E"/>
+    <stop offset="1"   stop-color="#0C1A24"/>
+  </linearGradient>
+  <linearGradient id="rain" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0"    stop-color="#FF3B6B" stop-opacity="0.75"/>
+    <stop offset="0.35" stop-color="#FFC447" stop-opacity="0.65"/>
+    <stop offset="0.7"  stop-color="#7CFFB2" stop-opacity="0.65"/>
+    <stop offset="1"    stop-color="#2EE6FF" stop-opacity="0.75"/>
+  </linearGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="trail" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+
+<!-- donus / geri donus izi -->
+<g filter="url(#trail)" opacity="0.6">
+  <path d="M44,196 C28,120 76,46 158,38" fill="none" stroke="#2EE6FF" stroke-width="11" stroke-linecap="round"/>
+</g>
+<path d="M44,196 C28,120 76,46 158,38" fill="none" stroke="#9BF3FF" stroke-opacity="0.55" stroke-width="3"
+      stroke-linecap="round" stroke-dasharray="9 13"/>
+<path d="M158,38 L140,28 L146,50 Z" fill="#9BF3FF" opacity="0.85"/>
+
+<!-- kirik: uc kanatli kristal -->
+<g transform="translate(140,140) rotate(14)">
+  <!-- kanat 1 -->
+  <path d="M0,0 L-12,-96 L22,-28 Z" fill="url(#gA)"/>
+  <path d="M0,0 L-12,-96" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6"/>
+  <!-- kanat 2 -->
+  <path d="M0,0 L88,42 L24,42 Z" fill="url(#gB)"/>
+  <path d="M0,0 L88,42" fill="none" stroke="#CFF8FF" stroke-opacity="0.65" stroke-width="2.4"/>
+  <!-- kanat 3 -->
+  <path d="M0,0 L-70,66 L-20,30 Z" fill="url(#gA)" opacity="0.9"/>
+  <path d="M0,0 L-70,66" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.4"/>
+  <!-- prizma kirilmasi -->
+  <path d="M0,0 L-12,-96 L22,-28 Z" fill="url(#rain)" opacity="0.4"/>
+  <path d="M0,0 L88,42 L24,42 Z" fill="url(#rain)" opacity="0.3"/>
+  <!-- merkez -->
+  <circle cx="0" cy="0" r="15" fill="#0C1A24"/>
+  <circle cx="0" cy="0" r="15" fill="none" stroke="#CFF8FF" stroke-opacity="0.8" stroke-width="2.4"/>
+  <circle cx="0" cy="0" r="7.5" fill="url(#rain)"/>
+  <circle cx="-2" cy="-3" r="3" fill="#FFFFFF"/>
+</g>
+
+<!-- kirilan isik parcaciklari -->
+<g fill="#CFF8FF">
+  <circle cx="200" cy="100" r="3.4" opacity="0.8"/>
+  <circle cx="78" cy="78" r="3" opacity="0.65"/>
+  <circle cx="96" cy="214" r="2.6" opacity="0.5"/>
+  <circle cx="222" cy="176" r="2.6" opacity="0.6"/>
+</g>
+</svg>

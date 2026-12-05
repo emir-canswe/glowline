@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / UI kiti : ince cerceve + kirpik koselerde kalin vurgu. 9-dilim. -->
+<path d="M21.5,4 H124 V107.2 L107.2,124 H4 V21.5 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5" stroke-linejoin="miter"/>
+<!-- kose vurgulari: seklin imzasi -->
+<path d="M4,34 V21.5 L21.5,4 H34" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square"/>
+<path d="M124,94 V107.2 L107.2,124 H94" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square"/>
+</svg>

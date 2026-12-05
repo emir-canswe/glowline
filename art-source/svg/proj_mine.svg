@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- Isik mayini -->
+<defs>
+  <linearGradient id="c" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#C4A86E"/><stop offset="0.4" stop-color="#5E4A2A"/><stop offset="1" stop-color="#191510"/>
+  </linearGradient>
+  <radialGradient id="e" cx="0.5" cy="0.4" r="0.6">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.35" stop-color="#FFF4C2"/>
+    <stop offset="0.72" stop-color="#FFC447"/><stop offset="1" stop-color="#FFC447" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="t" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<g filter="url(#g)" opacity="0.8"><circle cx="64" cy="64" r="32" fill="#FFC447" opacity="0.75"/></g>
+<g fill="#2A2418">
+  <path d="M64,14 L72,32 L56,32 Z"/><path d="M64,114 L56,96 L72,96 Z"/>
+  <path d="M14,64 L32,56 L32,72 Z"/><path d="M114,64 L96,72 L96,56 Z"/>
+  <path d="M29,29 L46,36 L36,46 Z"/><path d="M99,29 L92,46 L82,36 Z"/>
+  <path d="M29,99 L36,82 L46,92 Z"/><path d="M99,99 L82,92 L92,82 Z"/>
+</g>
+<circle cx="64" cy="64" r="30" fill="url(#c)"/>
+<circle cx="64" cy="64" r="30" fill="none" stroke="#0E0C08" stroke-opacity="0.8" stroke-width="2.4"/>
+<path d="M40,56 A30,30 0 0 1 74,36" fill="none" stroke="#F0DCA8" stroke-opacity="0.75" stroke-width="3"/>
+<circle cx="64" cy="64" r="21" fill="none" stroke="#3A3222" stroke-width="5"/>
+<circle cx="64" cy="64" r="16" fill="url(#e)"/>
+<circle cx="64" cy="64" r="6.5" fill="#FFFFFF" filter="url(#t)"/>
+</svg>

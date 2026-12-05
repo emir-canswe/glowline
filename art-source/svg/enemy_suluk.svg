@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- AKIM / Dusman 08 : SULUK  (yapisip can emen hizli solucan) -->
+<defs>
+  <linearGradient id="segG" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop offset="0"    stop-color="#FF9BB4"/>
+    <stop offset="0.28" stop-color="#D62452"/>
+    <stop offset="0.7"  stop-color="#6E1026"/>
+    <stop offset="1"    stop-color="#20040C"/>
+  </linearGradient>
+  <linearGradient id="headG" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0"   stop-color="#FFC2D2"/>
+    <stop offset="0.3" stop-color="#E03058"/>
+    <stop offset="1"   stop-color="#3A0612"/>
+  </linearGradient>
+  <radialGradient id="mawG" cx="0.5" cy="0.48" r="0.55">
+    <stop offset="0"    stop-color="#FFE066"/>
+    <stop offset="0.22" stop-color="#FF3B6B"/>
+    <stop offset="0.66" stop-color="#5A0A20"/>
+    <stop offset="1"    stop-color="#150106"/>
+  </radialGradient>
+  <filter id="soft" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tight" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="2.4"/></filter>
+
+  <!-- govde halkasi: yanlarda tutunma dikenleri -->
+  <g id="ring">
+    <path d="M-34,0 L-26,-17 L26,-17 L34,0 L26,17 L-26,17 Z" fill="url(#segG)"/>
+    <path d="M-26,-17 L26,-17" stroke="#FFC2D2" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-22,4 L22,4" stroke="#1A030A" stroke-opacity="0.8" stroke-width="2.6"/>
+    <path d="M34,0 L58,-12 L52,10 Z" fill="#3A0612"/>
+    <path d="M-34,0 L-58,-12 L-52,10 Z" fill="#2A0410"/>
+  </g>
+</defs>
+
+<g filter="url(#soft)" opacity="0.8">
+  <ellipse cx="128" cy="88" rx="46" ry="42" fill="#FF3B6B" opacity="0.55"/>
+</g>
+
+<!-- kuyruk kancasi -->
+<path d="M128,238 L112,214 L144,214 Z" fill="#2A0410"/>
+<g stroke="#6E1026" stroke-width="5" fill="none" stroke-linecap="round">
+  <path d="M120,236 C110,246 98,250 88,248"/>
+  <path d="M136,236 C146,246 158,250 168,248"/>
+</g>
+
+<!-- GOVDE: geriye dogru incelen halkalar -->
+<use href="#ring" transform="translate(128,222) scale(0.6)"/>
+<use href="#ring" transform="translate(128,192) scale(0.76)"/>
+<use href="#ring" transform="translate(128,158) scale(0.9)"/>
+<use href="#ring" transform="translate(128,122) scale(1.0)"/>
+
+<!-- KAFA: emici disk -->
+<path d="M128,26 C166,34 190,62 190,96 C190,124 162,142 128,142 C94,142 66,124 66,96 C66,62 90,34 128,26 Z"
+      fill="url(#headG)"/>
+<!-- kafa plakasi -->
+<path d="M128,38 C158,45 176,66 176,92 C176,112 156,126 128,126 C100,126 80,112 80,92 C80,66 98,45 128,38 Z"
+      fill="#9E1839" opacity="0.6"/>
+
+<!-- EMICI AGIZ -->
+<ellipse cx="128" cy="86" rx="44" ry="40" fill="url(#mawG)"/>
+<ellipse cx="128" cy="86" rx="44" ry="40" fill="none" stroke="#FFD2DE" stroke-opacity="0.75" stroke-width="3"/>
+<ellipse cx="128" cy="86" rx="18" ry="16" fill="#120105"/>
+<!-- halka halinde disler -->
+<g fill="#FFE2EA">
+  <path d="M128,48 L119,64 L137,64 Z"/>
+  <path d="M166,70 L148,76 L156,90 Z"/>
+  <path d="M90,70 L108,76 L100,90 Z"/>
+  <path d="M164,108 L147,98 L152,114 Z"/>
+  <path d="M92,108 L109,98 L104,114 Z"/>
+  <path d="M128,124 L119,108 L137,108 Z"/>
+</g>
+<!-- ic halka disleri -->
+<g fill="#FFC2D2" opacity="0.85">
+  <path d="M128,64 L122,76 L134,76 Z"/>
+  <path d="M148,82 L136,80 L140,92 Z"/>
+  <path d="M108,82 L120,80 L116,92 Z"/>
+  <path d="M128,108 L122,96 L134,96 Z"/>
+</g>
+
+<!-- gozler: kafanin yaninda kucuk -->
+<g>
+  <ellipse cx="80" cy="56" rx="9" ry="7" fill="#17020B" transform="rotate(-28 80 56)"/>
+  <ellipse cx="176" cy="56" rx="9" ry="7" fill="#17020B" transform="rotate(28 176 56)"/>
+  <circle cx="80" cy="56" r="3.6" fill="#FFE066"/>
+  <circle cx="176" cy="56" r="3.6" fill="#FFE066"/>
+</g>
+
+<!-- emme hortumlari -->
+<g stroke="#8A1434" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9">
+  <path d="M72,114 C56,128 50,146 52,164"/>
+  <path d="M184,114 C200,128 206,146 204,164"/>
+</g>
+<g fill="#FF3B6B" opacity="0.85">
+  <circle cx="52" cy="166" r="6"/><circle cx="204" cy="166" r="6"/>
+</g>
+
+<!-- rim light -->
+<path d="M128,26 C90,34 66,62 66,96" fill="none" stroke="#FFE2EA" stroke-opacity="0.9" stroke-width="3"/>
+<path d="M128,26 C166,34 190,62 190,96" fill="none" stroke="#FF9BB4" stroke-opacity="0.45" stroke-width="2.6"/>
+<circle cx="128" cy="86" r="9" fill="#FFFFFF" opacity="0.35" filter="url(#tight)"/>
+</svg>

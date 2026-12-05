@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Pasif ikon : Oz -->
+<defs>
+  <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#7CFFB2"/>
+    <stop offset="1" stop-color="#0E5A3A"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#7CFFB2" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#7CFFB2" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="s" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<path d="M64,108 C28,82 14,62 22,44 C30,28 52,30 64,46 C76,30 98,28 106,44 C114,62 100,82 64,108 Z" fill="url(#g)"/>
+<path d="M64,46 C52,30 30,28 22,44" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3.4" fill="none"/>
+<path d="M64,96 C36,76 24,60 29,47" stroke="#07301F" stroke-opacity="0.45" stroke-width="3" fill="none"/>
+<circle cx="64" cy="62" r="15" fill="#FFFFFF" filter="url(#s)" opacity="0.85"/>
+<circle cx="64" cy="62" r="8" fill="#FFFFFF"/>
+</svg>

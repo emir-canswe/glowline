@@ -1,0 +1,61 @@
+# ---- Unity uretilen klasorler ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+*_BurstDebugInformation_DoNotShip/
+
+# ---- IDE ----
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# ---- derleme ciktilari ----
+*.apk
+*.aab
+*.unitypackage
+*.symbols.zip
+
+# ---- IMZA ANAHTARLARI: ASLA GITE GIRMEZ ----
+*.keystore
+*.jks
+*.p12
+keystore.properties
+
+# ---- yerel kayitlar / test ciktilari ----
+*.log
+test-sonuc.xml
+stres*.xml
+probe.xml
+/stres-once.*
+
+# ---- arac bagimliliklari ----
+node_modules/
+__pycache__/
+*.pyc
+
+# ---- kisisel ham dosyalar (proje disi) ----
+/temel game foto/
+
+# test sonuc xml (kokte) ve testlerin her seferinde yeniden urettigi ham kareler
+/*.xml
+/docs/art-preview/store/

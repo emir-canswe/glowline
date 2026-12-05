@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e639301875ba0240b20b784ecb36abb, type: 3}
+  m_Name: UpgradeData_Yanki_Seviye
+  m_EditorClassIdentifier: Assembly-CSharp::Akim.Data.UpgradeData
+  id: yanki_level
+  title: "Yank\u0131"
+  description: "Son saniyelerde ne kadar \xE7ok \xF6ld\xFCrd\xFCysen o kadar sert
+    vurur."
+  icon: {fileID: 21300000, guid: ac8341b6daa911241afd6fdc862843fe, type: 3}
+  accent: {r: 1, g: 0.8784314, b: 0.4, a: 1}
+  resonance: 1
+  kind: 1
+  weapon: {fileID: 11400000, guid: 0780e45065cd7964fbe92c3e4507f10d, type: 2}
+  stat: 0
+  flatBonus: 0
+  multBonus: 0.12
+  instantHeal: 0
+  isEvolution: 0
+  requiresWeapon: {fileID: 0}
+  requiresUpgrade: {fileID: 0}
+  requiresUpgradeStacks: 3
+  maxStacks: 5
+  weight: 3
+  minPlayerLevel: 1

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<!-- AKIM / Pasif ikon : Vahset -->
+<defs>
+  <linearGradient id="g" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.3" stop-color="#FF3B6B"/>
+    <stop offset="1" stop-color="#4A0A1E"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FF3B6B" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#FF3B6B" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="s" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<circle cx="64" cy="64" r="60" fill="url(#halo)"/>
+
+<path d="M64,6 L78,38 L112,28 L92,58 L122,76 L86,82 L92,118 L64,94 L36,118 L42,82 L6,76 L36,58 L16,28 L50,38 Z" fill="url(#g)"/>
+<path d="M64,6 L50,38 L16,28" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3.4" fill="none"/>
+<circle cx="64" cy="64" r="22" fill="#2A0610" opacity="0.55"/>
+<circle cx="64" cy="64" r="14" fill="#FFE066" filter="url(#s)"/>
+<circle cx="64" cy="64" r="7" fill="#FFFFFF"/>
+</svg>
