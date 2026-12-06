@@ -396,7 +396,9 @@ namespace Akim.EditorTools
             var levelUpPanel = BuildLevelUpPanel(canvasGo.transform);
             var relicPanel = BuildRelicPanel(canvasGo.transform);
             var resultPanel = BuildResultPanel(canvasGo.transform, sprites);
-            BuildPause(safe, canvasGo.transform);
+            var pause = BuildPause(safe, canvasGo.transform);
+            canvasGo.AddComponent<BackButtonHandler>().pause = pause;   // Android geri tusu
+            BuildFirstRunHint(safe);
 
             // baglantilari kur
             var levelUpManager = systems.GetComponent<LevelUpManager>();
@@ -555,6 +557,36 @@ namespace Akim.EditorTools
             AkimPalette.Stretch(text.rectTransform);
             text.characterSpacing = 3f;
             return button;
+        }
+
+        /// <summary>Ilk koşularda "dokun ve surukle" ipucu (alt orta).</summary>
+        static FirstRunHint BuildFirstRunHint(Transform parent)
+        {
+            var root = AkimPalette.CreateRect("FirstRunHint", parent);
+            AkimPalette.Place(root, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 260f), new Vector2(900f, 360f));
+            var group = root.gameObject.AddComponent<CanvasGroup>();
+            group.alpha = 0f;
+            group.blocksRaycasts = false;
+            group.interactable = false;
+
+            var ring = AkimPalette.CreateIcon("Ring", root, AkimPalette.Kit("ui_joy_base"), 220f);
+            ring.color = new Color(1f, 1f, 1f, 0.55f);
+            AkimPalette.Place(ring.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0.5f), new Vector2(0f, 120f), new Vector2(220f, 220f));
+
+            var finger = AkimPalette.CreateIcon("Finger", root, AkimPalette.Kit("ui_joy_knob"), 120f);
+            AkimPalette.Place(finger.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0.5f), new Vector2(0f, 120f), new Vector2(120f, 120f));
+
+            var label = AkimPalette.CreateText("Label", root, "Ekrana dokun ve sürükle", 40f, Color.white,
+                TextAlignmentOptions.Center, AkimPalette.FontRole.Ui);
+            AkimPalette.Place(label.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(0f, 250f), new Vector2(900f, 60f));
+            label.outlineWidth = 0.2f;
+            label.outlineColor = new Color32(4, 8, 18, 255);
+
+            var hint = root.gameObject.AddComponent<FirstRunHint>();
+            hint.group = group;
+            hint.finger = finger.rectTransform;
+            hint.label = label;
+            return hint;
         }
 
         /// <summary>Sag kenarda kombo sayaci (duraklatma butonunun altinda).</summary>

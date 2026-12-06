@@ -92,6 +92,14 @@ namespace Akim.UI
         /// <summary>Secili karakter; karakter paneli degistirir, oyun sahnesi okur.</summary>
         public static string SelectedCharacterId { get; set; } = "kivilcim";
 
+        /// <summary>Geri tusu: alt paneldeyse ana ekrana doner (true); ana ekrandaysa false.</summary>
+        public bool GoBack()
+        {
+            if (current == Panel.Home) return false;
+            Show(Panel.Home);
+            return true;
+        }
+
         /// <summary>Dil degisince kodla yazilan ust bilgi de yenilensin.</summary>
         public void RefreshTexts() => RefreshHeader();
 

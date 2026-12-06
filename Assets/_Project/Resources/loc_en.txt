@@ -287,3 +287,4 @@ Taşma	Overflow
 Sönen Kanallar	Fading Canals
 Son Kapı	Final Gate
 Çekirdek	Core
+Ekrana dokun ve sürükle	Touch and drag anywhere

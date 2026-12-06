@@ -154,6 +154,9 @@ namespace Akim.EditorTools
             controller.goldLabel = goldLabel;
             controller.bestLabel = bestLabel;
             controller.gameSceneName = "02_Game";
+
+            // Android geri tusu: alt panel -> ana ekran, ana ekran -> cikis
+            canvasGo.AddComponent<BackButtonHandler>().menu = controller;
         }
 
         static TextMeshProUGUI BuildHeaderChip(Transform parent, string name, string icon, string value,
@@ -757,6 +760,11 @@ namespace Akim.EditorTools
 
             var panel = rect.gameObject.AddComponent<SettingsPanel>();
             panel.languageButton = language;
+            var version = AkimPalette.CreateText("Version", rect, "", 22f, AkimPalette.TextDim,
+                TextAlignmentOptions.Center, AkimPalette.FontRole.Body);
+            AkimPalette.Place(version.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f),
+                new Vector2(0f, 160f), new Vector2(600f, 40f));
+            panel.versionLabel = version;
             panel.languageLabel = language.GetComponentInChildren<TextMeshProUGUI>();
             panel.volumeSlider = slider;
             panel.muteToggle = mute;

@@ -30,6 +30,7 @@ namespace Akim.UI
 
         [Header("Bilgi")]
         public TextMeshProUGUI statsLabel;
+        public TextMeshProUGUI versionLabel;
 
         [Header("Dil")]
         public Button languageButton;
@@ -66,6 +67,7 @@ namespace Akim.UI
         void LoadValues()
         {
             UpdateLanguageLabel();
+            if (versionLabel != null) versionLabel.text = "Glowline v" + Application.version;
             if (meta == null || meta.Data == null) return;
 
             if (volumeSlider != null) volumeSlider.SetValueWithoutNotify(meta.Data.masterVolume);
